@@ -2,7 +2,7 @@
 
 An interactive purchasing review for **600 distinct SKUs**. Compare shortages, inspect recent sales and ask how much stock would still be needed if only part of the incoming supply arrived on time. No controls place orders or change the source data.
 
-[Power BI report](outputs/Monday%20Reorder%20Desk%20-%20Ember.pbix) · [Offline dashboard](outputs/buyer_desk.html) · [Excel controls](outputs/reconciliation.xlsx) · [Editable Power BI project](powerbi/Monday%20Reorder%20Desk.pbip) · [SQL](sql/reorder.sql)
+[Power BI report](outputs/Monday%20Reorder%20Desk%20-%20Ember.pbix) · [Offline dashboard](outputs/buyer_desk.html) · [Live dashboard](https://rutvesh.github.io/monday-reorder-desk/) · [Excel controls](outputs/reconciliation.xlsx) · [Editable Power BI project](powerbi/Monday%20Reorder%20Desk.pbip) · [SQL](sql/reorder.sql) · [Download release ZIP](dist/Monday-Reorder-Desk.zip)
 
 ![Power BI inventory overview: 600 SKUs, 186 alerts and a 16,869-unit shortage at 50% arrival](outputs/powerbi_overview.png)
 
