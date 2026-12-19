@@ -4,4 +4,5 @@ __pycache__/
 !**/.pbi/editorSettings.json
 *.tmp
 ~$*
-/dist/
+/dist/*
+!/dist/Monday-Reorder-Desk.zip
