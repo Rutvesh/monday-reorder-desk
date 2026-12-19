@@ -16,7 +16,7 @@ try { theme=localStorage.getItem('mrd-theme')||'System'; } catch (_) {}
 function setTheme(name) {
   theme=themeNames.includes(name)?name:'System';
   if(theme==='System') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme=theme.toLowerCase();
-  text('theme','Theme: '+theme); try {localStorage.setItem('mrd-theme',theme);} catch (_) {}
+  text('themelabel','Theme: '+theme); try {localStorage.setItem('mrd-theme',theme);} catch (_) {}
 }
 setTheme(theme); $('theme').onclick=()=>setTheme(themeNames[(themeNames.indexOf(theme)+1)%3]);
 for(const pct of [0,25,50,75,100]) {
@@ -37,10 +37,13 @@ function drawChart(r) {
   const g=$('trend');const values=data.history[r.sku].slice(-state.range), days=data.days.slice(-state.range);
   const lo=Math.min(0,...values), hi=Math.max(1,...values), x=i=>34+i*347/(values.length-1), y=v=>92-(v-lo)*76/(hi-lo);
   g.replaceChildren();g.setAttribute('role','slider');g.setAttribute('aria-label',`Inspect daily sales for SKU ${r.sku}`);g.setAttribute('aria-valuemin','1');g.setAttribute('aria-valuemax',days.length);
+  g.setAttribute('aria-valuenow',state.point+1);
   for(const t of new Set([lo,0,hi])) {g.append(svg('line',{x1:34,x2:381,y1:y(t),y2:y(t),class:'gridline'}),svg('text',{x:29,y:y(t)+4,'text-anchor':'end',class:'axis'},fmt(t)));}
   g.append(svg('text',{x:34,y:115,class:'axis'},dateLabel(days[0])),svg('text',{x:381,y:115,'text-anchor':'end',class:'axis'},dateLabel(days.at(-1))));
-  g.append(svg('polyline',{points:values.map((v,i)=>`${x(i)},${y(v)}`).join(' '),class:'series'}));
-  const cross=svg('line',{y1:12,y2:94,class:'cross'}),marker=svg('circle',{r:5,class:'point'});g.append(cross,marker);chart={values,days,x,y,cross,marker};cursor(days.length-1);
+  const line=values.map((v,i)=>`${x(i)},${y(v)}`).join(' ');
+  g.append(svg('path',{d:`M${x(0)},${y(lo)} L${line.split(' ').join(' L')} L${x(values.length-1)},${y(lo)} Z`,class:'area'}));
+  g.append(svg('polyline',{points:line,class:'series'}));
+  const cross=svg('line',{y1:12,y2:94,class:'cross'}),marker=svg('circle',{r:4.5,class:'point'});g.append(cross,marker);chart={values,days,x,y,cross,marker};cursor(days.length-1);
   const total=values.reduce((a,b)=>a+b,0);text('charttotal',`${state.range} days · ${fmt(total)} units`);pressed('range7',state.range===7);pressed('range28',state.range===28);
   const fragment=document.createDocumentFragment();days.forEach((day,i)=>{const tr=el('tr'),cell=el('td',fmt(values[i]));cell.className='num';tr.append(el('td',day),cell);fragment.append(tr);});$('daily').replaceChildren(fragment);
 }
@@ -63,10 +66,15 @@ function render() {
   const alerts=pool.filter(r=>r.flagged), base=state.alerts?alerts:pool;
   const sources=new Map();for(const r of pool)sources.set(r.source,(sources.get(r.source)||0)+1);
   text('provenance','Source scope: '+[...sources].sort(([a],[b])=>a.localeCompare(b)).map(([s,n])=>`${fmt(n)} ${s}`).join(' + '));
-  for(const [id,v] of [['total',pool.length],['flags',alerts.length],['gross',sum(pool,r=>r.gross_gap)],['net',sum(pool,rest)],['alertcount',alerts.length],['allcount',pool.length]])text(id,fmt(v));
+  const gross=sum(pool,r=>r.gross_gap), net=sum(pool,rest), covered=Math.max(0,gross-net);
+  for(const [id,v] of [['total',pool.length],['flags',alerts.length],['gross',gross],['net',net],['alertcount',alerts.length],['allcount',pool.length]])text(id,fmt(v));
   text('netlabel',`Units if ${state.pct}% arrives on time`);text('scenariohead',`Gap at ${state.pct}%`);pressed('onlyalerts',state.alerts);pressed('allitems',!state.alerts);
+  text('covtext',`${fmt(covered)} of ${fmt(gross)} units`);text('needtext',`${fmt(net)} units`);
+  $('covbar').style.flexGrow=String(covered);$('needbar').style.flexGrow=String(net);
   const action=$('action'),prevAction=action.value;const actions=[...new Set(base.map(r=>r.decision))].sort();
   if(action.dataset.options!==JSON.stringify(actions)){action.replaceChildren(new Option('All actions',''),...actions.map(a=>new Option(a,a)));action.value=actions.includes(prevAction)?prevAction:'';action.dataset.options=JSON.stringify(actions);}
+  const chipHost=$('chips');chipHost.replaceChildren();const counts=new Map();for(const r of base)counts.set(r.decision,(counts.get(r.decision)||0)+1);
+  for(const a of actions.sort((x,y)=>counts.get(y)-counts.get(x))){const chip=el('button'),label=el('span',a),n=el('b',fmt(counts.get(a)));chip.type='button';chip.className='chip';chip.append(label,n);chip.setAttribute('aria-pressed',String(action.value===a));chip.onclick=()=>{action.value=action.value===a?'':a;first();};chipHost.append(chip);}
   const q=$('query').value.trim().toLowerCase(), order=$('sort').value;
   const exact=q.match(/^(sku|po|#)\s*#?([0-9]+)$/);
   function matches(r) {
@@ -77,8 +85,13 @@ function render() {
   const visible=base.filter(r=>(!action.value||r.decision===action.value)&&matches(r));
   const value=r=>order==='modelled'?rest(r):r[order];visible.sort((a,b)=>order==='sku'?a.sku-b.sku:value(b)-value(a)||a.sku-b.sku);
   const pages=Math.max(1,Math.ceil(visible.length/size));state.page=Math.min(Math.max(state.page,0),pages-1);const at=state.page*size, onPage=visible.slice(at,at+size);
+  const maxGap=Math.max(1,...onPage.map(r=>r.gross_gap)), maxScen=Math.max(1,...onPage.map(rest));
   const rows=document.createDocumentFragment();for(const r of onPage){const tr=el('tr'),td=el('td'),btn=el('button',r.item);btn.className='product';btn.type='button';btn.dataset.sku=r.sku;btn.onclick=()=>inspect(r,true);
-    const note=el('span',`#${r.sku} · ${r.source}`);note.className='subline';td.append(btn,note);tr.append(td);for(const v of [r.on_hand,r.gross_gap,rest(r)]){const cell=el('td',fmt(v));cell.className='num';tr.append(cell);}rows.append(tr);}
+    const note=el('span',`#${r.sku} · ${r.source}`);note.className='subline';td.append(btn,note);tr.append(td);
+    const onhand=el('td',fmt(r.on_hand));onhand.className='num';tr.append(onhand);
+    for(const [v,max,cls] of [[r.gross_gap,maxGap,'gapcell'],[rest(r),maxScen,'gapcell scen']]){const cell=el('td');cell.className='num '+cls;const bar=el('span');bar.className='bar';bar.style.setProperty('--w',Math.round(v/max*100)+'%');const val=el('span',fmt(v));val.className='v';cell.append(bar,val);tr.append(cell);}
+    const open=el('td',fmt(r.open_po_units));open.className='num';tr.append(open);
+    rows.append(tr);}
   $('rows').replaceChildren(rows);$('empty').hidden=visible.length!==0;text('count',visible.length?`${at+1}–${at+onPage.length} of ${fmt(visible.length)} · Page ${state.page+1} of ${pages}`:'0 products');
   $('prev').disabled=state.page===0;$('next').disabled=state.page+1>=pages;inspect(onPage.find(r=>r.sku===state.sku)||onPage[0]);
 }

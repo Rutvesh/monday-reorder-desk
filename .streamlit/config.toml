@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#B8432A"
+backgroundColor = "#F3F0E9"
+secondaryBackgroundColor = "#FAF7F1"
+textColor = "#121C26"
+borderColor = "#DFD9CD"
+baseRadius = "10px"
+buttonRadius = "8px"
+headingFont = "Bahnschrift, Segoe UI, sans-serif"
+font = "Segoe UI, system-ui, sans-serif"
+showWidgetBorder = true
+[server]
+headless = true
+[browser]
+gatherUsageStats = false

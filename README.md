@@ -48,6 +48,17 @@ Native previews: [Shortage queue](outputs/powerbi_queue.png) · [Supply exposure
 
 **Controls:** source selection updates portfolio totals and the queue. Alerts/all stock, search, action and sort narrow or order the queue only. Search accepts product words, bin codes, `SKU 184`, `#184` or `PO 2074`. Pagination keeps long lists usable. Select a product for its stock, sales and open orders. System/light/dark themes and keyboard navigation work offline.
 
+## Streamlit board
+
+A second, interactive view of the same figures. It calls `build.load_snapshot` and `build.analyse`, so it reads the same SQL as the CSV, Excel and offline dashboard. Run from this folder:
+
+```sh
+python -m pip install streamlit altair pandas
+streamlit run streamlit_app.py
+```
+
+The sidebar sets the **Data source** and the **Assumed on-time arrival** slider (0–100%). Below the KPI band and coverage bar are four tabs: **Review queue** (search, scope, buyer action, sort, Reset queue, click a row), **Item inspection** (facts, 7d/28d daily chart with hover, daily values table, purchase evidence), **How the gap moves** (gross gap by buyer action and portfolio daily sales) and **Purchase evidence** (every open PO line in scope, sorted by open units). Theme tokens live in `.streamlit/config.toml`.
+
 ## Excel controls
 
 - In Excel, **Read me** shows the independent reconciliation status. Change the assumed on-time share in **B17**; **B18** totals the scenario gaps calculated on **Check**. Each SKU is compared to SQL on flag, gross gap, open units, full-arrival gap and 28-day sales. The **SQL** sheet is a comparison target, not the source of the Excel calculations. Filter the **Source** column to separate the original sample from the extension.

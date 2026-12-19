@@ -1,16 +1,68 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Monday Reorder Desk</title><style>@@STYLE@@</style></head><body>
-<a class="skip" href="#queue">Skip to inventory</a><main>
-<header class="mast"><div class="brand"><span class="stamp" aria-hidden="true">MR</span><span>Purchasing desk <span class="faint">/ Stock review</span></span></div><button id="theme" class="subtle" type="button">Theme: System</button></header>
-<div class="headline"><div><p class="eyebrow">Inventory planning</p><h1>Monday Reorder Desk</h1><p class="intro">Find shortages. Check open purchase orders before buying again.</p></div><label class="field dataset">Data source<select id="source"><option value="all">Combined portfolio</option><option>Microsoft WWI</option><option>Simulated textile</option></select></label></div>
-<section aria-label="Source-level portfolio totals"><div class="scope-note"><span id="provenance"></span><span id="period"></span></div><dl class="metrics"><div><dt>Inventory SKUs</dt><dd id="total">—</dd><small>Distinct products</small></div><div><dt>Threshold alerts</dt><dd id="flags">—</dd><small>At or below reorder level</small></div><div><dt>Gross target gap</dt><dd id="gross">—</dd><small>Units before incoming supply</small></div><div class="accent"><dt>Scenario gap</dt><dd id="net">—</dd><small id="netlabel">Units still needed</small></div></dl></section>
-<section class="scenario" aria-labelledby="scenario-title"><div><p class="eyebrow">What-if analysis</p><h2 id="scenario-title">How much open supply arrives on time?</h2><p>Model an assumption, not a promised delivery. No orders are changed.</p></div><fieldset id="assumptions" class="seg"><legend class="sr">Assumed on-time share</legend></fieldset></section>
-<div class="workspace"><section class="panel" id="queue" aria-labelledby="q-title"><div class="panelhead"><div><p class="eyebrow">Inventory ledger</p><h2 id="q-title">Review queue</h2></div><button class="subtle" id="reset" type="button">Reset queue</button></div>
-<div class="modes" role="group" aria-label="Queue scope"><button id="onlyalerts" type="button" aria-pressed="true">Alerts <b id="alertcount"></b></button><button id="allitems" type="button" aria-pressed="false">All stock <b id="allcount"></b></button></div>
-<div class="controls"><label class="field search">Find a product<input id="query" type="search" placeholder="Name, SKU, bin or PO"></label><label class="field">Buyer action<select id="action"><option value="">All actions</option></select></label><label class="field">Sort by<select id="sort"><option value="gross_gap">Largest gross gap</option><option value="modelled">Largest scenario gap</option><option value="sales_28d">Highest sales</option><option value="sku">SKU ascending</option></select></label></div>
-<div class="tablebox" tabindex="0" aria-label="Inventory list"><table><thead><tr><th scope="col">Product / source</th><th scope="col" class="num">On hand</th><th scope="col" class="num">Gross gap</th><th scope="col" class="num" id="scenariohead">Scenario</th></tr></thead><tbody id="rows"></tbody></table></div><p id="empty" hidden>No matching products. Change the search or reset the queue.</p>
-<nav class="pager" aria-label="Inventory pagination"><span id="count" aria-live="polite"></span><div><button id="prev" type="button" aria-label="Previous page">Previous</button><button id="next" type="button" aria-label="Next page">Next</button></div></nav></section>
-<aside class="panel inspector" aria-labelledby="itemtitle"><div class="panelhead"><p class="eyebrow">Item inspection</p><span class="tag" id="origin"></span></div><button class="subtle mobileback" id="back" type="button">Back to review queue</button><h2 id="itemtitle">Select a product</h2><p class="mono" id="itemid"></p><div id="itembody"><p id="reason" class="recommend"></p><dl class="facts" id="facts"></dl>
-<section class="chartbox"><div class="charthead"><div><p class="eyebrow">Invoiced units</p><h3>Daily sales</h3></div><div class="ranges" role="group" aria-label="Sales chart period"><button id="range7" type="button" aria-pressed="false">7d</button><button id="range28" type="button" aria-pressed="true">28d</button></div></div><p class="chart-caption"><span id="charttotal"></span><output id="readout" aria-live="off"></output></p><svg id="trend" viewBox="0 0 400 122" role="img" tabindex="0" aria-describedby="charttip" aria-label="Daily invoiced units"></svg><p class="hint" id="charttip">Hover or use arrow keys to inspect dates.</p><details id="tableview"><summary>Daily values</summary><div class="values"><table><thead><tr><th>Date</th><th class="num">Invoiced units</th></tr></thead><tbody id="daily"></tbody></table></div></details></section>
-<details id="poview"><summary id="polabel">Outstanding purchase lines</summary><ul id="polines"></ul></details></div></aside></div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>Monday Reorder Desk</title><style>@@STYLE@@</style></head><body>
+<a class="skip" href="#queue">Skip to inventory</a>
+<div class="shell">
+<aside class="rail" aria-label="Workspace">
+  <a class="logo" href="#top" aria-label="Monday Reorder Desk home"><span class="stamp" aria-hidden="true">MR</span></a>
+  <nav class="railnav" aria-label="Sections">
+    <a href="#top" class="railbtn" title="Overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-4H4zM14 8h6V4h-6z"/></svg><span>Overview</span></a>
+    <a href="#queue" class="railbtn" title="Review queue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Queue</span></a>
+    <a href="#inspect" class="railbtn" title="Item inspection"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4.2-4.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Inspect</span></a>
+  </nav>
+  <div class="railfoot"><span class="dot" aria-hidden="true"></span><span>Offline</span></div>
+</aside>
+<div class="main" id="top">
+<header class="topbar">
+  <div class="crumbs"><span class="brandname">Monday Reorder Desk</span><span class="sep" aria-hidden="true">/</span><span class="crumb">Purchasing review</span></div>
+  <div class="topactions"><button id="theme" class="ghostbtn" type="button" title="Switch theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm0 2v14a7 7 0 010-14z"/></svg><span id="themelabel">Theme: System</span></button></div>
+</header>
+<main class="content">
+<section class="hero">
+  <div><p class="eyebrow">Inventory planning · Monday run</p><h1>Monday Reorder Desk</h1><p class="intro">Find shortages. Check open purchase orders before buying again.</p></div>
+  <div class="heroctl"><label class="field dataset"><span>Data source</span><select id="source"><option value="all">Combined portfolio</option><option>Microsoft WWI</option><option>Simulated textile</option></select></label></div>
+</section>
+<p class="scope-note"><span id="provenance"></span><span id="period"></span></p>
+<section aria-label="Source-level portfolio totals"><dl class="metrics">
+  <div><dt>Inventory SKUs</dt><dd id="total">—</dd><small>Distinct products</small></div>
+  <div><dt>Threshold alerts</dt><dd id="flags">—</dd><small>At or below reorder level</small></div>
+  <div><dt>Gross target gap</dt><dd id="gross">—</dd><small>Units before incoming supply</small></div>
+  <div class="accent"><dt>Scenario gap</dt><dd id="net">—</dd><small id="netlabel">Units still needed</small></div>
+</dl></section>
+<section class="scenario" aria-labelledby="scenario-title">
+  <div class="scenariocopy"><p class="eyebrow">What-if analysis</p><h2 id="scenario-title">How much open supply arrives on time?</h2><p>Model an assumption, not a promised delivery. No orders are changed.</p></div>
+  <fieldset id="assumptions" class="seg"><legend class="sr">Assumed on-time share</legend></fieldset>
+  <div class="coverage" aria-hidden="true"><div class="covtrack"><span id="covbar"></span><span id="needbar"></span></div><p class="covlegend"><span><i class="sw sw-a"></i>Covered by open supply <b id="covtext">—</b></span><span><i class="sw sw-b"></i>Still needed <b id="needtext">—</b></span></p></div>
+</section>
+<div class="workspace">
+<section class="panel" id="queue" aria-labelledby="q-title">
+  <div class="panelhead"><div><p class="eyebrow">Inventory ledger</p><h2 id="q-title">Review queue</h2></div><button class="subtle" id="reset" type="button">Reset queue</button></div>
+  <div class="modes" role="group" aria-label="Queue scope"><button id="onlyalerts" type="button" aria-pressed="true">Alerts <b id="alertcount"></b></button><button id="allitems" type="button" aria-pressed="false">All stock <b id="allcount"></b></button></div>
+  <div class="chips" id="chips" role="group" aria-label="Buyer action shortcuts"></div>
+  <div class="controls"><label class="field search"><span>Find a product</span><input id="query" type="search" placeholder="Name, SKU, bin or PO"></label><label class="field"><span>Buyer action</span><select id="action"><option value="">All actions</option></select></label><label class="field"><span>Sort by</span><select id="sort"><option value="gross_gap">Largest gross gap</option><option value="modelled">Largest scenario gap</option><option value="sales_28d">Highest sales</option><option value="sku">SKU ascending</option></select></label></div>
+  <div class="tablebox" tabindex="0" aria-label="Inventory list"><table><thead><tr><th scope="col">Product / source</th><th scope="col" class="num">On hand</th><th scope="col" class="num">Gross gap</th><th scope="col" class="num" id="scenariohead">Scenario</th><th scope="col" class="num">Open PO</th></tr></thead><tbody id="rows"></tbody></table></div>
+  <p id="empty" hidden>No matching products. Change the search or reset the queue.</p>
+  <nav class="pager" aria-label="Inventory pagination"><span id="count" aria-live="polite"></span><div><button id="prev" type="button" aria-label="Previous page">Previous</button><button id="next" type="button" aria-label="Next page">Next</button></div></nav>
+</section>
+<aside class="panel inspector" id="inspect" aria-labelledby="itemtitle">
+  <div class="panelhead"><p class="eyebrow">Item inspection</p><span class="tag" id="origin"></span></div>
+  <button class="subtle mobileback" id="back" type="button">Back to review queue</button>
+  <h2 id="itemtitle">Select a product</h2><p class="mono" id="itemid"></p>
+  <div id="itembody">
+    <p id="reason" class="recommend"></p>
+    <dl class="facts" id="facts"></dl>
+    <section class="chartbox">
+      <div class="charthead"><div><p class="eyebrow">Invoiced units</p><h3>Daily sales</h3></div><div class="ranges" role="group" aria-label="Sales chart period"><button id="range7" type="button" aria-pressed="false">7d</button><button id="range28" type="button" aria-pressed="true">28d</button></div></div>
+      <p class="chart-caption"><span id="charttotal"></span><output id="readout" aria-live="off"></output></p>
+      <svg id="trend" viewBox="0 0 400 122" role="img" tabindex="0" aria-describedby="charttip" aria-label="Daily invoiced units"></svg>
+      <p class="hint" id="charttip">Hover or use arrow keys to inspect dates.</p>
+      <details id="tableview"><summary>Daily values</summary><div class="values"><table><thead><tr><th>Date</th><th class="num">Invoiced units</th></tr></thead><tbody id="daily"></tbody></table></div></details>
+    </section>
+    <details id="poview"><summary id="polabel">Outstanding purchase lines</summary><ul id="polines"></ul></details>
+  </div>
+</aside>
+</div>
 <footer><strong>About the data</strong> · Historical Microsoft wholesale sample and a separately simulated textile catalogue. Neither represents a real Surat business. KPIs follow the data-source filter; queue filters narrow only the list. Sales are not a demand forecast.</footer>
-<noscript>Enable JavaScript for this offline dashboard, or open the supplied Excel workbook.</noscript></main><script type="application/json" id="snapshot">@@SNAPSHOT@@</script><script>@@APP@@</script></body></html>
+</main>
+</div>
+</div>
+<noscript>Enable JavaScript for this offline dashboard, or open the supplied Excel workbook.</noscript>
+<script type="application/json" id="snapshot">@@SNAPSHOT@@</script><script>@@APP@@</script></body></html>
