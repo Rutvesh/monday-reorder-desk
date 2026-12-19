@@ -1,0 +1,7 @@
+data/*.csv text eol=lf
+data/snapshot.json text eol=lf
+*.xlsx binary
+*.png binary
+*.pbix binary
+data/textile_demo/*.csv text eol=lf
+data/textile_demo/manifest.json text eol=lf

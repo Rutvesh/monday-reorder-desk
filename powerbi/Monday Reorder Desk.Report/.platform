@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Monday Reorder Desk"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "789b84d8-084c-48cf-a11e-664e9c32b3bd"
+  }
+}

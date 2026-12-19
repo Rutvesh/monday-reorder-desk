@@ -1,0 +1,55 @@
+table 'Outstanding supply'
+	lineageTag: cd9aacc7-4a2b-5e55-b0ae-5ce73862ddb3
+
+	column 'Line ID'
+		dataType: int64
+		lineageTag: 7eb90a4d-d17b-55d3-8c33-8d12a3af85c2
+		summarizeBy: none
+		sourceColumn: Line ID
+
+	column SKU
+		dataType: int64
+		lineageTag: 143a0e01-3c7f-5da2-b97d-ecb7ee8139e8
+		summarizeBy: none
+		sourceColumn: SKU
+
+	column 'PO number'
+		dataType: int64
+		lineageTag: b18730ac-2b15-5c31-bcd5-ddff7883dbca
+		summarizeBy: none
+		sourceColumn: PO number
+
+	column 'Order date'
+		dataType: string
+		lineageTag: 2ce020e5-8135-56bd-acaa-86fc12365c32
+		summarizeBy: none
+		sourceColumn: Order date
+
+	column 'Ordered packs'
+		dataType: int64
+		lineageTag: d2e4f1ed-9b23-5045-b8a6-3ee88078aeb4
+		summarizeBy: none
+		sourceColumn: Ordered packs
+
+	column 'Received packs'
+		dataType: int64
+		lineageTag: e671c1b9-6871-5185-b11c-10908aefc09b
+		summarizeBy: none
+		sourceColumn: Received packs
+
+	column 'Units per pack'
+		dataType: int64
+		lineageTag: a26403e5-153b-56a7-8ee3-2c27a8662591
+		summarizeBy: none
+		sourceColumn: Units per pack
+
+	column 'Open units'
+		dataType: int64
+		lineageTag: 9df66052-d4cb-530a-8cf3-44a6f6c94294
+		summarizeBy: none
+		sourceColumn: Open units
+
+	partition 'Outstanding supply' = m
+		mode: import
+		source = Table.AddColumn(Table.TransformColumnTypes(Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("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", BinaryEncoding.Base64), Compression.Deflate)), {"Line ID", "SKU", "PO number", "Order date", "Ordered packs", "Received packs", "Units per pack"}), {{"Line ID", Int64.Type}, {"SKU", Int64.Type}, {"PO number", Int64.Type}, {"Order date", type text}, {"Ordered packs", Int64.Type}, {"Received packs", Int64.Type}, {"Units per pack", Int64.Type}}, "en-US"), "Open units", each ([Ordered packs] - [Received packs]) * [Units per pack], Int64.Type)
+

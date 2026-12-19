@@ -1,0 +1,13 @@
+relationship 328a3016-b81d-5429-9bc9-5fb6afd7602a
+	fromColumn: 'Outstanding supply'.SKU
+	toColumn: Inventory.SKU
+
+relationship 65442a2e-44f1-5d96-9f71-f31373efa6b0
+	fromColumn: 'Daily sales'.SKU
+	toColumn: Inventory.SKU
+
+relationship 394ef356-41a2-404e-8d08-52a329498265
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Daily sales'.Day
+	toColumn: LocalDateTable_db311238-685f-40f7-9ec3-93485f70451d.Date
+

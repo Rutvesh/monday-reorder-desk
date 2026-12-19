@@ -1,0 +1,21 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Inventory","Outstanding supply","Daily sales","Arrival assumption"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Inventory
+ref table 'Outstanding supply'
+ref table 'Daily sales'
+ref table 'Arrival assumption'
+ref table DateTableTemplate_67496a0f-1aba-4f20-b1c9-3ab8bab82b30
+ref table LocalDateTable_db311238-685f-40f7-9ec3-93485f70451d
+

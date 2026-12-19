@@ -1,0 +1,13 @@
+table 'Arrival assumption'
+	lineageTag: a4110505-61fe-50f8-a982-0b92abc77bcb
+
+	column 'On-time share (%)'
+		dataType: int64
+		lineageTag: 39197f6f-35b6-5059-b1af-ac1017e6ade1
+		summarizeBy: none
+		sourceColumn: On-time share (%)
+
+	partition 'Arrival assumption' = m
+		mode: import
+		source = Table.TransformColumnTypes(Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i442iNWJNjIFEqYgljmIZWhgEBsLAA==", BinaryEncoding.Base64), Compression.Deflate)), {"On-time share (%)"}), {{"On-time share (%)", Int64.Type}}, "en-US")
+

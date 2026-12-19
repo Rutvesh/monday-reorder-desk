@@ -1,0 +1,42 @@
+{
+  "dataset": "Microsoft Wide World Importers (fictional US wholesaler)",
+  "window_start": "2016-05-04",
+  "window_end": "2016-05-31",
+  "days": 28,
+  "sources": {
+    "DimStockItem": {
+      "url": "https://fabrictutorialdata.blob.core.windows.net/sampledata/WideWorldImportersDW/parquet/tables/DimStockItem.parquet",
+      "sha256": "43c55c81291878d6e977acd715c8ef94f272571e8ae90d1b1f5ffeb5aa1eded0",
+      "rows": 672
+    },
+    "FactStockHolding": {
+      "url": "https://fabrictutorialdata.blob.core.windows.net/sampledata/WideWorldImportersDW/parquet/tables/FactStockHolding.parquet",
+      "sha256": "f963effabde81e238f61e76adf8677b6c148a8df27a8454c5b5e861775fec6c8",
+      "rows": 227
+    },
+    "FactSale": {
+      "url": "https://fabrictutorialdata.blob.core.windows.net/sampledata/WideWorldImportersDW/parquet/tables/FactSale.parquet",
+      "sha256": "a7c9537c97c8e82557b8515eb671b0f875e99225a70d1f08b1d00b5bbf53c2c8",
+      "rows": 228265
+    },
+    "FactPurchase": {
+      "url": "https://fabrictutorialdata.blob.core.windows.net/sampledata/WideWorldImportersDW/parquet/tables/FactPurchase.parquet",
+      "sha256": "7ac1b427fde42b780e6bd47a6a945ec39ee456847aef61ba8141ce87ea18e548",
+      "rows": 8367
+    }
+  },
+  "extracts": {
+    "stock.csv": {
+      "rows": 227,
+      "sha256": "b334cc982469a2f2ecb25e1e0c29fb4fce672f80f132465b27917bbd069c1e7a"
+    },
+    "sales_daily.csv": {
+      "rows": 3490,
+      "sha256": "f96abb5ff2030b24b39da551208faaaee0f51b2e58d39f614f5522b6a96e803c"
+    },
+    "open_po_lines.csv": {
+      "rows": 9,
+      "sha256": "bd66301a529ca1eb64c89b82665bd13417abf2ca2c14c0c2a1735132912d5936"
+    }
+  }
+}

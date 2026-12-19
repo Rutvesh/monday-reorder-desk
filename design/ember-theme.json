@@ -1,0 +1,120 @@
+{
+  "name": "Reorder Desk · Ember",
+  "dataColors": [
+    "#3987e5",
+    "#d95926",
+    "#199e70",
+    "#c98500",
+    "#d55181",
+    "#9085e9"
+  ],
+  "background": "#131C28",
+  "foreground": "#F2F6FA",
+  "tableAccent": "#d95926",
+  "visualStyles": {
+    "slicer": {
+      "*": {
+        "header": [
+          {
+            "show": false
+          }
+        ],
+        "items": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F2F6FA"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#223045"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "textSize": 11
+          }
+        ],
+        "selection": [
+          {
+            "selectAllCheckboxEnabled": false
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontal": true,
+            "gridHorizontalColor": {
+              "solid": {
+                "color": "#2A3A50"
+              }
+            },
+            "rowPadding": 4
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F2F6FA"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#1F2B3B"
+              }
+            },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 10,
+            "wordWrap": true
+          }
+        ],
+        "values": [
+          {
+            "fontColorPrimary": {
+              "solid": {
+                "color": "#F2F6FA"
+              }
+            },
+            "backColorPrimary": {
+              "solid": {
+                "color": "#18222F"
+              }
+            },
+            "fontColorSecondary": {
+              "solid": {
+                "color": "#A8B9C9"
+              }
+            },
+            "backColorSecondary": {
+              "solid": {
+                "color": "#1B2738"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "fontSize": 10,
+            "wordWrap": false
+          }
+        ],
+        "total": [
+          {
+            "totals": false
+          }
+        ]
+      }
+    },
+    "actionButton": {
+      "*": {
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}

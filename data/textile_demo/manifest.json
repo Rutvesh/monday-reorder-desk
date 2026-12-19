@@ -1,0 +1,19 @@
+{
+  "source": "Simulated textile",
+  "seed": 60823,
+  "description": "Fictional sellable textile packs and rolls. Scenario training data, not observations from Surat or Microsoft.",
+  "extracts": {
+    "stock.csv": {
+      "rows": 373,
+      "sha256": "16d4c12fd865d4cd00ce4eb0ebba6ae0d24a4dcd4cfc1878d0c84544d5aef915"
+    },
+    "sales_daily.csv": {
+      "rows": 9226,
+      "sha256": "1376c90d0da16daebe0d5c39d6fe68a2ffee26a37a7c09393a86d80997aa8b19"
+    },
+    "open_po_lines.csv": {
+      "rows": 265,
+      "sha256": "0f7c0408a5513e120fba1ff5b98a455883f6ee53fb4619d320cd0a82895c1d7a"
+    }
+  }
+}

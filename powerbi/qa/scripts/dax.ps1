@@ -1,0 +1,9 @@
+param([int]$AppId,[int]$Port)
+$ErrorActionPreference='Stop';$info=Get-CimInstance Win32_Process -Filter "ProcessId=$AppId";if($info.Name -ne 'PBIDesktop.exe' -or $info.CommandLine -notmatch 'powerbi.qa'){throw 'Not a scratch report'};$env:PATH='D:\bin;'+$env:PATH;$a=[Reflection.Assembly]::LoadFrom('D:\bin\Microsoft.PowerBI.AdomdClient.dll');$c=[Activator]::CreateInstance($a.GetType('Microsoft.AnalysisServices.AdomdClient.AdomdConnection'));$base="Data Source=localhost:$Port;Connect Timeout=5;";$c.ConnectionString=$base;$c.Open()
+try{$cmd=$c.CreateCommand();$cmd.CommandText='SELECT [CATALOG_NAME] FROM $SYSTEM.DBSCHEMA_CATALOGS';$rd=$cmd.ExecuteReader();if(!$rd.Read()){throw 'No model'};$name=$rd.GetString(0);$rd.Close();$c.Close();$c.ConnectionString=$base+'Initial Catalog='+$name+';';$c.Open()
+ function V($query,$want){$cmd=$c.CreateCommand();$cmd.CommandText=$query;$rd=$cmd.ExecuteReader();try{if(!$rd.Read()){throw 'No results'};$got=@(for($i=0;$i -lt $rd.FieldCount;$i++){[string]$rd.GetValue($i)}) -join ',';if($got -ne $want){throw "$got, expected $want"};$got}finally{$rd.Close()}}
+ V "EVALUATE ROW(`"SKUs`",[SKUs checked],`"Alerts`",[Threshold alerts],`"Gross`",[Gross target gap],`"Scenario`",[Scenario gap],`"All open`",[Gap after all arrivals],`"History rows`",COUNTROWS('Daily sales'))" '600,186,24550,16869,10095,16800'
+ V "EVALUATE CALCULATETABLE(ROW(`"SKUs`",[SKUs checked],`"Alerts`",[Threshold alerts],`"Gross`",[Gross target gap]),'Inventory'[Data source]=`"Microsoft WWI`")" '227,2,79'
+ foreach($pair in @(@(0,24550),@(25,20680),@(50,16869),@(75,13121),@(100,10095))){$pct=$pair[0];V "EVALUATE CALCULATETABLE(ROW(`"Gap`",[Scenario gap]),'Arrival assumption'[On-time share (%)]=${pct})" ([string]$pair[1])}
+ V "EVALUATE CALCULATETABLE(ROW(`"Stock`",[Stock on hand],`"Open`",[Open supply units],`"Sales`",[Invoiced units],`"PO`",MAX('Outstanding supply'[PO number])),'Inventory'[SKU]=184)" '38,41850,1975,2074'
+}finally{$c.Dispose()}
