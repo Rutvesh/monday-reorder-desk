@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "2b4567be3e5653c69067",
   "position": {
-    "x": 12,
-    "y": 690,
-    "z": 12,
-    "width": 214,
-    "height": 84,
-    "tabOrder": 12
+    "x": 16,
+    "y": 560,
+    "z": 7,
+    "width": 208,
+    "height": 140,
+    "tabOrder": 7
   },
   "visual": {
     "visualType": "textbox",
@@ -24,7 +24,33 @@
                       "fontFamily": "Segoe UI",
                       "fontSize": "9pt",
                       "fontWeight": "bold",
-                      "color": "#FFFFFF"
+                      "color": "#67747F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Historical demo window",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "10pt",
+                      "fontWeight": "normal",
+                      "color": "#96A4B3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "4-31 May 2016 sales",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "10pt",
+                      "fontWeight": "normal",
+                      "color": "#96A4B3"
                     }
                   }
                 ]
@@ -37,7 +63,7 @@
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",
                       "fontWeight": "normal",
-                      "color": "#FFFFFF"
+                      "color": "#96A4B3"
                     }
                   }
                 ]
@@ -50,7 +76,20 @@
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",
                       "fontWeight": "normal",
-                      "color": "#FFFFFF"
+                      "color": "#96A4B3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Not in extract: supplier, ETA, price, lead time",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "10pt",
+                      "fontWeight": "normal",
+                      "color": "#96A4B3"
                     }
                   }
                 ]
@@ -63,7 +102,7 @@
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",
                       "fontWeight": "normal",
-                      "color": "#FFFFFF"
+                      "color": "#96A4B3"
                     }
                   }
                 ]

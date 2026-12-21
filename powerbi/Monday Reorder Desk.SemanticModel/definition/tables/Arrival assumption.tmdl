@@ -10,4 +10,3 @@ table 'Arrival assumption'
 	partition 'Arrival assumption' = m
 		mode: import
 		source = Table.TransformColumnTypes(Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i442iNWJNjIFEqYgljmIZWhgEBsLAA==", BinaryEncoding.Base64), Compression.Deflate)), {"On-time share (%)"}), {{"On-time share (%)", Int64.Type}}, "en-US")
-

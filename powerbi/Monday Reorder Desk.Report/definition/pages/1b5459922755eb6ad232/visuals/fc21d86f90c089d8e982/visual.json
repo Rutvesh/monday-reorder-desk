@@ -3,11 +3,11 @@
   "name": "fc21d86f90c089d8e982",
   "position": {
     "x": 260,
-    "y": 220,
-    "z": 20,
+    "y": 216,
+    "z": 17,
     "width": 560,
-    "height": 176,
-    "tabOrder": 20
+    "height": 172,
+    "tabOrder": 17
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -91,7 +91,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#199e70'"
+                      "Value": "'#58A39B'"
                     }
                   }
                 }
@@ -115,7 +115,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#A8B9C9'"
+                      "Value": "'#96A4B3'"
                     }
                   }
                 }
@@ -153,7 +153,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#7E93A6'"
+                      "Value": "'#67747F'"
                     }
                   }
                 }
@@ -213,7 +213,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#18222F'"
+                      "Value": "'#151C26'"
                     }
                   }
                 }
@@ -244,7 +244,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#199e70'"
+                      "Value": "'#58A39B'"
                     }
                   }
                 }
@@ -253,7 +253,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "6D"
+                  "Value": "8D"
                 }
               }
             },
@@ -280,7 +280,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Open supply units  /  by buyer action'"
+                  "Value": "'Flagged open supply units  /  by buyer action'"
                 }
               }
             },
@@ -303,18 +303,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F6FA'"
-                    }
-                  }
-                }
-              }
-            },
-            "background": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F2B3B'"
+                      "Value": "'#E9EEF3'"
                     }
                   }
                 }
@@ -331,5 +320,62 @@
         }
       ]
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f52d944efe0b9e1ff799",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Inventory"
+              }
+            },
+            "Property": "Threshold flag"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "i",
+              "Entity": "Inventory",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "i"
+                          }
+                        },
+                        "Property": "Threshold flag"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "1L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

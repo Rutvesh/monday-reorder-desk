@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "fa62c6fc5944f05474ba",
   "position": {
-    "x": 254,
+    "x": 260,
     "y": 10,
-    "z": 12,
+    "z": 7,
     "width": 880,
     "height": 88,
-    "tabOrder": 12
+    "tabOrder": 7
   },
   "visual": {
     "visualType": "textbox",
@@ -32,12 +32,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Six live KPIs, share-of-alert bars and the daily trend. Click a bar to cross-filter the board.",
+                    "value": "Historical demo: 600 SKUs, 4-31 May 2016. Click a bar to filter; hover a KPI for its definition.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "11pt",
                       "fontWeight": "normal",
-                      "color": "#FFFFFF"
+                      "color": "#96A4B3"
                     }
                   }
                 ]

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "d963d8a26bf936495bb1",
   "position": {
-    "x": 256,
-    "y": 780,
-    "z": 27,
+    "x": 260,
+    "y": 762,
+    "z": 23,
     "width": 1152,
-    "height": 26,
-    "tabOrder": 27
+    "height": 44,
+    "tabOrder": 23
   },
   "visual": {
     "visualType": "textbox",
@@ -19,12 +19,38 @@
               {
                 "textRuns": [
                   {
-                    "value": "Select a buyer-action bar to filter the product list and sales trend. An arrival share is an assumption, not an ETA.",
+                    "value": "KPI DEFINITIONS: SKUS CHECKED = stock rows in scope · THRESHOLD ALERTS = on hand ≤ reorder level · GROSS TARGET GAP = target − on hand for flagged SKUs · SCENARIO GAP = per SKU max(0, gross gap − floor(open units × arrival share ÷ 100)), then summed · OPEN SUPPLY UNITS = ordered, not received · UNITS SOLD 28D = invoiced 4–31 May 2016. All gaps in units, not money.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10pt",
+                      "fontSize": "7.5pt",
                       "fontWeight": "normal",
-                      "color": "#7E93A6"
+                      "color": "#67747F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Scenario assumes that share of open PO units arrives on time, never a date. Hover charts for exact values. Reset filters: set every slicer to All / 50%.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "7.5pt",
+                      "fontWeight": "normal",
+                      "color": "#67747F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "URGENCY: 1 · Critical = out of stock or under 7 days cover · 2 · Attention = flagged · 3 · Healthy = above reorder level. Accent cards: red Critical, amber Attention, gold/teal support.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "7.5pt",
+                      "fontWeight": "normal",
+                      "color": "#67747F"
                     }
                   }
                 ]

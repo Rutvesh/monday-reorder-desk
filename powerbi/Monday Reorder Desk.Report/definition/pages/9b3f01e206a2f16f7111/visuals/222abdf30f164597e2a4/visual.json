@@ -3,11 +3,11 @@
   "name": "222abdf30f164597e2a4",
   "position": {
     "x": 1032,
-    "y": 524,
-    "z": 24,
+    "y": 520,
+    "z": 19,
     "width": 383,
-    "height": 116,
-    "tabOrder": 24
+    "height": 124,
+    "tabOrder": 19
   },
   "visual": {
     "visualType": "textbox",
@@ -24,7 +24,7 @@
                       "fontFamily": "Segoe UI",
                       "fontSize": "9pt",
                       "fontWeight": "bold",
-                      "color": "#F26B4B"
+                      "color": "#E0A63F"
                     }
                   }
                 ]
@@ -37,7 +37,7 @@
                       "fontFamily": "Segoe UI",
                       "fontSize": "18pt",
                       "fontWeight": "bold",
-                      "color": "#F2F6FA"
+                      "color": "#FFFFFF"
                     }
                   }
                 ]
@@ -45,12 +45,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Open units are not on hand. Confirm the delivery date before placing another order.",
+                    "value": "Open units are not on hand. Confirm the delivery date before placing another order. Supplier and ETA are not in the source extract.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "11pt",
                       "fontWeight": "normal",
-                      "color": "#A8B9C9"
+                      "color": "#96A4B3"
                     }
                   }
                 ]

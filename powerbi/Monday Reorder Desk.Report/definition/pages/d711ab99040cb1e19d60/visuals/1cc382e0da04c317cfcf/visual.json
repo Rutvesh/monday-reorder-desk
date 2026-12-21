@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "1cc382e0da04c317cfcf",
   "position": {
     "x": 260,
-    "y": 220,
-    "z": 20,
-    "height": 304,
+    "y": 216,
+    "z": 16,
     "width": 1155,
-    "tabOrder": 20
+    "height": 300,
+    "tabOrder": 16
   },
   "visual": {
     "visualType": "tableEx",
@@ -51,6 +51,34 @@
                       "Entity": "Inventory"
                     }
                   },
+                  "Property": "Urgency"
+                }
+              },
+              "queryRef": "Inventory.Urgency",
+              "nativeQueryRef": "Urgency"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Stock coverage (days)"
+                }
+              },
+              "queryRef": "Inventory.Stock coverage (days)",
+              "nativeQueryRef": "Stock coverage (days)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
                   "Property": "Stock condition"
                 }
               },
@@ -79,11 +107,11 @@
                       "Entity": "Inventory"
                     }
                   },
-                  "Property": "Gross gap"
+                  "Property": "Reorder quantity"
                 }
               },
-              "queryRef": "Inventory.Gross gap",
-              "nativeQueryRef": "Gross gap"
+              "queryRef": "Inventory.Reorder quantity",
+              "nativeQueryRef": "Reorder quantity"
             },
             {
               "field": {
@@ -101,17 +129,17 @@
             },
             {
               "field": {
-                "Measure": {
+                "Column": {
                   "Expression": {
                     "SourceRef": {
                       "Entity": "Inventory"
                     }
                   },
-                  "Property": "Scenario gap"
+                  "Property": "Gross gap"
                 }
               },
-              "queryRef": "Inventory.Scenario gap",
-              "nativeQueryRef": "Scenario gap"
+              "queryRef": "Inventory.Gross gap",
+              "nativeQueryRef": "Gross gap"
             },
             {
               "field": {
@@ -140,7 +168,20 @@
                     "Entity": "Inventory"
                   }
                 },
-                "Property": "Product"
+                "Property": "Urgency"
+              }
+            },
+            "direction": "Ascending"
+          },
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Inventory"
+                  }
+                },
+                "Property": "Gross gap"
               }
             },
             "direction": "Descending"
@@ -148,51 +189,41 @@
         ]
       }
     },
+    "drillFilterOtherVisuals": true,
     "objects": {
       "columnWidth": [
         {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "62D"
-                }
-              }
-            }
-          },
           "selector": {
             "metadata": "Inventory.SKU"
-          }
-        },
-        {
+          },
           "properties": {
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "258D"
+                  "Value": "54D"
                 }
               }
             }
-          },
+          }
+        },
+        {
           "selector": {
             "metadata": "Inventory.Product"
-          }
-        },
-        {
+          },
           "properties": {
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "138D"
+                  "Value": "218D"
                 }
               }
             }
-          },
-          "selector": {
-            "metadata": "Inventory.Stock condition"
           }
         },
         {
+          "selector": {
+            "metadata": "Inventory.Urgency"
+          },
           "properties": {
             "value": {
               "expr": {
@@ -201,126 +232,112 @@
                 }
               }
             }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Inventory.Stock coverage (days)"
           },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "96D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Inventory.Stock condition"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "118D"
+                }
+              }
+            }
+          }
+        },
+        {
           "selector": {
             "metadata": "Inventory.On hand"
-          }
-        },
-        {
+          },
           "properties": {
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "92D"
+                  "Value": "64D"
                 }
               }
             }
-          },
+          }
+        },
+        {
           "selector": {
-            "metadata": "Inventory.Gross gap"
-          }
-        },
-        {
+            "metadata": "Inventory.Reorder quantity"
+          },
           "properties": {
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "108D"
+                  "Value": "86D"
                 }
               }
             }
-          },
+          }
+        },
+        {
           "selector": {
             "metadata": "Inventory.Open PO units"
-          }
-        },
-        {
+          },
           "properties": {
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "100D"
+                  "Value": "84D"
                 }
               }
             }
-          },
+          }
+        },
+        {
           "selector": {
-            "metadata": "Inventory.Scenario gap"
-          }
-        },
-        {
+            "metadata": "Inventory.Gross gap"
+          },
           "properties": {
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "211D"
+                  "Value": "90D"
                 }
               }
             }
-          },
+          }
+        },
+        {
           "selector": {
             "metadata": "Inventory.Buyer action"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "259D"
+                }
+              }
+            }
           }
         }
       ],
       "columnFormatting": [
         {
-          "properties": {
-            "dataBars": {
-              "positiveColor": {
-                "solid": {
-                  "color": {
-                    "expr": {
-                      "Literal": {
-                        "Value": "'#d95926'"
-                      }
-                    }
-                  }
-                }
-              },
-              "negativeColor": {
-                "solid": {
-                  "color": {
-                    "expr": {
-                      "Literal": {
-                        "Value": "'#d95926'"
-                      }
-                    }
-                  }
-                }
-              },
-              "axisColor": {
-                "solid": {
-                  "color": {
-                    "expr": {
-                      "Literal": {
-                        "Value": "'#2A3A50'"
-                      }
-                    }
-                  }
-                }
-              },
-              "reverseDirection": {
-                "expr": {
-                  "Literal": {
-                    "Value": "false"
-                  }
-                }
-              },
-              "hideText": {
-                "expr": {
-                  "Literal": {
-                    "Value": "false"
-                  }
-                }
-              }
-            }
-          },
           "selector": {
             "metadata": "Inventory.Gross gap"
-          }
-        },
-        {
+          },
           "properties": {
             "dataBars": {
               "positiveColor": {
@@ -328,7 +345,7 @@
                   "color": {
                     "expr": {
                       "Literal": {
-                        "Value": "'#d95926'"
+                        "Value": "'#E0A63F'"
                       }
                     }
                   }
@@ -339,7 +356,7 @@
                   "color": {
                     "expr": {
                       "Literal": {
-                        "Value": "'#d95926'"
+                        "Value": "'#E0A63F'"
                       }
                     }
                   }
@@ -350,7 +367,7 @@
                   "color": {
                     "expr": {
                       "Literal": {
-                        "Value": "'#2A3A50'"
+                        "Value": "'#26323F'"
                       }
                     }
                   }
@@ -371,9 +388,19 @@
                 }
               }
             }
-          },
-          "selector": {
-            "metadata": "Inventory.Scenario gap"
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
           }
         }
       ]
@@ -394,7 +421,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#18222F'"
+                      "Value": "'#151C26'"
                     }
                   }
                 }
@@ -425,7 +452,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#d95926'"
+                      "Value": "'#E0A63F'"
                     }
                   }
                 }
@@ -434,7 +461,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "6D"
+                  "Value": "8D"
                 }
               }
             },
@@ -461,7 +488,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Flagged products  /  select a row to inspect its purchase lines'"
+                  "Value": "'Flagged products  /  Critical first, then largest gap  ·  right-click a SKU and choose Drill through → Item inspection'"
                 }
               }
             },
@@ -484,18 +511,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F6FA'"
-                    }
-                  }
-                }
-              }
-            },
-            "background": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F2B3B'"
+                      "Value": "'#E9EEF3'"
                     }
                   }
                 }
@@ -511,123 +527,6 @@
           }
         }
       ]
-    },
-    "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "fabb8846a000d40b0308",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Inventory"
-              }
-            },
-            "Property": "SKU"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "90434854e94c2e761905",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Inventory"
-              }
-            },
-            "Property": "Product"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "52f3c71ea947ba0cdd97",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Inventory"
-              }
-            },
-            "Property": "Stock condition"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "22020801704067da6ab9",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Inventory"
-              }
-            },
-            "Property": "On hand"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "61f6f99039b32820013b",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Inventory"
-              }
-            },
-            "Property": "Gross gap"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "305cc3b6a297590d0c50",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Inventory"
-              }
-            },
-            "Property": "Open PO units"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "924c9526e351696ad6d1",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Inventory"
-              }
-            },
-            "Property": "Scenario gap"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "2fe67e60da4383ca3b35",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Inventory"
-              }
-            },
-            "Property": "Buyer action"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
+    }
   }
 }

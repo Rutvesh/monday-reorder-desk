@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "f72be078a282516ff931",
   "position": {
-    "x": 256,
-    "y": 776,
-    "z": 26,
+    "x": 260,
+    "y": 774,
+    "z": 20,
     "width": 1152,
-    "height": 28,
-    "tabOrder": 26
+    "height": 32,
+    "tabOrder": 20
   },
   "visual": {
     "visualType": "textbox",
@@ -19,12 +19,25 @@
               {
                 "textRuns": [
                   {
-                    "value": "New item search clears the previous SKU and restores 50% arrival. Without a product selection, figures cover the current scope.",
+                    "value": "Units: stock, gaps and sales are sellable units. Priority: Critical = out of stock or under 7 days cover; Attention = other flagged; Healthy = above reorder level. Clear a slicer with its eraser icon; shared slicers sync across pages.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10pt",
+                      "fontSize": "8pt",
                       "fontWeight": "normal",
-                      "color": "#7E93A6"
+                      "color": "#67747F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Without a product selection, figures cover the current filter scope. Reorder quantity equals gross gap for a flagged SKU; confirm open supply first.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "8pt",
+                      "fontWeight": "normal",
+                      "color": "#67747F"
                     }
                   }
                 ]

@@ -4,10 +4,10 @@
   "position": {
     "x": 260,
     "y": 124,
-    "z": 15,
-    "width": 221,
+    "z": 10,
+    "width": 154,
     "height": 84,
-    "tabOrder": 15
+    "tabOrder": 10
   },
   "visual": {
     "visualType": "card",
@@ -48,7 +48,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "22D"
+                  "Value": "17D"
                 }
               }
             },
@@ -57,7 +57,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F6FA'"
+                      "Value": "'#E9EEF3'"
                     }
                   }
                 }
@@ -88,7 +88,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#A8B9C9'"
+                      "Value": "'#96A4B3'"
                     }
                   }
                 }
@@ -121,7 +121,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1B2738'"
+                      "Value": "'#19212C'"
                     }
                   }
                 }
@@ -152,7 +152,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#3987e5'"
+                      "Value": "'#E0A63F'"
                     }
                   }
                 }
@@ -161,7 +161,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "6D"
+                  "Value": "8D"
                 }
               }
             },

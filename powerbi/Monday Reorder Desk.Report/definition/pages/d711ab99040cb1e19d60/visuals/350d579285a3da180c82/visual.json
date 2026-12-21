@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "350d579285a3da180c82",
   "position": {
-    "x": 726,
+    "x": 842,
     "y": 124,
-    "z": 17,
-    "width": 221,
+    "z": 13,
+    "width": 182,
     "height": 84,
-    "tabOrder": 17
+    "tabOrder": 13
   },
   "visual": {
     "visualType": "card",
@@ -48,7 +48,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "22D"
+                  "Value": "20D"
                 }
               }
             },
@@ -57,7 +57,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F6FA'"
+                      "Value": "'#E9EEF3'"
                     }
                   }
                 }
@@ -88,7 +88,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#A8B9C9'"
+                      "Value": "'#96A4B3'"
                     }
                   }
                 }
@@ -121,7 +121,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1B2738'"
+                      "Value": "'#19212C'"
                     }
                   }
                 }
@@ -152,7 +152,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#199e70'"
+                      "Value": "'#58A39B'"
                     }
                   }
                 }
@@ -161,7 +161,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "6D"
+                  "Value": "8D"
                 }
               }
             },

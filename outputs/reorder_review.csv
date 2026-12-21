@@ -1,601 +1,601 @@
-sku,item,bin,on_hand,reorder_level,target_units,source,sales_28d,open_pos,open_po_units,flagged,gross_gap,gap_if_all_arrive,decision
-10263,Elastic webbing roll / Ivory / 25 mm,TX-11-22,9,128,384,Simulated textile,414,1,186,1,375,189,Confirm ETA; review residual
-10032,Interlock jersey roll / Moss / 5 m,TX-08-03,0,96,368,Simulated textile,320,0,0,1,368,368,Review purchase
-10166,Organza ribbon spool / Ivory / 15 mm,TX-10-14,3,96,312,Simulated textile,317,2,320,1,309,0,Confirm PO arrival
-10244,Satin ribbon spool / Slate / 18 mm,TX-04-21,12,75,315,Simulated textile,324,0,0,1,303,303,Review purchase
-10029,Canvas panel pack / Moss / 30 cm,TX-05-03,11,84,308,Simulated textile,324,1,148,1,297,149,Confirm ETA; review residual
-10066,Cotton thread cone / Ivory / 500 m,TX-06-06,23,64,320,Simulated textile,425,1,308,1,297,0,Confirm PO arrival
-10147,Viscose lining roll / Slate / 10 m,TX-03-13,8,96,304,Simulated textile,342,1,312,1,296,0,Confirm PO arrival
-10316,Satin ribbon spool / Moss / 24 mm,TX-04-27,57,98,350,Simulated textile,321,0,0,1,293,293,Review purchase
-10337,Cotton poplin roll / Slate / 20 m,TX-01-29,5,42,294,Simulated textile,312,2,312,1,289,0,Confirm PO arrival
-10063,Viscose lining roll / Ivory / 5 m,TX-03-06,0,65,286,Simulated textile,310,0,0,1,286,286,Review purchase
-10200,Interlock jersey roll / Indigo / 15 m,TX-08-17,7,84,280,Simulated textile,385,1,136,1,273,137,Confirm ETA; review residual
-10229,Cotton poplin roll / Saffron / 15 m,TX-01-20,60,70,322,Simulated textile,393,2,270,1,262,0,Confirm PO arrival
-10309,Piping cord coil / Sand / 5 mm,TX-09-26,123,128,384,Simulated textile,468,1,276,1,261,0,Confirm PO arrival
-10155,Elastic webbing roll / Slate / 20 mm,TX-11-13,0,80,250,Simulated textile,210,1,124,1,250,126,Confirm ETA; review residual
-10355,Bias binding reel / Ivory / 30 mm,TX-07-30,39,72,288,Simulated textile,267,2,256,1,249,0,Confirm PO arrival
-10202,Organza ribbon spool / Indigo / 25 mm,TX-10-17,32,56,280,Simulated textile,377,2,252,1,248,0,Confirm PO arrival
-10022,Organza ribbon spool / Sand / 10 mm,TX-10-02,76,84,322,Simulated textile,336,2,246,1,246,0,Confirm PO arrival
-10310,Organza ribbon spool / Sand / 40 mm,TX-10-26,47,104,286,Simulated textile,317,2,244,1,239,0,Confirm PO arrival
-10127,Bias binding reel / Moss / 18 mm,TX-07-11,15,88,253,Simulated textile,232,0,0,1,238,238,Review purchase
-10307,Bias binding reel / Sand / 30 mm,TX-07-26,40,60,276,Simulated textile,320,0,0,1,236,236,Review purchase
-10327,Viscose lining roll / Saffron / 20 m,TX-03-28,67,75,300,Simulated textile,391,1,248,1,233,0,Confirm PO arrival
-10246,Cotton thread cone / Slate / 1500 m,TX-06-21,28,80,260,Simulated textile,224,1,234,1,232,0,Confirm PO arrival
-10190,Organza ribbon spool / Teal / 15 mm,TX-10-16,46,65,273,Simulated textile,271,0,0,1,227,227,Review purchase
-10353,Canvas panel pack / Ivory / 90 cm,TX-05-30,39,72,264,Simulated textile,273,1,114,1,225,111,Confirm ETA; review residual
-10121,Cotton poplin roll / Moss / 10 m,TX-01-11,41,77,264,Simulated textile,263,2,224,1,223,0,Confirm PO arrival
-10118,Organza ribbon spool / Sand / 15 mm,TX-10-10,54,84,276,Simulated textile,312,0,0,1,222,222,Review purchase
-10361,Cotton poplin roll / Plum / 20 m,TX-01-31,20,48,240,Simulated textile,348,0,0,1,220,220,Review purchase
-10082,Organza ribbon spool / Plum / 10 mm,TX-10-07,9,66,220,Simulated textile,238,0,0,1,211,211,Review purchase
-10301,Cotton poplin roll / Sand / 20 m,TX-01-26,9,70,220,Simulated textile,262,2,216,1,211,0,Confirm PO arrival
-10277,Cotton poplin roll / Teal / 15 m,TX-01-24,84,84,294,Simulated textile,373,2,104,1,210,106,Confirm ETA; review residual
-10281,Canvas panel pack / Teal / 60 cm,TX-05-24,12,39,221,Simulated textile,342,1,104,1,209,105,Confirm ETA; review residual
-10328,Satin ribbon spool / Saffron / 24 mm,TX-04-28,7,72,216,Simulated textile,235,2,228,1,209,0,Confirm PO arrival
-10074,Twill tape reel / Plum / 10 mm,TX-02-07,61,91,260,Simulated textile,280,1,96,1,199,103,Confirm ETA; review residual
-10226,Organza ribbon spool / Moss / 25 mm,TX-10-19,11,70,210,Simulated textile,237,0,0,1,199,199,Review purchase
-10369,Piping cord coil / Plum / 5 mm,TX-09-31,66,66,264,Simulated textile,305,0,0,1,198,198,Review purchase
-10227,Elastic webbing roll / Moss / 25 mm,TX-11-19,1,36,198,Simulated textile,219,1,100,1,197,97,Confirm ETA; review residual
-10280,Satin ribbon spool / Teal / 18 mm,TX-04-24,0,65,195,Simulated textile,350,0,0,1,195,195,Review purchase
-10003,Viscose lining roll / Indigo / 5 m,TX-03-01,37,44,231,Simulated textile,281,1,216,1,194,0,Confirm PO arrival
-10119,Elastic webbing roll / Sand / 20 mm,TX-11-10,2,91,195,Simulated textile,297,1,96,1,193,97,Confirm ETA; review residual
-10289,Cotton poplin roll / Indigo / 20 m,TX-01-25,35,90,225,Simulated textile,316,0,0,1,190,190,Review purchase
-10094,Organza ribbon spool / Teal / 10 mm,TX-10-08,0,72,189,Simulated textile,205,2,192,1,189,0,Confirm PO arrival
-10249,Piping cord coil / Slate / 4 mm,TX-09-21,0,36,189,Simulated textile,209,0,0,1,189,189,Review purchase
-10039,Viscose lining roll / Saffron / 5 m,TX-03-04,4,36,192,Simulated textile,267,1,204,1,188,0,Confirm PO arrival
-10048,Linen swatch pack / Saffron / 10 pcs,TX-12-04,106,112,294,Simulated textile,312,1,198,1,188,0,Confirm PO arrival
-10219,Viscose lining roll / Moss / 15 m,TX-03-19,8,52,195,Simulated textile,362,1,204,1,187,0,Confirm PO arrival
-10183,Viscose lining roll / Teal / 10 m,TX-03-16,72,75,255,Simulated textile,440,1,198,1,183,0,Confirm PO arrival
-10354,Cotton thread cone / Ivory / 2000 m,TX-06-30,16,77,198,Simulated textile,264,1,184,1,182,0,Confirm PO arrival
-10274,Organza ribbon spool / Plum / 25 mm,TX-10-23,3,40,184,Simulated textile,180,2,184,1,181,0,Confirm PO arrival
-10013,Cotton poplin roll / Sand / 5 m,TX-01-02,5,42,182,Simulated textile,360,2,204,1,177,0,Confirm PO arrival
-10067,Bias binding reel / Ivory / 12 mm,TX-07-06,52,72,225,Simulated textile,211,2,204,1,173,0,Confirm PO arrival
-10111,Viscose lining roll / Sand / 10 m,TX-03-10,52,84,224,Simulated textile,343,1,192,1,172,0,Confirm PO arrival
-10083,Elastic webbing roll / Plum / 12 mm,TX-11-07,59,60,230,Simulated textile,237,1,84,1,171,87,Confirm ETA; review residual
-10373,Cotton poplin roll / Teal / 20 m,TX-01-32,0,54,171,Simulated textile,226,2,180,1,171,0,Confirm PO arrival
-10093,Piping cord coil / Teal / 2 mm,TX-09-08,30,30,200,Simulated textile,302,1,170,1,170,0,Confirm PO arrival
-10130,Organza ribbon spool / Moss / 15 mm,TX-10-11,13,39,182,Simulated textile,282,2,180,1,169,0,Confirm PO arrival
-10020,Interlock jersey roll / Sand / 5 m,TX-08-02,8,66,176,Simulated textile,298,1,80,1,168,88,Confirm ETA; review residual
-10101,Canvas panel pack / Indigo / 45 cm,TX-05-09,41,66,209,Simulated textile,296,1,80,1,168,88,Confirm ETA; review residual
-10172,Satin ribbon spool / Plum / 12 mm,TX-04-15,86,88,253,Simulated textile,261,0,0,1,167,167,Review purchase
-10262,Organza ribbon spool / Ivory / 25 mm,TX-10-22,13,27,180,Simulated textile,221,0,0,1,167,167,Review purchase
-10091,Bias binding reel / Teal / 12 mm,TX-07-08,32,36,198,Simulated textile,217,0,0,1,166,166,Review purchase
-10237,Piping cord coil / Saffron / 4 mm,TX-09-20,34,70,200,Simulated textile,275,1,168,1,166,0,Confirm PO arrival
-10002,Twill tape reel / Indigo / 10 mm,TX-02-01,36,60,200,Simulated textile,204,1,82,1,164,82,Confirm ETA; review residual
-10001,Cotton poplin roll / Indigo / 5 m,TX-01-01,0,54,162,Simulated textile,0,0,0,1,162,162,Review purchase
-10112,Satin ribbon spool / Sand / 12 mm,TX-04-10,15,66,176,Simulated textile,194,2,180,1,161,0,Confirm PO arrival
-10228,Linen swatch pack / Moss / 30 pcs,TX-12-19,10,27,171,Simulated textile,215,1,164,1,161,0,Confirm PO arrival
-10116,Interlock jersey roll / Sand / 10 m,TX-08-10,128,128,288,Simulated textile,382,1,160,1,160,0,Confirm PO arrival
-10253,Cotton poplin roll / Ivory / 15 m,TX-01-22,17,49,175,Simulated textile,171,0,0,1,158,158,Review purchase
-10021,Piping cord coil / Sand / 2 mm,TX-09-02,83,90,240,Simulated textile,363,1,160,1,157,0,Confirm PO arrival
-10265,Cotton poplin roll / Plum / 15 m,TX-01-23,67,84,224,Simulated textile,368,2,168,1,157,0,Confirm PO arrival
-10362,Twill tape reel / Plum / 25 mm,TX-02-31,12,55,165,Simulated textile,240,1,76,1,153,77,Confirm ETA; review residual
-10037,Cotton poplin roll / Saffron / 5 m,TX-01-04,15,44,165,Simulated textile,300,0,0,1,150,150,Review purchase
-10084,Linen swatch pack / Plum / 10 pcs,TX-12-07,19,24,168,Simulated textile,172,1,160,1,149,0,Confirm PO arrival
-10298,Organza ribbon spool / Indigo / 40 mm,TX-10-25,12,24,160,Simulated textile,211,0,0,1,148,148,Review purchase
-10273,Piping cord coil / Plum / 4 mm,TX-09-23,25,63,171,Simulated textile,287,1,156,1,146,0,Confirm PO arrival
-10174,Cotton thread cone / Plum / 1000 m,TX-06-15,10,66,154,Simulated textile,247,1,156,1,144,0,Confirm PO arrival
-10058,Organza ribbon spool / Slate / 10 mm,TX-10-05,2,45,144,Simulated textile,216,2,152,1,142,0,Confirm PO arrival
-10336,Linen swatch pack / Saffron / 40 pcs,TX-12-28,9,45,150,Simulated textile,383,1,150,1,141,0,Confirm PO arrival
-10100,Satin ribbon spool / Indigo / 12 mm,TX-04-09,15,44,154,Simulated textile,224,0,0,1,139,139,Review purchase
-10154,Organza ribbon spool / Slate / 15 mm,TX-10-13,53,80,192,Simulated textile,354,0,0,1,139,139,Review purchase
-10073,Cotton poplin roll / Plum / 5 m,TX-01-07,43,72,180,Simulated textile,268,0,0,1,137,137,Review purchase
-10010,Organza ribbon spool / Indigo / 10 mm,TX-10-01,57,64,192,Simulated textile,406,0,0,1,135,135,Review purchase
-10028,Satin ribbon spool / Moss / 6 mm,TX-04-03,47,56,182,Simulated textile,142,0,0,1,135,135,Review purchase
-10211,Bias binding reel / Sand / 25 mm,TX-07-18,29,63,162,Simulated textile,237,2,152,1,133,0,Confirm PO arrival
-10128,Interlock jersey roll / Moss / 10 m,TX-08-11,19,28,147,Simulated textile,138,1,64,1,128,64,Confirm ETA; review residual
-10136,Satin ribbon spool / Saffron / 12 mm,TX-04-12,23,30,150,Simulated textile,276,0,0,1,127,127,Review purchase
-10011,Elastic webbing roll / Indigo / 12 mm,TX-11-01,56,91,182,Simulated textile,309,1,64,1,126,62,Confirm ETA; review residual
-10156,Linen swatch pack / Slate / 20 pcs,TX-12-13,0,28,126,Simulated textile,153,1,132,1,126,0,Confirm PO arrival
-10137,Canvas panel pack / Saffron / 45 cm,TX-05-12,47,64,168,Simulated textile,256,1,60,1,121,61,Confirm ETA; review residual
-10342,Cotton thread cone / Slate / 2000 m,TX-06-29,0,44,121,Simulated textile,265,0,0,1,121,121,Review purchase
-10129,Piping cord coil / Moss / 3 mm,TX-09-11,10,50,130,Simulated textile,237,1,120,1,120,0,Confirm PO arrival
-10157,Cotton poplin roll / Ivory / 10 m,TX-01-14,30,42,150,Simulated textile,166,2,126,1,120,0,Confirm PO arrival
-10012,Linen swatch pack / Indigo / 10 pcs,TX-12-01,0,49,119,Simulated textile,138,1,120,1,119,0,Confirm PO arrival
-10103,Bias binding reel / Indigo / 18 mm,TX-07-09,35,56,154,Simulated textile,235,2,136,1,119,0,Confirm PO arrival
-10201,Piping cord coil / Indigo / 4 mm,TX-09-17,102,104,221,Simulated textile,325,1,124,1,119,0,Confirm PO arrival
-10291,Viscose lining roll / Indigo / 20 m,TX-03-25,26,36,144,Simulated textile,166,1,120,1,118,0,Confirm PO arrival
-10344,Interlock jersey roll / Slate / 20 m,TX-08-29,2,24,120,Simulated textile,139,1,60,1,118,58,Confirm ETA; review residual
-10220,Satin ribbon spool / Moss / 18 mm,TX-04-19,23,42,140,Simulated textile,293,2,120,1,117,0,Confirm PO arrival
-10030,Cotton thread cone / Moss / 500 m,TX-06-03,40,48,156,Simulated textile,106,1,132,1,116,0,Confirm PO arrival
-10334,Organza ribbon spool / Saffron / 40 mm,TX-10-28,5,64,120,Simulated textile,149,0,0,1,115,115,Review purchase
-10217,Cotton poplin roll / Moss / 15 m,TX-01-19,30,54,144,Simulated textile,265,0,0,1,114,114,Review purchase
-10308,Interlock jersey roll / Sand / 20 m,TX-08-26,14,56,128,Simulated textile,162,1,56,1,114,58,Confirm ETA; review residual
-10075,Viscose lining roll / Plum / 5 m,TX-03-07,2,30,115,Simulated textile,100,1,118,1,113,0,Confirm PO arrival
-10102,Cotton thread cone / Indigo / 1000 m,TX-06-09,83,98,196,Simulated textile,355,1,128,1,113,0,Confirm PO arrival
-10311,Elastic webbing roll / Sand / 38 mm,TX-11-26,0,42,112,Simulated textile,150,0,0,1,112,112,Review purchase
-10109,Cotton poplin roll / Sand / 10 m,TX-01-10,9,30,114,Simulated textile,173,0,0,1,105,105,Review purchase
-10218,Twill tape reel / Moss / 20 mm,TX-02-19,0,40,104,Simulated textile,183,1,48,1,104,56,Confirm ETA; review residual
-10292,Satin ribbon spool / Indigo / 24 mm,TX-04-25,23,24,126,Simulated textile,120,2,120,1,103,0,Confirm PO arrival
-10145,Cotton poplin roll / Slate / 10 m,TX-01-13,28,50,130,Simulated textile,255,0,0,1,102,102,Review purchase
-10238,Organza ribbon spool / Saffron / 25 mm,TX-10-20,6,18,108,Simulated textile,145,2,104,1,102,0,Confirm PO arrival
-10164,Interlock jersey roll / Ivory / 10 m,TX-08-14,25,30,126,Simulated textile,171,1,48,1,101,53,Confirm ETA; review residual
-10325,Cotton poplin roll / Saffron / 20 m,TX-01-28,29,40,130,Simulated textile,227,0,0,1,101,101,Review purchase
-10245,Canvas panel pack / Slate / 60 cm,TX-05-21,26,42,126,Simulated textile,203,1,50,1,100,50,Confirm ETA; review residual
-10070,Organza ribbon spool / Ivory / 10 mm,TX-10-06,35,35,133,Simulated textile,129,2,48,1,98,50,Confirm ETA; review residual
-10236,Interlock jersey roll / Saffron / 15 m,TX-08-20,14,40,112,Simulated textile,199,1,48,1,98,50,Confirm ETA; review residual
-10148,Satin ribbon spool / Slate / 12 mm,TX-04-13,31,36,126,Simulated textile,255,2,102,1,95,0,Confirm PO arrival
-10064,Satin ribbon spool / Ivory / 6 mm,TX-04-06,5,42,98,Simulated textile,121,0,0,1,93,93,Review purchase
-10076,Satin ribbon spool / Plum / 6 mm,TX-04-07,35,56,128,Simulated textile,225,2,96,1,93,0,Confirm PO arrival
-10138,Cotton thread cone / Saffron / 1000 m,TX-06-12,71,72,162,Simulated textile,227,1,92,1,91,0,Confirm PO arrival
-10185,Canvas panel pack / Teal / 45 cm,TX-05-16,60,60,150,Simulated textile,277,0,0,1,90,90,Review purchase
-10049,Cotton poplin roll / Slate / 5 m,TX-01-05,0,32,88,Simulated textile,229,2,120,1,88,0,Confirm PO arrival
-10092,Interlock jersey roll / Teal / 5 m,TX-08-08,20,36,108,Simulated textile,215,1,40,1,88,48,Confirm ETA; review residual
-10055,Bias binding reel / Slate / 12 mm,TX-07-05,30,36,117,Simulated textile,212,0,0,1,87,87,Review purchase
-10031,Bias binding reel / Moss / 12 mm,TX-07-03,47,49,133,Simulated textile,164,2,92,1,86,0,Confirm PO arrival
-10192,Linen swatch pack / Teal / 20 pcs,TX-12-16,14,36,99,Simulated textile,257,1,88,1,85,0,Confirm PO arrival
-10323,Elastic webbing roll / Moss / 38 mm,TX-11-27,96,96,180,Simulated textile,223,1,96,1,84,0,Confirm PO arrival
-10110,Twill tape reel / Sand / 15 mm,TX-02-10,12,15,95,Simulated textile,111,1,42,1,83,41,Confirm ETA; review residual
-10056,Interlock jersey roll / Slate / 5 m,TX-08-05,22,24,104,Simulated textile,183,1,40,1,82,42,Confirm ETA; review residual
-10256,Satin ribbon spool / Ivory / 18 mm,TX-04-22,2,36,84,Simulated textile,108,2,92,1,82,0,Confirm PO arrival
-10271,Bias binding reel / Plum / 25 mm,TX-07-23,37,42,119,Simulated textile,171,0,0,1,82,82,Review purchase
-10290,Twill tape reel / Indigo / 25 mm,TX-02-25,0,20,80,Simulated textile,107,1,40,1,80,40,Confirm ETA; review residual
-10125,Canvas panel pack / Moss / 45 cm,TX-05-11,0,18,78,Simulated textile,160,1,80,1,78,0,Confirm PO arrival
-10335,Elastic webbing roll / Saffron / 38 mm,TX-11-28,1,18,78,Simulated textile,138,1,40,1,77,37,Confirm ETA; review residual
-10146,Twill tape reel / Slate / 15 mm,TX-02-13,41,54,117,Simulated textile,186,1,40,1,76,36,Confirm ETA; review residual
-10199,Bias binding reel / Indigo / 25 mm,TX-07-17,19,20,95,Simulated textile,124,0,0,1,76,76,Review purchase
-10272,Interlock jersey roll / Plum / 15 m,TX-08-23,74,80,150,Simulated textile,241,1,40,1,76,36,Confirm ETA; review residual
-10352,Satin ribbon spool / Ivory / 24 mm,TX-04-30,3,36,78,Simulated textile,136,0,0,1,75,75,Review purchase
-10364,Satin ribbon spool / Plum / 24 mm,TX-04-31,2,28,77,Simulated textile,185,2,76,1,75,0,Confirm PO arrival
-10319,Bias binding reel / Moss / 30 mm,TX-07-27,16,35,90,Simulated textile,0,2,84,1,74,0,Confirm PO arrival
-10019,Bias binding reel / Sand / 12 mm,TX-07-02,4,32,76,Simulated textile,81,0,0,1,72,72,Review purchase
-10300,Linen swatch pack / Indigo / 40 pcs,TX-12-25,20,20,92,Simulated textile,67,1,76,1,72,0,Confirm PO arrival
-10038,Twill tape reel / Saffron / 10 mm,TX-02-04,27,36,96,Simulated textile,130,1,36,1,69,33,Confirm ETA; review residual
-10040,Satin ribbon spool / Saffron / 6 mm,TX-04-04,21,30,90,Simulated textile,102,2,72,1,69,0,Confirm PO arrival
-10371,Elastic webbing roll / Plum / 38 mm,TX-11-31,11,12,80,Simulated textile,67,1,34,1,69,35,Confirm ETA; review residual
-10187,Bias binding reel / Teal / 18 mm,TX-07-16,0,12,68,Simulated textile,85,2,32,1,68,36,Confirm ETA; review residual
-10346,Organza ribbon spool / Slate / 40 mm,TX-10-29,28,28,96,Simulated textile,91,2,68,1,68,0,Confirm PO arrival
-10299,Elastic webbing roll / Indigo / 38 mm,TX-11-25,10,25,75,Simulated textile,99,1,36,1,65,29,Confirm ETA; review residual
-10254,Twill tape reel / Ivory / 20 mm,TX-02-22,12,12,76,Simulated textile,81,1,30,1,64,34,Confirm ETA; review residual
-10255,Viscose lining roll / Ivory / 15 m,TX-03-22,16,25,80,Simulated textile,110,1,80,1,64,0,Confirm PO arrival
-10085,Cotton poplin roll / Teal / 5 m,TX-01-08,2,20,65,Simulated textile,134,2,68,1,63,0,Confirm PO arrival
-10191,Elastic webbing roll / Teal / 20 mm,TX-11-16,7,20,70,Simulated textile,128,1,32,1,63,31,Confirm ETA; review residual
-10264,Linen swatch pack / Ivory / 30 pcs,TX-12-22,3,15,66,Simulated textile,60,1,96,1,63,0,Confirm PO arrival
-184,Shipping carton (Brown) 305x305x305mm,D-3,38,50,100,Microsoft WWI,1975,1,41850,1,62,0,Confirm PO arrival
-10024,Linen swatch pack / Sand / 10 pcs,TX-12-02,28,28,88,Simulated textile,71,0,0,1,60,60,Review purchase
-10165,Piping cord coil / Ivory / 3 mm,TX-09-14,7,12,66,Simulated textile,98,1,60,1,59,0,Confirm PO arrival
-10182,Twill tape reel / Teal / 15 mm,TX-02-16,1,18,60,Simulated textile,117,1,30,1,59,29,Confirm ETA; review residual
-10318,Cotton thread cone / Moss / 2000 m,TX-06-27,11,35,70,Simulated textile,102,1,68,1,59,0,Confirm PO arrival
-10181,Cotton poplin roll / Teal / 10 m,TX-01-16,47,49,105,Simulated textile,158,0,0,1,58,58,Review purchase
-10208,Satin ribbon spool / Sand / 18 mm,TX-04-18,21,21,77,Simulated textile,155,0,0,1,56,56,Review purchase
-10282,Cotton thread cone / Teal / 1500 m,TX-06-24,2,9,54,Simulated textile,52,1,72,1,52,0,Confirm PO arrival
-10343,Bias binding reel / Slate / 30 mm,TX-07-29,12,32,64,Simulated textile,97,0,0,1,52,52,Review purchase
-10163,Bias binding reel / Ivory / 18 mm,TX-07-14,14,28,64,Simulated textile,113,0,0,1,50,50,Review purchase
-10004,Satin ribbon spool / Indigo / 6 mm,TX-04-01,5,24,54,Simulated textile,73,2,54,1,49,0,Confirm PO arrival
-10184,Satin ribbon spool / Teal / 12 mm,TX-04-16,12,24,60,Simulated textile,105,2,50,1,48,0,Confirm PO arrival
-10372,Linen swatch pack / Plum / 40 pcs,TX-12-31,0,12,48,Simulated textile,0,1,48,1,48,0,Confirm PO arrival
-10120,Linen swatch pack / Sand / 20 pcs,TX-12-10,9,12,54,Simulated textile,80,1,48,1,45,0,Confirm PO arrival
-10235,Bias binding reel / Saffron / 25 mm,TX-07-20,2,9,45,Simulated textile,60,0,0,1,43,43,Review purchase
-10345,Piping cord coil / Slate / 5 mm,TX-09-29,7,16,50,Simulated textile,70,1,60,1,43,0,Confirm PO arrival
-10046,Organza ribbon spool / Saffron / 10 mm,TX-10-04,3,21,45,Simulated textile,71,0,0,1,42,42,Review purchase
-10047,Elastic webbing roll / Saffron / 12 mm,TX-11-04,9,9,51,Simulated textile,72,1,24,1,42,18,Confirm ETA; review residual
-10231,Viscose lining roll / Saffron / 15 m,TX-03-20,18,18,60,Simulated textile,80,0,0,1,42,42,Review purchase
-10193,Cotton poplin roll / Indigo / 15 m,TX-01-17,10,14,50,Simulated textile,68,2,72,1,40,0,Confirm PO arrival
-10057,Piping cord coil / Slate / 2 mm,TX-09-05,0,16,36,Simulated textile,72,1,56,1,36,0,Confirm PO arrival
-10173,Canvas panel pack / Plum / 45 cm,TX-05-15,3,6,38,Simulated textile,74,1,16,1,35,19,Confirm ETA; review residual
-10175,Bias binding reel / Plum / 18 mm,TX-07-15,0,12,34,Simulated textile,48,2,36,1,34,0,Confirm PO arrival
-10247,Bias binding reel / Slate / 25 mm,TX-07-21,0,8,32,Simulated textile,43,2,32,1,32,0,Confirm PO arrival
-10283,Bias binding reel / Teal / 25 mm,TX-07-24,1,6,30,Simulated textile,39,2,32,1,29,0,Confirm PO arrival
-10065,Canvas panel pack / Ivory / 30 cm,TX-05-06,1,8,28,Simulated textile,86,1,12,1,27,15,Confirm ETA; review residual
-10139,Bias binding reel / Saffron / 18 mm,TX-07-12,6,6,32,Simulated textile,45,2,36,1,26,0,Confirm PO arrival
-10209,Canvas panel pack / Sand / 60 cm,TX-05-18,6,16,32,Simulated textile,86,1,12,1,26,14,Confirm ETA; review residual
-10370,Organza ribbon spool / Plum / 40 mm,TX-10-31,10,15,36,Simulated textile,76,0,0,1,26,26,Review purchase
-10363,Viscose lining roll / Plum / 20 m,TX-03-31,6,8,30,Simulated textile,41,1,36,1,24,0,Confirm PO arrival
-10317,Canvas panel pack / Moss / 90 cm,TX-05-27,1,6,24,Simulated textile,71,1,12,1,23,11,Confirm ETA; review residual
-10162,Cotton thread cone / Ivory / 1000 m,TX-06-14,21,21,42,Simulated textile,69,0,0,1,21,21,Review purchase
-10210,Cotton thread cone / Sand / 1500 m,TX-06-18,8,10,28,Simulated textile,57,1,32,1,20,0,Confirm PO arrival
-86,"""The Gu"" red shirt XML tag t-shirt (White) 5XL",K-1,3,5,20,Microsoft WWI,540,1,45216,1,17,0,Confirm PO arrival
-10326,Twill tape reel / Saffron / 25 mm,TX-02-28,5,6,20,Simulated textile,46,1,8,1,15,7,Confirm ETA; review residual
-1,USB missile launcher (Green),L-1,175609,20,100,Microsoft WWI,215,0,0,0,0,0,Above reorder level
-2,USB rocket launcher (Gray),L-1,165538,20,100,Microsoft WWI,130,0,0,0,0,0,Above reorder level
-3,Office cube periscope (Black),L-2,253190,10,120,Microsoft WWI,1250,0,0,0,0,0,Above reorder level
-4,USB food flash drive - sushi roll,L-3,208109,5,100,Microsoft WWI,154,0,0,0,0,0,Above reorder level
-5,USB food flash drive - hamburger,L-3,199064,5,100,Microsoft WWI,135,0,0,0,0,0,Above reorder level
-6,USB food flash drive - hot dog,L-3,196995,5,100,Microsoft WWI,118,0,0,0,0,0,Above reorder level
-7,USB food flash drive - pizza slice,L-3,205295,5,100,Microsoft WWI,90,0,0,0,0,0,Above reorder level
-8,USB food flash drive - dim sum 10 drive variety pack,L-3,412277,10,200,Microsoft WWI,97,0,0,0,0,0,Above reorder level
-9,USB food flash drive - banana,L-3,192749,5,100,Microsoft WWI,105,0,0,0,0,0,Above reorder level
-10,USB food flash drive - chocolate bar,L-3,222572,5,100,Microsoft WWI,137,0,0,0,0,0,Above reorder level
-11,USB food flash drive - cookie,L-3,203148,5,100,Microsoft WWI,138,0,0,0,0,0,Above reorder level
-12,USB food flash drive - donut,L-3,200406,5,100,Microsoft WWI,133,0,0,0,0,0,Above reorder level
-13,USB food flash drive - shrimp cocktail,L-3,197453,5,100,Microsoft WWI,149,0,0,0,0,0,Above reorder level
-14,USB food flash drive - fortune cookie,L-3,192358,5,100,Microsoft WWI,142,0,0,0,0,0,Above reorder level
-15,USB food flash drive - dessert 10 drive variety pack,L-3,398290,10,200,Microsoft WWI,148,0,0,0,0,0,Above reorder level
-16,DBA joke mug - mind if I join you? (White),K-9,51836,15,40,Microsoft WWI,125,0,0,0,0,0,Above reorder level
-17,DBA joke mug - mind if I join you? (Black),K-9,62428,15,40,Microsoft WWI,156,0,0,0,0,0,Above reorder level
-18,DBA joke mug - daaaaaa-ta (White),K-9,89207,15,40,Microsoft WWI,124,0,0,0,0,0,Above reorder level
-19,DBA joke mug - daaaaaa-ta (Black),K-9,68800,15,40,Microsoft WWI,185,0,0,0,0,0,Above reorder level
-20,DBA joke mug - you might be a DBA if (White),K-9,66722,15,40,Microsoft WWI,126,0,0,0,0,0,Above reorder level
-21,DBA joke mug - you might be a DBA if (Black),K-9,68683,15,40,Microsoft WWI,166,0,0,0,0,0,Above reorder level
-22,DBA joke mug - it depends (White),K-9,72747,15,40,Microsoft WWI,104,0,0,0,0,0,Above reorder level
-23,DBA joke mug - it depends (Black),K-9,56283,15,40,Microsoft WWI,145,0,0,0,0,0,Above reorder level
-24,DBA joke mug - I will get you in order (White),K-9,57083,15,40,Microsoft WWI,136,0,0,0,0,0,Above reorder level
-25,DBA joke mug - I will get you in order (Black),K-9,47106,15,40,Microsoft WWI,143,0,0,0,0,0,Above reorder level
-26,DBA joke mug - SELECT caffeine FROM mug (White),K-9,61071,15,40,Microsoft WWI,159,0,0,0,0,0,Above reorder level
-27,DBA joke mug - SELECT caffeine FROM mug (Black),K-9,47747,15,40,Microsoft WWI,140,0,0,0,0,0,Above reorder level
-28,DBA joke mug - two types of DBAs (White),K-9,53851,15,40,Microsoft WWI,69,0,0,0,0,0,Above reorder level
-29,DBA joke mug - two types of DBAs (Black),K-9,80978,15,40,Microsoft WWI,100,0,0,0,0,0,Above reorder level
-30,Developer joke mug - Oct 31 = Dec 25 (White),K-9,49248,15,40,Microsoft WWI,129,0,0,0,0,0,Above reorder level
-31,Developer joke mug - Oct 31 = Dec 25 (Black),K-9,79604,15,40,Microsoft WWI,202,0,0,0,0,0,Above reorder level
-32,Developer joke mug - that's a hardware problem (White),K-9,47512,15,40,Microsoft WWI,85,0,0,0,0,0,Above reorder level
-33,Developer joke mug - that's a hardware problem (Black),K-9,60005,15,40,Microsoft WWI,142,0,0,0,0,0,Above reorder level
-34,Developer joke mug - fun was unexpected at this time (White),K-9,65583,15,40,Microsoft WWI,136,0,0,0,0,0,Above reorder level
-35,Developer joke mug - fun was unexpected at this time (Black),K-9,75803,15,40,Microsoft WWI,242,0,0,0,0,0,Above reorder level
-36,Developer joke mug - when your hammer is C++ (White),K-9,49459,15,40,Microsoft WWI,119,0,0,0,0,0,Above reorder level
-37,Developer joke mug - when your hammer is C++ (Black),K-9,61318,15,40,Microsoft WWI,108,0,0,0,0,0,Above reorder level
-38,Developer joke mug - inheritance is the OO way to become wealthy (White),K-9,58431,15,40,Microsoft WWI,152,0,0,0,0,0,Above reorder level
-39,Developer joke mug - inheritance is the OO way to become wealthy (Black),K-9,66353,15,40,Microsoft WWI,128,0,0,0,0,0,Above reorder level
-40,"Developer joke mug - (hip, hip, array) (White)",K-9,82969,15,40,Microsoft WWI,147,0,0,0,0,0,Above reorder level
-41,"Developer joke mug - (hip, hip, array) (Black)",K-9,79138,15,40,Microsoft WWI,169,0,0,0,0,0,Above reorder level
-42,Developer joke mug - understanding recursion requires understanding recursion (White),K-9,61075,15,40,Microsoft WWI,111,0,0,0,0,0,Above reorder level
-43,Developer joke mug - understanding recursion requires understanding recursion (Black),K-9,59174,15,40,Microsoft WWI,179,0,0,0,0,0,Above reorder level
-44,Developer joke mug - there are 10 types of people in the world (White),K-9,76861,15,40,Microsoft WWI,117,0,0,0,0,0,Above reorder level
-45,Developer joke mug - there are 10 types of people in the world (Black),K-9,54430,15,40,Microsoft WWI,183,0,0,0,0,0,Above reorder level
-46,Developer joke mug - a foo walks into a bar (White),K-9,85243,15,40,Microsoft WWI,209,0,0,0,0,0,Above reorder level
-47,Developer joke mug - a foo walks into a bar (Black),K-9,57652,15,40,Microsoft WWI,184,0,0,0,0,0,Above reorder level
-48,Developer joke mug - this code was generated by a tool (White),K-9,65779,15,40,Microsoft WWI,176,0,0,0,0,0,Above reorder level
-49,Developer joke mug - this code was generated by a tool (Black),K-9,51545,15,40,Microsoft WWI,128,0,0,0,0,0,Above reorder level
-50,Developer joke mug - old C developers never die (White),K-9,81085,15,40,Microsoft WWI,127,0,0,0,0,0,Above reorder level
-51,Developer joke mug - old C developers never die (Black),K-9,47656,15,40,Microsoft WWI,104,0,0,0,0,0,Above reorder level
-52,IT joke mug - keyboard not found … press F1 to continue (White),K-9,51289,15,40,Microsoft WWI,116,0,0,0,0,0,Above reorder level
-53,IT joke mug - keyboard not found … press F1 to continue (Black),K-9,58061,15,40,Microsoft WWI,121,0,0,0,0,0,Above reorder level
-54,IT joke mug - that behavior is by design (White),K-9,95786,15,40,Microsoft WWI,204,0,0,0,0,0,Above reorder level
-55,IT joke mug - that behavior is by design (Black),K-9,83130,15,40,Microsoft WWI,175,0,0,0,0,0,Above reorder level
-56,IT joke mug - hardware: part of the computer that can be kicked (White),K-9,59403,15,40,Microsoft WWI,189,0,0,0,0,0,Above reorder level
-57,IT joke mug - hardware: part of the computer that can be kicked (Black),K-9,72743,15,40,Microsoft WWI,171,0,0,0,0,0,Above reorder level
-58,RC toy sedan car with remote control (Black) 1/50 scale,J-12,174043,20,100,Microsoft WWI,171,0,0,0,0,0,Above reorder level
-59,RC toy sedan car with remote control (Red) 1/50 scale,J-12,190946,20,100,Microsoft WWI,165,0,0,0,0,0,Above reorder level
-60,RC toy sedan car with remote control (Blue) 1/50 scale,J-12,165484,20,100,Microsoft WWI,127,0,0,0,0,0,Above reorder level
-61,RC toy sedan car with remote control (Green) 1/50 scale,J-12,163823,20,100,Microsoft WWI,116,0,0,0,0,0,Above reorder level
-62,RC toy sedan car with remote control (Yellow) 1/50 scale,J-12,180856,20,100,Microsoft WWI,159,0,0,0,0,0,Above reorder level
-63,RC toy sedan car with remote control (Pink) 1/50 scale,J-12,190886,20,100,Microsoft WWI,117,0,0,0,0,0,Above reorder level
-64,RC vintage American toy coupe with remote control (Red) 1/50 scale,J-12,213248,20,100,Microsoft WWI,170,0,0,0,0,0,Above reorder level
-65,RC vintage American toy coupe with remote control (Black) 1/50 scale,J-12,164183,20,100,Microsoft WWI,158,0,0,0,0,0,Above reorder level
-66,RC big wheel monster truck with remote control (Black) 1/50 scale,J-12,172525,20,100,Microsoft WWI,96,0,0,0,0,0,Above reorder level
-67,Ride on toy sedan car (Black) 1/12 scale,J-13,93588,10,50,Microsoft WWI,127,0,0,0,0,0,Above reorder level
-68,Ride on toy sedan car (Red) 1/12 scale,J-13,90953,10,50,Microsoft WWI,173,0,0,0,0,0,Above reorder level
-69,Ride on toy sedan car (Blue) 1/12 scale,J-13,96791,10,50,Microsoft WWI,199,0,0,0,0,0,Above reorder level
-70,Ride on toy sedan car (Green) 1/12 scale,J-13,83287,10,50,Microsoft WWI,124,0,0,0,0,0,Above reorder level
-71,Ride on toy sedan car (Yellow) 1/12 scale,J-13,112020,10,50,Microsoft WWI,163,0,0,0,0,0,Above reorder level
-72,Ride on toy sedan car (Pink) 1/12 scale,J-13,116147,10,50,Microsoft WWI,135,0,0,0,0,0,Above reorder level
-73,Ride on vintage American toy coupe (Red) 1/12 scale,J-13,106477,10,50,Microsoft WWI,117,0,0,0,0,0,Above reorder level
-74,Ride on vintage American toy coupe (Black) 1/12 scale,J-13,80341,10,50,Microsoft WWI,161,0,0,0,0,0,Above reorder level
-75,Ride on big wheel monster truck (Black) 1/12 scale,J-14,80823,10,50,Microsoft WWI,145,0,0,0,0,0,Above reorder level
-76,"""The Gu"" red shirt XML tag t-shirt (White) 3XS",K-1,129929,5,20,Microsoft WWI,1836,0,0,0,0,0,Above reorder level
-77,"""The Gu"" red shirt XML tag t-shirt (White) XXS",K-1,27,5,20,Microsoft WWI,516,1,40812,0,0,0,Above reorder level
-78,"""The Gu"" red shirt XML tag t-shirt (White) XS",K-1,16,5,20,Microsoft WWI,540,1,44004,0,0,0,Above reorder level
-79,"""The Gu"" red shirt XML tag t-shirt (White) S",K-1,24895,5,20,Microsoft WWI,2148,0,0,0,0,0,Above reorder level
-80,"""The Gu"" red shirt XML tag t-shirt (White) M",K-1,20,5,20,Microsoft WWI,948,1,21972,0,0,0,Above reorder level
-81,"""The Gu"" red shirt XML tag t-shirt (White) L",K-1,106773,5,20,Microsoft WWI,1488,0,0,0,0,0,Above reorder level
-82,"""The Gu"" red shirt XML tag t-shirt (White) XL",K-1,6706,5,20,Microsoft WWI,2232,0,0,0,0,0,Above reorder level
-83,"""The Gu"" red shirt XML tag t-shirt (White) XXL",K-1,224185,5,20,Microsoft WWI,1596,0,0,0,0,0,Above reorder level
-84,"""The Gu"" red shirt XML tag t-shirt (White) 3XL",K-1,5439,5,20,Microsoft WWI,1992,0,0,0,0,0,Above reorder level
-85,"""The Gu"" red shirt XML tag t-shirt (White) 4XL",K-1,56210,5,20,Microsoft WWI,1332,0,0,0,0,0,Above reorder level
-87,"""The Gu"" red shirt XML tag t-shirt (White) 6XL",K-1,53392,5,20,Microsoft WWI,1716,0,0,0,0,0,Above reorder level
-88,"""The Gu"" red shirt XML tag t-shirt (White) 7XL",K-1,148350,5,20,Microsoft WWI,2316,0,0,0,0,0,Above reorder level
-89,"""The Gu"" red shirt XML tag t-shirt (Black) 3XS",K-2,81703,5,20,Microsoft WWI,1644,0,0,0,0,0,Above reorder level
-90,"""The Gu"" red shirt XML tag t-shirt (Black) XXS",K-2,75663,5,20,Microsoft WWI,2412,0,0,0,0,0,Above reorder level
-91,"""The Gu"" red shirt XML tag t-shirt (Black) XS",K-2,76373,5,20,Microsoft WWI,2232,0,0,0,0,0,Above reorder level
-92,"""The Gu"" red shirt XML tag t-shirt (Black) S",K-2,82253,5,20,Microsoft WWI,1020,0,0,0,0,0,Above reorder level
-93,"""The Gu"" red shirt XML tag t-shirt (Black) M",K-2,277914,5,20,Microsoft WWI,1944,0,0,0,0,0,Above reorder level
-94,"""The Gu"" red shirt XML tag t-shirt (Black) L",K-2,157255,5,20,Microsoft WWI,1320,0,0,0,0,0,Above reorder level
-95,"""The Gu"" red shirt XML tag t-shirt (Black) XL",K-2,48,5,20,Microsoft WWI,960,1,21924,0,0,0,Above reorder level
-96,"""The Gu"" red shirt XML tag t-shirt (Black) XXL",K-2,402445,5,20,Microsoft WWI,1368,0,0,0,0,0,Above reorder level
-97,"""The Gu"" red shirt XML tag t-shirt (Black) 3XL",K-2,525771,5,20,Microsoft WWI,1428,0,0,0,0,0,Above reorder level
-98,"""The Gu"" red shirt XML tag t-shirt (Black) 4XL",K-2,25,5,20,Microsoft WWI,552,1,44604,0,0,0,Above reorder level
-99,"""The Gu"" red shirt XML tag t-shirt (Black) 5XL",K-2,282132,5,20,Microsoft WWI,1668,0,0,0,0,0,Above reorder level
-100,"""The Gu"" red shirt XML tag t-shirt (Black) 6XL",K-2,277863,5,20,Microsoft WWI,1368,0,0,0,0,0,Above reorder level
-101,"""The Gu"" red shirt XML tag t-shirt (Black) 7XL",K-2,51036,5,20,Microsoft WWI,2040,0,0,0,0,0,Above reorder level
-102,Alien officer hoodie (Black) XL,K-3,6702,5,10,Microsoft WWI,182,0,0,0,0,0,Above reorder level
-103,Alien officer hoodie (Black) XXL,K-3,13020,5,10,Microsoft WWI,133,0,0,0,0,0,Above reorder level
-104,Alien officer hoodie (Black) 3XL,K-3,14596,5,10,Microsoft WWI,145,0,0,0,0,0,Above reorder level
-105,Alien officer hoodie (Black) 4XL,K-3,23213,5,10,Microsoft WWI,96,0,0,0,0,0,Above reorder level
-106,Alien officer hoodie (Black) 5XL,K-3,10874,5,10,Microsoft WWI,160,0,0,0,0,0,Above reorder level
-107,Superhero action jacket (Blue) 3XS,K-4,10843,5,10,Microsoft WWI,127,0,0,0,0,0,Above reorder level
-108,Superhero action jacket (Blue) XXS,K-4,6342,5,10,Microsoft WWI,180,0,0,0,0,0,Above reorder level
-109,Superhero action jacket (Blue) XS,K-4,27052,5,10,Microsoft WWI,154,0,0,0,0,0,Above reorder level
-110,Superhero action jacket (Blue) S,K-4,19426,5,10,Microsoft WWI,173,0,0,0,0,0,Above reorder level
-111,Superhero action jacket (Blue) M,K-4,8498,5,10,Microsoft WWI,155,0,0,0,0,0,Above reorder level
-112,Superhero action jacket (Blue) L,K-4,11076,5,10,Microsoft WWI,127,0,0,0,0,0,Above reorder level
-113,Superhero action jacket (Blue) XL,K-4,7057,5,10,Microsoft WWI,111,0,0,0,0,0,Above reorder level
-114,Superhero action jacket (Blue) XXL,K-4,6971,5,10,Microsoft WWI,84,0,0,0,0,0,Above reorder level
-115,Superhero action jacket (Blue) 3XL,K-4,16909,5,10,Microsoft WWI,149,0,0,0,0,0,Above reorder level
-116,Superhero action jacket (Blue) 4XL,K-4,10988,5,10,Microsoft WWI,98,0,0,0,0,0,Above reorder level
-117,Superhero action jacket (Blue) 5XL,K-4,14824,5,10,Microsoft WWI,120,0,0,0,0,0,Above reorder level
-118,Dinosaur battery-powered slippers (Green) S,K-5,58218,10,30,Microsoft WWI,188,0,0,0,0,0,Above reorder level
-119,Dinosaur battery-powered slippers (Green) M,K-5,49638,10,30,Microsoft WWI,198,0,0,0,0,0,Above reorder level
-120,Dinosaur battery-powered slippers (Green) L,K-5,68104,10,30,Microsoft WWI,165,0,0,0,0,0,Above reorder level
-121,Dinosaur battery-powered slippers (Green) XL,K-5,39597,10,30,Microsoft WWI,189,0,0,0,0,0,Above reorder level
-122,Ogre battery-powered slippers (Green) S,K-5,38905,10,30,Microsoft WWI,134,0,0,0,0,0,Above reorder level
-123,Ogre battery-powered slippers (Green) M,K-5,45839,10,30,Microsoft WWI,131,0,0,0,0,0,Above reorder level
-124,Ogre battery-powered slippers (Green) L,K-5,40953,10,30,Microsoft WWI,133,0,0,0,0,0,Above reorder level
-125,Ogre battery-powered slippers (Green) XL,K-5,39732,10,30,Microsoft WWI,121,0,0,0,0,0,Above reorder level
-126,Plush shark slippers (Gray) S,K-5,44071,10,30,Microsoft WWI,165,0,0,0,0,0,Above reorder level
-127,Plush shark slippers (Gray) M,K-5,41393,10,30,Microsoft WWI,159,0,0,0,0,0,Above reorder level
-128,Plush shark slippers (Gray) L,K-5,64026,10,30,Microsoft WWI,133,0,0,0,0,0,Above reorder level
-129,Plush shark slippers (Gray) XL,K-5,49855,10,30,Microsoft WWI,155,0,0,0,0,0,Above reorder level
-130,Furry gorilla with big eyes slippers (Black) S,K-5,60311,10,30,Microsoft WWI,121,0,0,0,0,0,Above reorder level
-131,Furry gorilla with big eyes slippers (Black) M,K-5,37392,10,30,Microsoft WWI,196,0,0,0,0,0,Above reorder level
-132,Furry gorilla with big eyes slippers (Black) L,K-5,43436,10,30,Microsoft WWI,154,0,0,0,0,0,Above reorder level
-133,Furry gorilla with big eyes slippers (Black) XL,K-5,56220,10,30,Microsoft WWI,186,0,0,0,0,0,Above reorder level
-134,Animal with big feet slippers (Brown) S,K-5,41994,10,30,Microsoft WWI,102,0,0,0,0,0,Above reorder level
-135,Animal with big feet slippers (Brown) M,K-5,37481,10,30,Microsoft WWI,135,0,0,0,0,0,Above reorder level
-136,Animal with big feet slippers (Brown) L,K-5,39284,10,30,Microsoft WWI,171,0,0,0,0,0,Above reorder level
-137,Animal with big feet slippers (Brown) XL,K-5,45624,10,30,Microsoft WWI,170,0,0,0,0,0,Above reorder level
-138,Furry animal socks (Pink) S,K-6,501745,20,100,Microsoft WWI,1740,0,0,0,0,0,Above reorder level
-139,Furry animal socks (Pink) M,K-6,126418,20,100,Microsoft WWI,1476,0,0,0,0,0,Above reorder level
-140,Furry animal socks (Pink) L,K-6,570360,20,100,Microsoft WWI,2376,0,0,0,0,0,Above reorder level
-141,Furry animal socks (Pink) XL,K-6,328315,20,100,Microsoft WWI,1704,0,0,0,0,0,Above reorder level
-142,Halloween zombie mask (Light Brown) S,K-7,323812,12,150,Microsoft WWI,2112,0,0,0,0,0,Above reorder level
-143,Halloween zombie mask (Light Brown) M,K-7,378187,12,150,Microsoft WWI,1176,0,0,0,0,0,Above reorder level
-144,Halloween zombie mask (Light Brown) L,K-7,379166,12,150,Microsoft WWI,1404,0,0,0,0,0,Above reorder level
-145,Halloween zombie mask (Light Brown) XL,K-7,248519,12,150,Microsoft WWI,1452,0,0,0,0,0,Above reorder level
-146,Halloween skull mask (Gray) S,K-7,327221,12,150,Microsoft WWI,1968,0,0,0,0,0,Above reorder level
-147,Halloween skull mask (Gray) M,K-7,354456,12,150,Microsoft WWI,1464,0,0,0,0,0,Above reorder level
-148,Halloween skull mask (Gray) L,K-7,274041,12,150,Microsoft WWI,1464,0,0,0,0,0,Above reorder level
-149,Halloween skull mask (Gray) XL,K-7,229551,12,150,Microsoft WWI,1332,0,0,0,0,0,Above reorder level
-150,Pack of 12 action figures (variety),K-8,31743,5,20,Microsoft WWI,119,0,0,0,0,0,Above reorder level
-151,Pack of 12 action figures (male),K-8,37881,5,20,Microsoft WWI,143,0,0,0,0,0,Above reorder level
-152,Pack of 12 action figures (female),K-8,31300,5,20,Microsoft WWI,104,0,0,0,0,0,Above reorder level
-153,Small sized bubblewrap roll 10m,D-1,168635,20,50,Microsoft WWI,1780,0,0,0,0,0,Above reorder level
-154,Medium sized bubblewrap roll 20m,D-1,105320,20,50,Microsoft WWI,1930,0,0,0,0,0,Above reorder level
-155,Large sized bubblewrap roll 50m,D-1,440171,20,50,Microsoft WWI,660,0,0,0,0,0,Above reorder level
-156,10 mm Double sided bubble wrap 10m,D-1,172675,20,50,Microsoft WWI,1130,0,0,0,0,0,Above reorder level
-157,10 mm Double sided bubble wrap 20m,D-1,46925,20,50,Microsoft WWI,1750,0,0,0,0,0,Above reorder level
-158,10 mm Double sided bubble wrap 50m,D-1,26193,20,50,Microsoft WWI,1490,0,0,0,0,0,Above reorder level
-159,20 mm Double sided bubble wrap 10m,D-1,48746,20,50,Microsoft WWI,1540,0,0,0,0,0,Above reorder level
-160,20 mm Double sided bubble wrap 20m,D-1,250461,20,50,Microsoft WWI,1140,0,0,0,0,0,Above reorder level
-161,20 mm Double sided bubble wrap 50m,D-1,188962,20,50,Microsoft WWI,1380,0,0,0,0,0,Above reorder level
-162,32 mm Double sided bubble wrap 10m,D-1,269785,20,50,Microsoft WWI,1670,0,0,0,0,0,Above reorder level
-163,32 mm Double sided bubble wrap 20m,D-1,108019,20,50,Microsoft WWI,1290,0,0,0,0,0,Above reorder level
-164,32 mm Double sided bubble wrap 50m,D-1,68906,20,50,Microsoft WWI,1330,0,0,0,0,0,Above reorder level
-165,10 mm Anti static bubble wrap (Blue) 10m,D-1,187313,20,50,Microsoft WWI,1430,0,0,0,0,0,Above reorder level
-166,10 mm Anti static bubble wrap (Blue) 20m,D-1,149668,20,50,Microsoft WWI,1660,0,0,0,0,0,Above reorder level
-167,10 mm Anti static bubble wrap (Blue) 50m,D-1,308519,20,50,Microsoft WWI,1800,0,0,0,0,0,Above reorder level
-168,20 mm Anti static bubble wrap (Blue) 10m,D-1,112946,20,50,Microsoft WWI,770,0,0,0,0,0,Above reorder level
-169,20 mm Anti static bubble wrap (Blue) 20m,D-1,68707,20,50,Microsoft WWI,1500,0,0,0,0,0,Above reorder level
-170,20 mm Anti static bubble wrap (Blue) 50m,D-1,274265,20,50,Microsoft WWI,1710,0,0,0,0,0,Above reorder level
-171,32 mm Anti static bubble wrap (Blue) 10m,D-1,128136,20,50,Microsoft WWI,1380,0,0,0,0,0,Above reorder level
-172,32 mm Anti static bubble wrap (Blue) 20m,D-1,291347,20,50,Microsoft WWI,1290,0,0,0,0,0,Above reorder level
-173,32 mm Anti static bubble wrap (Blue) 50m,D-1,103958,20,50,Microsoft WWI,1230,0,0,0,0,0,Above reorder level
-174,Bubblewrap dispenser (Black) 1.5m,D-2,8879,2,3,Microsoft WWI,166,0,0,0,0,0,Above reorder level
-175,Bubblewrap dispenser (Blue) 1.5m,D-2,15106,2,3,Microsoft WWI,98,0,0,0,0,0,Above reorder level
-176,Bubblewrap dispenser (Red) 1.5m,D-2,41251,2,3,Microsoft WWI,145,0,0,0,0,0,Above reorder level
-177,Shipping carton (Brown) 413x285x187mm,D-3,58292,50,100,Microsoft WWI,3950,0,0,0,0,0,Above reorder level
-178,Shipping carton (Brown) 500x310x310mm,D-3,117043,50,100,Microsoft WWI,3150,0,0,0,0,0,Above reorder level
-179,Shipping carton (Brown) 229x229x229mm,D-3,214030,50,100,Microsoft WWI,3550,0,0,0,0,0,Above reorder level
-180,Shipping carton (Brown) 279x254x217mm,D-3,318572,50,100,Microsoft WWI,4650,0,0,0,0,0,Above reorder level
-181,Shipping carton (Brown) 356x229x229mm,D-3,64432,50,100,Microsoft WWI,5725,0,0,0,0,0,Above reorder level
-182,Shipping carton (Brown) 457x279x279mm,D-3,326007,50,100,Microsoft WWI,2825,0,0,0,0,0,Above reorder level
-183,Shipping carton (Brown) 480x270x320mm,D-3,62224,50,100,Microsoft WWI,4725,0,0,0,0,0,Above reorder level
-185,Shipping carton (Brown) 356x356x279mm,D-3,723037,50,100,Microsoft WWI,5025,0,0,0,0,0,Above reorder level
-186,Shipping carton (Brown) 457x457x457mm,D-3,422709,50,100,Microsoft WWI,3750,0,0,0,0,0,Above reorder level
-187,Express post box 5kg (White) 350x280x130mm,D-3,1034169,50,100,Microsoft WWI,4600,0,0,0,0,0,Above reorder level
-188,3 kg Courier post bag (White) 300x190x95mm,D-3,208903,50,100,Microsoft WWI,3625,0,0,0,0,0,Above reorder level
-189,Clear packaging tape 48mmx75m,D-4,324375,20,50,Microsoft WWI,4004,0,0,0,0,0,Above reorder level
-190,Clear packaging tape 48mmx100m,D-4,50246,20,50,Microsoft WWI,2580,0,0,0,0,0,Above reorder level
-191,Black and orange fragile despatch tape 48mmx75m,D-4,686530,20,50,Microsoft WWI,4140,0,0,0,0,0,Above reorder level
-192,Black and orange fragile despatch tape 48mmx100m,D-4,618169,20,50,Microsoft WWI,6192,0,0,0,0,0,Above reorder level
-193,Black and orange glass with care despatch tape 48mmx75m,D-4,50,20,50,Microsoft WWI,1152,1,67296,0,0,0,Above reorder level
-194,Black and orange glass with care despatch tape  48mmx100m,D-4,204993,20,50,Microsoft WWI,3648,0,0,0,0,0,Above reorder level
-195,Black and orange handle with care despatch tape  48mmx75m,D-4,59592,20,50,Microsoft WWI,2832,0,0,0,0,0,Above reorder level
-196,Black and orange handle with care despatch tape  48mmx100m,D-4,654741,20,50,Microsoft WWI,3720,0,0,0,0,0,Above reorder level
-197,Black and orange this way up despatch tape 48mmx75m,D-4,263108,20,50,Microsoft WWI,2184,0,0,0,0,0,Above reorder level
-198,Black and orange this way up despatch tape  48mmx100m,D-4,54862,20,50,Microsoft WWI,4032,0,0,0,0,0,Above reorder level
-199,Black and yellow heavy despatch tape  48mmx75m,D-4,5447,20,50,Microsoft WWI,2808,0,0,0,0,0,Above reorder level
-200,Black and yellow heavy despatch tape 48mmx100m,D-4,56445,20,50,Microsoft WWI,5328,0,0,0,0,0,Above reorder level
-201,Red and white urgent despatch tape 48mmx75m,D-4,153241,20,50,Microsoft WWI,2472,0,0,0,0,0,Above reorder level
-202,Red and white urgent  heavy despatch tape  48mmx100m,D-4,68654,20,50,Microsoft WWI,4656,0,0,0,0,0,Above reorder level
-203,Tape dispenser (Black),D-4,4253,20,30,Microsoft WWI,1840,0,0,0,0,0,Above reorder level
-204,Tape dispenser (Red),D-4,24,20,30,Microsoft WWI,460,1,32600,0,0,0,Above reorder level
-205,Tape dispenser (Blue),D-4,169152,20,30,Microsoft WWI,1790,0,0,0,0,0,Above reorder level
-206,Permanent marker black 5mm nib (Black) 5mm,D-5,306414,50,200,Microsoft WWI,2412,0,0,0,0,0,Above reorder level
-207,Permanent marker blue 5mm nib (Blue) 5mm,D-5,250156,50,200,Microsoft WWI,2148,0,0,0,0,0,Above reorder level
-208,Permanent marker red 5mm nib (Red) 5mm,D-5,251435,50,200,Microsoft WWI,1908,0,0,0,0,0,Above reorder level
-209,Packing knife with metal insert blade (Yellow) 9mm,D-7,104161,20,50,Microsoft WWI,845,0,0,0,0,0,Above reorder level
-210,Packing knife with metal insert blade (Yellow) 18mm,D-7,128179,20,50,Microsoft WWI,805,0,0,0,0,0,Above reorder level
-211,Small 9mm replacement blades 9mm,D-7,273217,20,50,Microsoft WWI,1580,0,0,0,0,0,Above reorder level
-212,Large  replacement blades 18mm,D-7,248979,20,50,Microsoft WWI,1630,0,0,0,0,0,Above reorder level
-213,Air cushion film 200mmx100mm 325m,D-8,20946,20,30,Microsoft WWI,143,0,0,0,0,0,Above reorder level
-214,Air cushion film 200mmx200mm 325m,D-8,16642,20,30,Microsoft WWI,131,0,0,0,0,0,Above reorder level
-215,Air cushion machine (Blue),D-8,12530,1,2,Microsoft WWI,203,0,0,0,0,0,Above reorder level
-216,Void fill 100 L bag (White) 100L,D-9,47902,10,40,Microsoft WWI,2030,0,0,0,0,0,Above reorder level
-217,Void fill 200 L bag (White) 200L,D-9,128916,10,40,Microsoft WWI,2160,0,0,0,0,0,Above reorder level
-218,Void fill 300 L bag (White) 300L,D-9,107072,10,40,Microsoft WWI,1270,0,0,0,0,0,Above reorder level
-219,Void fill 400 L bag (White) 400L,D-9,108124,10,40,Microsoft WWI,1800,0,0,0,0,0,Above reorder level
-220,Novelty chilli chocolates 250g,CH-1,90360,240,500,Microsoft WWI,2784,0,0,0,0,0,Above reorder level
-221,Novelty chilli chocolates 500g,CH-2,48228,120,250,Microsoft WWI,1800,0,0,0,0,0,Above reorder level
-222,Chocolate beetles 250g,CH-3,69336,240,500,Microsoft WWI,5256,0,0,0,0,0,Above reorder level
-223,Chocolate echidnas 250g,CH-4,74256,240,500,Microsoft WWI,2568,0,0,0,0,0,Above reorder level
-224,Chocolate frogs 250g,CH-5,67488,240,500,Microsoft WWI,2784,0,0,0,0,0,Above reorder level
-225,Chocolate sharks 250g,CH-6,119560,240,500,Microsoft WWI,4272,0,0,0,0,0,Above reorder level
-226,White chocolate snow balls 250g,CH-7,155856,240,500,Microsoft WWI,3048,0,0,0,0,0,Above reorder level
-227,White chocolate moon rocks 250g,CH-8,245352,240,500,Microsoft WWI,3432,0,0,0,0,0,Above reorder level
-10005,Canvas panel pack / Indigo / 30 cm,TX-05-01,195,72,171,Simulated textile,298,0,0,0,0,0,Above reorder level
-10006,Cotton thread cone / Indigo / 500 m,TX-06-01,53,18,66,Simulated textile,114,0,0,0,0,0,Above reorder level
-10007,Bias binding reel / Indigo / 12 mm,TX-07-01,48,40,125,Simulated textile,119,2,36,0,0,0,Above reorder level
-10008,Interlock jersey roll / Indigo / 5 m,TX-08-01,37,21,63,Simulated textile,53,1,40,0,0,0,Above reorder level
-10009,Piping cord coil / Indigo / 2 mm,TX-09-01,327,128,416,Simulated textile,374,0,0,0,0,0,Above reorder level
-10014,Twill tape reel / Sand / 10 mm,TX-02-02,66,20,65,Simulated textile,112,0,0,0,0,0,Above reorder level
-10015,Viscose lining roll / Sand / 5 m,TX-03-02,115,30,130,Simulated textile,252,0,0,0,0,0,Above reorder level
-10016,Satin ribbon spool / Sand / 6 mm,TX-04-02,9,6,42,Simulated textile,50,1,16,0,0,0,Above reorder level
-10017,Canvas panel pack / Sand / 30 cm,TX-05-02,258,98,308,Simulated textile,290,1,66,0,0,0,Above reorder level
-10018,Cotton thread cone / Sand / 500 m,TX-06-02,276,80,260,Simulated textile,240,0,0,0,0,0,Above reorder level
-10023,Elastic webbing roll / Sand / 12 mm,TX-11-02,106,48,96,Simulated textile,152,0,0,0,0,0,Above reorder level
-10025,Cotton poplin roll / Moss / 5 m,TX-01-03,50,24,45,Simulated textile,84,1,4,0,0,0,Above reorder level
-10026,Twill tape reel / Moss / 10 mm,TX-02-03,47,12,45,Simulated textile,69,1,4,0,0,0,Above reorder level
-10027,Viscose lining roll / Moss / 5 m,TX-03-03,83,49,133,Simulated textile,160,0,0,0,0,0,Above reorder level
-10033,Piping cord coil / Moss / 2 mm,TX-09-03,235,112,336,Simulated textile,337,0,0,0,0,0,Above reorder level
-10034,Organza ribbon spool / Moss / 10 mm,TX-10-03,56,28,105,Simulated textile,139,2,24,0,0,0,Above reorder level
-10035,Elastic webbing roll / Moss / 12 mm,TX-11-03,142,60,216,Simulated textile,219,1,88,0,0,0,Above reorder level
-10036,Linen swatch pack / Moss / 10 pcs,TX-12-03,154,24,144,Simulated textile,183,0,0,0,0,0,Above reorder level
-10041,Canvas panel pack / Saffron / 30 cm,TX-05-04,32,25,115,Simulated textile,142,0,0,0,0,0,Above reorder level
-10042,Cotton thread cone / Saffron / 500 m,TX-06-04,120,64,200,Simulated textile,185,0,0,0,0,0,Above reorder level
-10043,Bias binding reel / Saffron / 12 mm,TX-07-04,69,18,120,Simulated textile,137,2,26,0,0,0,Above reorder level
-10044,Interlock jersey roll / Saffron / 5 m,TX-08-04,201,48,240,Simulated textile,308,1,48,0,0,0,Above reorder level
-10045,Piping cord coil / Saffron / 2 mm,TX-09-04,109,56,168,Simulated textile,227,0,0,0,0,0,Above reorder level
-10050,Twill tape reel / Slate / 10 mm,TX-02-05,50,12,51,Simulated textile,74,0,0,0,0,0,Above reorder level
-10051,Viscose lining roll / Slate / 5 m,TX-03-05,22,6,22,Simulated textile,47,0,0,0,0,0,Above reorder level
-10052,Satin ribbon spool / Slate / 6 mm,TX-04-05,256,55,231,Simulated textile,220,1,12,0,0,0,Above reorder level
-10053,Canvas panel pack / Slate / 30 cm,TX-05-05,265,66,264,Simulated textile,279,1,12,0,0,0,Above reorder level
-10054,Cotton thread cone / Slate / 500 m,TX-06-05,235,80,336,Simulated textile,0,0,0,0,0,0,Above reorder level
-10059,Elastic webbing roll / Slate / 12 mm,TX-11-05,100,32,136,Simulated textile,160,0,0,0,0,0,Above reorder level
-10060,Linen swatch pack / Slate / 10 pcs,TX-12-05,22,15,39,Simulated textile,68,0,0,0,0,0,Above reorder level
-10061,Cotton poplin roll / Ivory / 5 m,TX-01-06,75,63,126,Simulated textile,200,2,24,0,0,0,Above reorder level
-10062,Twill tape reel / Ivory / 10 mm,TX-02-06,210,80,210,Simulated textile,205,1,2,0,0,0,Above reorder level
-10068,Interlock jersey roll / Ivory / 5 m,TX-08-06,128,56,112,Simulated textile,174,0,0,0,0,0,Above reorder level
-10069,Piping cord coil / Ivory / 2 mm,TX-09-06,103,33,132,Simulated textile,291,0,0,0,0,0,Above reorder level
-10071,Elastic webbing roll / Ivory / 12 mm,TX-11-06,29,9,30,Simulated textile,56,1,12,0,0,0,Above reorder level
-10072,Linen swatch pack / Ivory / 10 pcs,TX-12-06,80,77,187,Simulated textile,224,0,0,0,0,0,Above reorder level
-10077,Canvas panel pack / Plum / 30 cm,TX-05-07,277,65,273,Simulated textile,282,0,0,0,0,0,Above reorder level
-10078,Cotton thread cone / Plum / 500 m,TX-06-07,225,88,275,Simulated textile,213,0,0,0,0,0,Above reorder level
-10079,Bias binding reel / Plum / 12 mm,TX-07-07,62,30,65,Simulated textile,97,1,4,0,0,0,Above reorder level
-10080,Interlock jersey roll / Plum / 5 m,TX-08-07,231,98,210,Simulated textile,281,1,16,0,0,0,Above reorder level
-10081,Piping cord coil / Plum / 2 mm,TX-09-07,203,33,231,Simulated textile,240,0,0,0,0,0,Above reorder level
-10086,Twill tape reel / Teal / 10 mm,TX-02-08,98,77,275,Simulated textile,189,0,0,0,0,0,Above reorder level
-10087,Viscose lining roll / Teal / 5 m,TX-03-08,172,96,216,Simulated textile,298,0,0,0,0,0,Above reorder level
-10088,Satin ribbon spool / Teal / 6 mm,TX-04-08,63,49,105,Simulated textile,156,2,20,0,0,0,Above reorder level
-10089,Canvas panel pack / Teal / 30 cm,TX-05-08,176,88,253,Simulated textile,263,1,88,0,0,0,Above reorder level
-10090,Cotton thread cone / Teal / 500 m,TX-06-08,74,20,90,Simulated textile,100,0,0,0,0,0,Above reorder level
-10095,Elastic webbing roll / Teal / 12 mm,TX-11-08,85,24,108,Simulated textile,141,0,0,0,0,0,Above reorder level
-10096,Linen swatch pack / Teal / 10 pcs,TX-12-08,120,96,272,Simulated textile,363,0,0,0,0,0,Above reorder level
-10097,Cotton poplin roll / Indigo / 10 m,TX-01-09,95,27,117,Simulated textile,208,1,8,0,0,0,Above reorder level
-10098,Twill tape reel / Indigo / 15 mm,TX-02-09,103,20,105,Simulated textile,82,1,12,0,0,0,Above reorder level
-10099,Viscose lining roll / Indigo / 10 m,TX-03-09,26,21,60,Simulated textile,58,0,0,0,0,0,Above reorder level
-10104,Interlock jersey roll / Indigo / 10 m,TX-08-09,115,48,120,Simulated textile,181,0,0,0,0,0,Above reorder level
-10105,Piping cord coil / Indigo / 3 mm,TX-09-09,182,48,256,Simulated textile,417,0,0,0,0,0,Above reorder level
-10106,Organza ribbon spool / Indigo / 15 mm,TX-10-09,243,77,253,Simulated textile,254,1,6,0,0,0,Above reorder level
-10107,Elastic webbing roll / Indigo / 20 mm,TX-11-09,239,104,208,Simulated textile,0,0,0,0,0,0,Above reorder level
-10108,Linen swatch pack / Indigo / 20 pcs,TX-12-09,140,88,242,Simulated textile,256,0,0,0,0,0,Above reorder level
-10113,Canvas panel pack / Sand / 45 cm,TX-05-10,236,112,210,Simulated textile,433,0,0,0,0,0,Above reorder level
-10114,Cotton thread cone / Sand / 1000 m,TX-06-10,21,18,96,Simulated textile,125,0,0,0,0,0,Above reorder level
-10115,Bias binding reel / Sand / 18 mm,TX-07-10,144,98,224,Simulated textile,279,2,36,0,0,0,Above reorder level
-10117,Piping cord coil / Sand / 3 mm,TX-09-10,64,44,121,Simulated textile,246,0,0,0,0,0,Above reorder level
-10122,Twill tape reel / Moss / 15 mm,TX-02-11,188,32,176,Simulated textile,163,0,0,0,0,0,Above reorder level
-10123,Viscose lining roll / Moss / 10 m,TX-03-11,45,20,90,Simulated textile,107,0,0,0,0,0,Above reorder level
-10124,Satin ribbon spool / Moss / 12 mm,TX-04-11,76,56,152,Simulated textile,198,2,36,0,0,0,Above reorder level
-10126,Cotton thread cone / Moss / 1000 m,TX-06-11,221,78,286,Simulated textile,303,0,0,0,0,0,Above reorder level
-10131,Elastic webbing roll / Moss / 20 mm,TX-11-11,149,36,240,Simulated textile,276,0,0,0,0,0,Above reorder level
-10132,Linen swatch pack / Moss / 20 pcs,TX-12-11,27,24,72,Simulated textile,133,0,0,0,0,0,Above reorder level
-10133,Cotton poplin roll / Saffron / 10 m,TX-01-12,41,32,64,Simulated textile,115,1,12,0,0,0,Above reorder level
-10134,Twill tape reel / Saffron / 15 mm,TX-02-12,34,15,42,Simulated textile,70,1,24,0,0,0,Above reorder level
-10135,Viscose lining roll / Saffron / 10 m,TX-03-12,224,56,210,Simulated textile,249,0,0,0,0,0,Above reorder level
-10140,Interlock jersey roll / Saffron / 10 m,TX-08-12,108,66,165,Simulated textile,234,0,0,0,0,0,Above reorder level
-10141,Piping cord coil / Saffron / 3 mm,TX-09-12,88,80,304,Simulated textile,425,0,0,0,0,0,Above reorder level
-10142,Organza ribbon spool / Saffron / 15 mm,TX-10-12,96,32,96,Simulated textile,104,1,6,0,0,0,Above reorder level
-10143,Elastic webbing roll / Saffron / 20 mm,TX-11-12,57,33,209,Simulated textile,292,1,168,0,0,0,Above reorder level
-10144,Linen swatch pack / Saffron / 20 pcs,TX-12-12,23,6,34,Simulated textile,43,0,0,0,0,0,Above reorder level
-10149,Canvas panel pack / Slate / 45 cm,TX-05-13,245,42,266,Simulated textile,378,0,0,0,0,0,Above reorder level
-10150,Cotton thread cone / Slate / 1000 m,TX-06-13,110,30,102,Simulated textile,163,0,0,0,0,0,Above reorder level
-10151,Bias binding reel / Slate / 18 mm,TX-07-13,91,35,126,Simulated textile,159,2,18,0,0,0,Above reorder level
-10152,Interlock jersey roll / Slate / 10 m,TX-08-13,32,28,64,Simulated textile,84,1,60,0,0,0,Above reorder level
-10153,Piping cord coil / Slate / 3 mm,TX-09-13,41,14,46,Simulated textile,79,0,0,0,0,0,Above reorder level
-10158,Twill tape reel / Ivory / 15 mm,TX-02-14,27,14,42,Simulated textile,44,0,0,0,0,0,Above reorder level
-10159,Viscose lining roll / Ivory / 10 m,TX-03-14,23,10,32,Simulated textile,36,0,0,0,0,0,Above reorder level
-10160,Satin ribbon spool / Ivory / 12 mm,TX-04-14,107,40,220,Simulated textile,0,2,60,0,0,0,Above reorder level
-10161,Canvas panel pack / Ivory / 45 cm,TX-05-14,169,45,189,Simulated textile,231,1,24,0,0,0,Above reorder level
-10167,Elastic webbing roll / Ivory / 20 mm,TX-11-14,192,80,190,Simulated textile,173,0,0,0,0,0,Above reorder level
-10168,Linen swatch pack / Ivory / 20 pcs,TX-12-14,108,72,234,Simulated textile,156,0,0,0,0,0,Above reorder level
-10169,Cotton poplin roll / Plum / 10 m,TX-01-15,136,96,256,Simulated textile,425,2,60,0,0,0,Above reorder level
-10170,Twill tape reel / Plum / 15 mm,TX-02-15,138,77,154,Simulated textile,292,1,18,0,0,0,Above reorder level
-10171,Viscose lining roll / Plum / 10 m,TX-03-15,113,70,252,Simulated textile,313,0,0,0,0,0,Above reorder level
-10176,Interlock jersey roll / Plum / 10 m,TX-08-15,56,16,60,Simulated textile,72,0,0,0,0,0,Above reorder level
-10177,Piping cord coil / Plum / 3 mm,TX-09-15,84,25,85,Simulated textile,132,0,0,0,0,0,Above reorder level
-10178,Organza ribbon spool / Plum / 15 mm,TX-10-15,57,32,100,Simulated textile,74,2,24,0,0,0,Above reorder level
-10179,Elastic webbing roll / Plum / 20 mm,TX-11-15,330,80,320,Simulated textile,303,0,0,0,0,0,Above reorder level
-10180,Linen swatch pack / Plum / 20 pcs,TX-12-15,143,104,273,Simulated textile,343,0,0,0,0,0,Above reorder level
-10186,Cotton thread cone / Teal / 1000 m,TX-06-16,82,35,154,Simulated textile,153,0,0,0,0,0,Above reorder level
-10188,Interlock jersey roll / Teal / 10 m,TX-08-16,15,9,45,Simulated textile,50,1,42,0,0,0,Above reorder level
-10189,Piping cord coil / Teal / 3 mm,TX-09-16,32,16,32,Simulated textile,68,0,0,0,0,0,Above reorder level
-10194,Twill tape reel / Indigo / 20 mm,TX-02-17,221,50,200,Simulated textile,194,0,0,0,0,0,Above reorder level
-10195,Viscose lining roll / Indigo / 15 m,TX-03-17,127,44,220,Simulated textile,292,0,0,0,0,0,Above reorder level
-10196,Satin ribbon spool / Indigo / 18 mm,TX-04-17,62,35,110,Simulated textile,100,1,24,0,0,0,Above reorder level
-10197,Canvas panel pack / Indigo / 60 cm,TX-05-17,52,12,45,Simulated textile,96,1,8,0,0,0,Above reorder level
-10198,Cotton thread cone / Indigo / 1500 m,TX-06-17,51,24,78,Simulated textile,129,0,0,0,0,0,Above reorder level
-10203,Elastic webbing roll / Indigo / 25 mm,TX-11-17,112,35,98,Simulated textile,161,0,0,0,0,0,Above reorder level
-10204,Linen swatch pack / Indigo / 30 pcs,TX-12-17,78,54,117,Simulated textile,227,0,0,0,0,0,Above reorder level
-10205,Cotton poplin roll / Sand / 15 m,TX-01-18,130,66,165,Simulated textile,248,1,16,0,0,0,Above reorder level
-10206,Twill tape reel / Sand / 20 mm,TX-02-18,135,84,168,Simulated textile,247,1,34,0,0,0,Above reorder level
-10207,Viscose lining roll / Sand / 15 m,TX-03-18,146,70,160,Simulated textile,251,0,0,0,0,0,Above reorder level
-10212,Interlock jersey roll / Sand / 15 m,TX-08-18,112,27,108,Simulated textile,245,0,0,0,0,0,Above reorder level
-10213,Piping cord coil / Sand / 4 mm,TX-09-18,99,50,140,Simulated textile,0,0,0,0,0,0,Above reorder level
-10214,Organza ribbon spool / Sand / 25 mm,TX-10-18,77,54,144,Simulated textile,240,2,32,0,0,0,Above reorder level
-10215,Elastic webbing roll / Sand / 25 mm,TX-11-18,26,18,45,Simulated textile,64,1,32,0,0,0,Above reorder level
-10216,Linen swatch pack / Sand / 30 pcs,TX-12-18,66,24,126,Simulated textile,129,0,0,0,0,0,Above reorder level
-10221,Canvas panel pack / Moss / 60 cm,TX-05-19,78,60,195,Simulated textile,454,0,0,0,0,0,Above reorder level
-10222,Cotton thread cone / Moss / 1500 m,TX-06-19,148,70,238,Simulated textile,405,0,0,0,0,0,Above reorder level
-10223,Bias binding reel / Moss / 25 mm,TX-07-19,28,20,76,Simulated textile,91,2,24,0,0,0,Above reorder level
-10224,Interlock jersey roll / Moss / 15 m,TX-08-19,331,112,368,Simulated textile,333,1,48,0,0,0,Above reorder level
-10225,Piping cord coil / Moss / 4 mm,TX-09-19,43,21,126,Simulated textile,191,0,0,0,0,0,Above reorder level
-10230,Twill tape reel / Saffron / 20 mm,TX-02-20,143,60,180,Simulated textile,386,0,0,0,0,0,Above reorder level
-10232,Satin ribbon spool / Saffron / 18 mm,TX-04-20,62,20,60,Simulated textile,109,1,6,0,0,0,Above reorder level
-10233,Canvas panel pack / Saffron / 60 cm,TX-05-20,116,21,112,Simulated textile,218,0,0,0,0,0,Above reorder level
-10234,Cotton thread cone / Saffron / 1500 m,TX-06-20,69,45,162,Simulated textile,140,0,0,0,0,0,Above reorder level
-10239,Elastic webbing roll / Saffron / 25 mm,TX-11-20,122,33,121,Simulated textile,205,0,0,0,0,0,Above reorder level
-10240,Linen swatch pack / Saffron / 30 pcs,TX-12-20,41,25,80,Simulated textile,119,0,0,0,0,0,Above reorder level
-10241,Cotton poplin roll / Slate / 15 m,TX-01-21,232,96,240,Simulated textile,305,1,8,0,0,0,Above reorder level
-10242,Twill tape reel / Slate / 20 mm,TX-02-21,74,42,182,Simulated textile,322,1,108,0,0,0,Above reorder level
-10243,Viscose lining roll / Slate / 15 m,TX-03-21,338,104,299,Simulated textile,264,0,0,0,0,0,Above reorder level
-10248,Interlock jersey roll / Slate / 15 m,TX-08-21,55,28,56,Simulated textile,95,0,0,0,0,0,Above reorder level
-10250,Organza ribbon spool / Slate / 25 mm,TX-10-21,117,45,165,Simulated textile,396,2,24,0,0,0,Above reorder level
-10251,Elastic webbing roll / Slate / 25 mm,TX-11-21,111,24,96,Simulated textile,97,0,0,0,0,0,Above reorder level
-10252,Linen swatch pack / Slate / 30 pcs,TX-12-21,110,48,96,Simulated textile,125,0,0,0,0,0,Above reorder level
-10257,Canvas panel pack / Ivory / 60 cm,TX-05-22,35,30,78,Simulated textile,163,0,0,0,0,0,Above reorder level
-10258,Cotton thread cone / Ivory / 1500 m,TX-06-22,161,91,247,Simulated textile,292,0,0,0,0,0,Above reorder level
-10259,Bias binding reel / Ivory / 25 mm,TX-07-22,122,56,182,Simulated textile,303,2,28,0,0,0,Above reorder level
-10260,Interlock jersey roll / Ivory / 15 m,TX-08-22,81,60,240,Simulated textile,227,1,164,0,0,0,Above reorder level
-10261,Piping cord coil / Ivory / 4 mm,TX-09-22,59,48,112,Simulated textile,204,0,0,0,0,0,Above reorder level
-10266,Twill tape reel / Plum / 20 mm,TX-02-23,67,16,80,Simulated textile,0,0,0,0,0,0,Above reorder level
-10267,Viscose lining roll / Plum / 15 m,TX-03-23,222,56,252,Simulated textile,308,0,0,0,0,0,Above reorder level
-10268,Satin ribbon spool / Plum / 18 mm,TX-04-23,213,64,176,Simulated textile,325,1,8,0,0,0,Above reorder level
-10269,Canvas panel pack / Plum / 60 cm,TX-05-23,254,104,312,Simulated textile,320,1,60,0,0,0,Above reorder level
-10270,Cotton thread cone / Plum / 1500 m,TX-06-23,236,70,280,Simulated textile,335,0,0,0,0,0,Above reorder level
-10275,Elastic webbing roll / Plum / 25 mm,TX-11-23,19,8,28,Simulated textile,53,0,0,0,0,0,Above reorder level
-10276,Linen swatch pack / Plum / 30 pcs,TX-12-23,40,18,66,Simulated textile,169,0,0,0,0,0,Above reorder level
-10278,Twill tape reel / Teal / 20 mm,TX-02-24,102,60,210,Simulated textile,349,1,112,0,0,0,Above reorder level
-10279,Viscose lining roll / Teal / 15 m,TX-03-24,159,80,180,Simulated textile,275,0,0,0,0,0,Above reorder level
-10284,Interlock jersey roll / Teal / 15 m,TX-08-24,250,112,224,Simulated textile,372,0,0,0,0,0,Above reorder level
-10285,Piping cord coil / Teal / 4 mm,TX-09-24,207,128,240,Simulated textile,387,0,0,0,0,0,Above reorder level
-10286,Organza ribbon spool / Teal / 25 mm,TX-10-24,27,24,57,Simulated textile,50,1,12,0,0,0,Above reorder level
-10287,Elastic webbing roll / Teal / 25 mm,TX-11-24,98,27,144,Simulated textile,199,1,60,0,0,0,Above reorder level
-10288,Linen swatch pack / Teal / 30 pcs,TX-12-24,170,54,153,Simulated textile,254,0,0,0,0,0,Above reorder level
-10293,Canvas panel pack / Indigo / 90 cm,TX-05-25,14,6,32,Simulated textile,83,0,0,0,0,0,Above reorder level
-10294,Cotton thread cone / Indigo / 2000 m,TX-06-25,204,70,308,Simulated textile,307,0,0,0,0,0,Above reorder level
-10295,Bias binding reel / Indigo / 30 mm,TX-07-25,60,12,57,Simulated textile,78,1,8,0,0,0,Above reorder level
-10296,Interlock jersey roll / Indigo / 20 m,TX-08-25,165,90,330,Simulated textile,337,1,168,0,0,0,Above reorder level
-10297,Piping cord coil / Indigo / 5 mm,TX-09-25,230,56,308,Simulated textile,373,0,0,0,0,0,Above reorder level
-10302,Twill tape reel / Sand / 25 mm,TX-02-26,46,21,140,Simulated textile,138,0,0,0,0,0,Above reorder level
-10303,Viscose lining roll / Sand / 20 m,TX-03-26,94,30,90,Simulated textile,144,0,0,0,0,0,Above reorder level
-10304,Satin ribbon spool / Sand / 24 mm,TX-04-26,187,64,208,Simulated textile,171,2,12,0,0,0,Above reorder level
-10305,Canvas panel pack / Sand / 90 cm,TX-05-26,230,96,204,Simulated textile,321,1,4,0,0,0,Above reorder level
-10306,Cotton thread cone / Sand / 2000 m,TX-06-26,190,45,315,Simulated textile,353,0,0,0,0,0,Above reorder level
-10312,Linen swatch pack / Sand / 40 pcs,TX-12-26,304,96,384,Simulated textile,348,0,0,0,0,0,Above reorder level
-10313,Cotton poplin roll / Moss / 20 m,TX-01-27,286,90,285,Simulated textile,400,1,4,0,0,0,Above reorder level
-10314,Twill tape reel / Moss / 25 mm,TX-02-27,65,35,119,Simulated textile,145,1,66,0,0,0,Above reorder level
-10315,Viscose lining roll / Moss / 20 m,TX-03-27,264,91,234,Simulated textile,305,0,0,0,0,0,Above reorder level
-10320,Interlock jersey roll / Moss / 20 m,TX-08-27,295,60,330,Simulated textile,342,0,0,0,0,0,Above reorder level
-10321,Piping cord coil / Moss / 5 mm,TX-09-27,114,28,133,Simulated textile,184,0,0,0,0,0,Above reorder level
-10322,Organza ribbon spool / Moss / 40 mm,TX-10-27,142,40,120,Simulated textile,202,1,4,0,0,0,Above reorder level
-10324,Linen swatch pack / Moss / 40 pcs,TX-12-27,107,30,110,Simulated textile,101,0,0,0,0,0,Above reorder level
-10329,Canvas panel pack / Saffron / 90 cm,TX-05-28,159,48,156,Simulated textile,149,0,0,0,0,0,Above reorder level
-10330,Cotton thread cone / Saffron / 2000 m,TX-06-28,72,30,110,Simulated textile,100,0,0,0,0,0,Above reorder level
-10331,Bias binding reel / Saffron / 30 mm,TX-07-28,34,10,36,Simulated textile,45,1,12,0,0,0,Above reorder level
-10332,Interlock jersey roll / Saffron / 20 m,TX-08-28,157,33,176,Simulated textile,304,1,24,0,0,0,Above reorder level
-10333,Piping cord coil / Saffron / 5 mm,TX-09-28,38,25,90,Simulated textile,158,0,0,0,0,0,Above reorder level
-10338,Twill tape reel / Slate / 25 mm,TX-02-29,321,90,345,Simulated textile,253,0,0,0,0,0,Above reorder level
-10339,Viscose lining roll / Slate / 20 m,TX-03-29,112,33,143,Simulated textile,247,0,0,0,0,0,Above reorder level
-10340,Satin ribbon spool / Slate / 24 mm,TX-04-29,122,42,138,Simulated textile,125,1,8,0,0,0,Above reorder level
-10341,Canvas panel pack / Slate / 90 cm,TX-05-29,76,40,152,Simulated textile,255,1,108,0,0,0,Above reorder level
-10347,Elastic webbing roll / Slate / 38 mm,TX-11-29,56,24,63,Simulated textile,63,0,0,0,0,0,Above reorder level
-10348,Linen swatch pack / Slate / 40 pcs,TX-12-29,103,48,144,Simulated textile,149,0,0,0,0,0,Above reorder level
-10349,Cotton poplin roll / Ivory / 20 m,TX-01-30,186,33,198,Simulated textile,268,1,12,0,0,0,Above reorder level
-10350,Twill tape reel / Ivory / 25 mm,TX-02-30,129,60,200,Simulated textile,194,1,76,0,0,0,Above reorder level
-10351,Viscose lining roll / Ivory / 20 m,TX-03-30,125,91,221,Simulated textile,273,0,0,0,0,0,Above reorder level
-10356,Interlock jersey roll / Ivory / 20 m,TX-08-30,132,75,225,Simulated textile,350,0,0,0,0,0,Above reorder level
-10357,Piping cord coil / Ivory / 5 mm,TX-09-30,185,112,294,Simulated textile,301,0,0,0,0,0,Above reorder level
-10358,Organza ribbon spool / Ivory / 40 mm,TX-10-30,209,64,192,Simulated textile,174,1,2,0,0,0,Above reorder level
-10359,Elastic webbing roll / Ivory / 38 mm,TX-11-30,85,30,90,Simulated textile,112,1,36,0,0,0,Above reorder level
-10360,Linen swatch pack / Ivory / 40 pcs,TX-12-30,316,45,300,Simulated textile,336,0,0,0,0,0,Above reorder level
-10365,Canvas panel pack / Plum / 90 cm,TX-05-31,99,88,264,Simulated textile,323,0,0,0,0,0,Above reorder level
-10366,Cotton thread cone / Plum / 2000 m,TX-06-31,44,18,120,Simulated textile,139,0,0,0,0,0,Above reorder level
-10367,Bias binding reel / Plum / 30 mm,TX-07-31,25,18,54,Simulated textile,73,1,12,0,0,0,Above reorder level
-10368,Interlock jersey roll / Plum / 20 m,TX-08-31,214,98,252,Simulated textile,262,1,48,0,0,0,Above reorder level
+sku,item,bin,on_hand,reorder_level,target_units,source,sales_28d,open_pos,open_po_units,flagged,gross_gap,stock_coverage_days,priority_level,stockout_risk,gap_if_all_arrive,decision,reorder_qty,priority_order
+10263,Elastic webbing roll / Ivory / 25 mm,TX-11-22,9,128,384,Simulated textile,414,1,186,1,375,0.61,Critical,Under 7 days,189,Confirm ETA; review residual,375,1
+10032,Interlock jersey roll / Moss / 5 m,TX-08-03,0,96,368,Simulated textile,320,0,0,1,368,0.0,Critical,Out of stock,368,Review purchase,368,1
+10166,Organza ribbon spool / Ivory / 15 mm,TX-10-14,3,96,312,Simulated textile,317,2,320,1,309,0.26,Critical,Under 7 days,0,Confirm PO arrival,309,1
+10244,Satin ribbon spool / Slate / 18 mm,TX-04-21,12,75,315,Simulated textile,324,0,0,1,303,1.04,Critical,Under 7 days,303,Review purchase,303,1
+10029,Canvas panel pack / Moss / 30 cm,TX-05-03,11,84,308,Simulated textile,324,1,148,1,297,0.95,Critical,Under 7 days,149,Confirm ETA; review residual,297,1
+10066,Cotton thread cone / Ivory / 500 m,TX-06-06,23,64,320,Simulated textile,425,1,308,1,297,1.52,Critical,Under 7 days,0,Confirm PO arrival,297,1
+10147,Viscose lining roll / Slate / 10 m,TX-03-13,8,96,304,Simulated textile,342,1,312,1,296,0.65,Critical,Under 7 days,0,Confirm PO arrival,296,1
+10316,Satin ribbon spool / Moss / 24 mm,TX-04-27,57,98,350,Simulated textile,321,0,0,1,293,4.97,Critical,Under 7 days,293,Review purchase,293,1
+10337,Cotton poplin roll / Slate / 20 m,TX-01-29,5,42,294,Simulated textile,312,2,312,1,289,0.45,Critical,Under 7 days,0,Confirm PO arrival,289,1
+10063,Viscose lining roll / Ivory / 5 m,TX-03-06,0,65,286,Simulated textile,310,0,0,1,286,0.0,Critical,Out of stock,286,Review purchase,286,1
+10200,Interlock jersey roll / Indigo / 15 m,TX-08-17,7,84,280,Simulated textile,385,1,136,1,273,0.51,Critical,Under 7 days,137,Confirm ETA; review residual,273,1
+10229,Cotton poplin roll / Saffron / 15 m,TX-01-20,60,70,322,Simulated textile,393,2,270,1,262,4.27,Critical,Under 7 days,0,Confirm PO arrival,262,1
+10155,Elastic webbing roll / Slate / 20 mm,TX-11-13,0,80,250,Simulated textile,210,1,124,1,250,0.0,Critical,Out of stock,126,Confirm ETA; review residual,250,1
+10355,Bias binding reel / Ivory / 30 mm,TX-07-30,39,72,288,Simulated textile,267,2,256,1,249,4.09,Critical,Under 7 days,0,Confirm PO arrival,249,1
+10202,Organza ribbon spool / Indigo / 25 mm,TX-10-17,32,56,280,Simulated textile,377,2,252,1,248,2.38,Critical,Under 7 days,0,Confirm PO arrival,248,1
+10022,Organza ribbon spool / Sand / 10 mm,TX-10-02,76,84,322,Simulated textile,336,2,246,1,246,6.33,Critical,Under 7 days,0,Confirm PO arrival,246,1
+10310,Organza ribbon spool / Sand / 40 mm,TX-10-26,47,104,286,Simulated textile,317,2,244,1,239,4.15,Critical,Under 7 days,0,Confirm PO arrival,239,1
+10127,Bias binding reel / Moss / 18 mm,TX-07-11,15,88,253,Simulated textile,232,0,0,1,238,1.81,Critical,Under 7 days,238,Review purchase,238,1
+10307,Bias binding reel / Sand / 30 mm,TX-07-26,40,60,276,Simulated textile,320,0,0,1,236,3.5,Critical,Under 7 days,236,Review purchase,236,1
+10327,Viscose lining roll / Saffron / 20 m,TX-03-28,67,75,300,Simulated textile,391,1,248,1,233,4.8,Critical,Under 7 days,0,Confirm PO arrival,233,1
+10246,Cotton thread cone / Slate / 1500 m,TX-06-21,28,80,260,Simulated textile,224,1,234,1,232,3.5,Critical,Under 7 days,0,Confirm PO arrival,232,1
+10190,Organza ribbon spool / Teal / 15 mm,TX-10-16,46,65,273,Simulated textile,271,0,0,1,227,4.75,Critical,Under 7 days,227,Review purchase,227,1
+10353,Canvas panel pack / Ivory / 90 cm,TX-05-30,39,72,264,Simulated textile,273,1,114,1,225,4.0,Critical,Under 7 days,111,Confirm ETA; review residual,225,1
+10121,Cotton poplin roll / Moss / 10 m,TX-01-11,41,77,264,Simulated textile,263,2,224,1,223,4.37,Critical,Under 7 days,0,Confirm PO arrival,223,1
+10118,Organza ribbon spool / Sand / 15 mm,TX-10-10,54,84,276,Simulated textile,312,0,0,1,222,4.85,Critical,Under 7 days,222,Review purchase,222,1
+10361,Cotton poplin roll / Plum / 20 m,TX-01-31,20,48,240,Simulated textile,348,0,0,1,220,1.61,Critical,Under 7 days,220,Review purchase,220,1
+10082,Organza ribbon spool / Plum / 10 mm,TX-10-07,9,66,220,Simulated textile,238,0,0,1,211,1.06,Critical,Under 7 days,211,Review purchase,211,1
+10301,Cotton poplin roll / Sand / 20 m,TX-01-26,9,70,220,Simulated textile,262,2,216,1,211,0.96,Critical,Under 7 days,0,Confirm PO arrival,211,1
+10277,Cotton poplin roll / Teal / 15 m,TX-01-24,84,84,294,Simulated textile,373,2,104,1,210,6.31,Critical,Under 7 days,106,Confirm ETA; review residual,210,1
+10281,Canvas panel pack / Teal / 60 cm,TX-05-24,12,39,221,Simulated textile,342,1,104,1,209,0.98,Critical,Under 7 days,105,Confirm ETA; review residual,209,1
+10328,Satin ribbon spool / Saffron / 24 mm,TX-04-28,7,72,216,Simulated textile,235,2,228,1,209,0.83,Critical,Under 7 days,0,Confirm PO arrival,209,1
+10074,Twill tape reel / Plum / 10 mm,TX-02-07,61,91,260,Simulated textile,280,1,96,1,199,6.1,Critical,Under 7 days,103,Confirm ETA; review residual,199,1
+10226,Organza ribbon spool / Moss / 25 mm,TX-10-19,11,70,210,Simulated textile,237,0,0,1,199,1.3,Critical,Under 7 days,199,Review purchase,199,1
+10369,Piping cord coil / Plum / 5 mm,TX-09-31,66,66,264,Simulated textile,305,0,0,1,198,6.06,Critical,Under 7 days,198,Review purchase,198,1
+10227,Elastic webbing roll / Moss / 25 mm,TX-11-19,1,36,198,Simulated textile,219,1,100,1,197,0.13,Critical,Under 7 days,97,Confirm ETA; review residual,197,1
+10280,Satin ribbon spool / Teal / 18 mm,TX-04-24,0,65,195,Simulated textile,350,0,0,1,195,0.0,Critical,Out of stock,195,Review purchase,195,1
+10003,Viscose lining roll / Indigo / 5 m,TX-03-01,37,44,231,Simulated textile,281,1,216,1,194,3.69,Critical,Under 7 days,0,Confirm PO arrival,194,1
+10119,Elastic webbing roll / Sand / 20 mm,TX-11-10,2,91,195,Simulated textile,297,1,96,1,193,0.19,Critical,Under 7 days,97,Confirm ETA; review residual,193,1
+10289,Cotton poplin roll / Indigo / 20 m,TX-01-25,35,90,225,Simulated textile,316,0,0,1,190,3.1,Critical,Under 7 days,190,Review purchase,190,1
+10094,Organza ribbon spool / Teal / 10 mm,TX-10-08,0,72,189,Simulated textile,205,2,192,1,189,0.0,Critical,Out of stock,0,Confirm PO arrival,189,1
+10249,Piping cord coil / Slate / 4 mm,TX-09-21,0,36,189,Simulated textile,209,0,0,1,189,0.0,Critical,Out of stock,189,Review purchase,189,1
+10039,Viscose lining roll / Saffron / 5 m,TX-03-04,4,36,192,Simulated textile,267,1,204,1,188,0.42,Critical,Under 7 days,0,Confirm PO arrival,188,1
+10219,Viscose lining roll / Moss / 15 m,TX-03-19,8,52,195,Simulated textile,362,1,204,1,187,0.62,Critical,Under 7 days,0,Confirm PO arrival,187,1
+10183,Viscose lining roll / Teal / 10 m,TX-03-16,72,75,255,Simulated textile,440,1,198,1,183,4.58,Critical,Under 7 days,0,Confirm PO arrival,183,1
+10354,Cotton thread cone / Ivory / 2000 m,TX-06-30,16,77,198,Simulated textile,264,1,184,1,182,1.7,Critical,Under 7 days,0,Confirm PO arrival,182,1
+10274,Organza ribbon spool / Plum / 25 mm,TX-10-23,3,40,184,Simulated textile,180,2,184,1,181,0.47,Critical,Under 7 days,0,Confirm PO arrival,181,1
+10013,Cotton poplin roll / Sand / 5 m,TX-01-02,5,42,182,Simulated textile,360,2,204,1,177,0.39,Critical,Under 7 days,0,Confirm PO arrival,177,1
+10067,Bias binding reel / Ivory / 12 mm,TX-07-06,52,72,225,Simulated textile,211,2,204,1,173,6.9,Critical,Under 7 days,0,Confirm PO arrival,173,1
+10111,Viscose lining roll / Sand / 10 m,TX-03-10,52,84,224,Simulated textile,343,1,192,1,172,4.24,Critical,Under 7 days,0,Confirm PO arrival,172,1
+10083,Elastic webbing roll / Plum / 12 mm,TX-11-07,59,60,230,Simulated textile,237,1,84,1,171,6.97,Critical,Under 7 days,87,Confirm ETA; review residual,171,1
+10373,Cotton poplin roll / Teal / 20 m,TX-01-32,0,54,171,Simulated textile,226,2,180,1,171,0.0,Critical,Out of stock,0,Confirm PO arrival,171,1
+10093,Piping cord coil / Teal / 2 mm,TX-09-08,30,30,200,Simulated textile,302,1,170,1,170,2.78,Critical,Under 7 days,0,Confirm PO arrival,170,1
+10130,Organza ribbon spool / Moss / 15 mm,TX-10-11,13,39,182,Simulated textile,282,2,180,1,169,1.29,Critical,Under 7 days,0,Confirm PO arrival,169,1
+10020,Interlock jersey roll / Sand / 5 m,TX-08-02,8,66,176,Simulated textile,298,1,80,1,168,0.75,Critical,Under 7 days,88,Confirm ETA; review residual,168,1
+10101,Canvas panel pack / Indigo / 45 cm,TX-05-09,41,66,209,Simulated textile,296,1,80,1,168,3.88,Critical,Under 7 days,88,Confirm ETA; review residual,168,1
+10262,Organza ribbon spool / Ivory / 25 mm,TX-10-22,13,27,180,Simulated textile,221,0,0,1,167,1.65,Critical,Under 7 days,167,Review purchase,167,1
+10091,Bias binding reel / Teal / 12 mm,TX-07-08,32,36,198,Simulated textile,217,0,0,1,166,4.13,Critical,Under 7 days,166,Review purchase,166,1
+10237,Piping cord coil / Saffron / 4 mm,TX-09-20,34,70,200,Simulated textile,275,1,168,1,166,3.46,Critical,Under 7 days,0,Confirm PO arrival,166,1
+10002,Twill tape reel / Indigo / 10 mm,TX-02-01,36,60,200,Simulated textile,204,1,82,1,164,4.94,Critical,Under 7 days,82,Confirm ETA; review residual,164,1
+10001,Cotton poplin roll / Indigo / 5 m,TX-01-01,0,54,162,Simulated textile,0,0,0,1,162,,Critical,Out of stock,162,Review purchase,162,1
+10112,Satin ribbon spool / Sand / 12 mm,TX-04-10,15,66,176,Simulated textile,194,2,180,1,161,2.16,Critical,Under 7 days,0,Confirm PO arrival,161,1
+10228,Linen swatch pack / Moss / 30 pcs,TX-12-19,10,27,171,Simulated textile,215,1,164,1,161,1.3,Critical,Under 7 days,0,Confirm PO arrival,161,1
+10253,Cotton poplin roll / Ivory / 15 m,TX-01-22,17,49,175,Simulated textile,171,0,0,1,158,2.78,Critical,Under 7 days,158,Review purchase,158,1
+10021,Piping cord coil / Sand / 2 mm,TX-09-02,83,90,240,Simulated textile,363,1,160,1,157,6.4,Critical,Under 7 days,0,Confirm PO arrival,157,1
+10265,Cotton poplin roll / Plum / 15 m,TX-01-23,67,84,224,Simulated textile,368,2,168,1,157,5.1,Critical,Under 7 days,0,Confirm PO arrival,157,1
+10362,Twill tape reel / Plum / 25 mm,TX-02-31,12,55,165,Simulated textile,240,1,76,1,153,1.4,Critical,Under 7 days,77,Confirm ETA; review residual,153,1
+10037,Cotton poplin roll / Saffron / 5 m,TX-01-04,15,44,165,Simulated textile,300,0,0,1,150,1.4,Critical,Under 7 days,150,Review purchase,150,1
+10084,Linen swatch pack / Plum / 10 pcs,TX-12-07,19,24,168,Simulated textile,172,1,160,1,149,3.09,Critical,Under 7 days,0,Confirm PO arrival,149,1
+10298,Organza ribbon spool / Indigo / 40 mm,TX-10-25,12,24,160,Simulated textile,211,0,0,1,148,1.59,Critical,Under 7 days,148,Review purchase,148,1
+10273,Piping cord coil / Plum / 4 mm,TX-09-23,25,63,171,Simulated textile,287,1,156,1,146,2.44,Critical,Under 7 days,0,Confirm PO arrival,146,1
+10174,Cotton thread cone / Plum / 1000 m,TX-06-15,10,66,154,Simulated textile,247,1,156,1,144,1.13,Critical,Under 7 days,0,Confirm PO arrival,144,1
+10058,Organza ribbon spool / Slate / 10 mm,TX-10-05,2,45,144,Simulated textile,216,2,152,1,142,0.26,Critical,Under 7 days,0,Confirm PO arrival,142,1
+10336,Linen swatch pack / Saffron / 40 pcs,TX-12-28,9,45,150,Simulated textile,383,1,150,1,141,0.66,Critical,Under 7 days,0,Confirm PO arrival,141,1
+10100,Satin ribbon spool / Indigo / 12 mm,TX-04-09,15,44,154,Simulated textile,224,0,0,1,139,1.88,Critical,Under 7 days,139,Review purchase,139,1
+10154,Organza ribbon spool / Slate / 15 mm,TX-10-13,53,80,192,Simulated textile,354,0,0,1,139,4.19,Critical,Under 7 days,139,Review purchase,139,1
+10073,Cotton poplin roll / Plum / 5 m,TX-01-07,43,72,180,Simulated textile,268,0,0,1,137,4.49,Critical,Under 7 days,137,Review purchase,137,1
+10010,Organza ribbon spool / Indigo / 10 mm,TX-10-01,57,64,192,Simulated textile,406,0,0,1,135,3.93,Critical,Under 7 days,135,Review purchase,135,1
+10211,Bias binding reel / Sand / 25 mm,TX-07-18,29,63,162,Simulated textile,237,2,152,1,133,3.43,Critical,Under 7 days,0,Confirm PO arrival,133,1
+10128,Interlock jersey roll / Moss / 10 m,TX-08-11,19,28,147,Simulated textile,138,1,64,1,128,3.86,Critical,Under 7 days,64,Confirm ETA; review residual,128,1
+10136,Satin ribbon spool / Saffron / 12 mm,TX-04-12,23,30,150,Simulated textile,276,0,0,1,127,2.33,Critical,Under 7 days,127,Review purchase,127,1
+10011,Elastic webbing roll / Indigo / 12 mm,TX-11-01,56,91,182,Simulated textile,309,1,64,1,126,5.07,Critical,Under 7 days,62,Confirm ETA; review residual,126,1
+10156,Linen swatch pack / Slate / 20 pcs,TX-12-13,0,28,126,Simulated textile,153,1,132,1,126,0.0,Critical,Out of stock,0,Confirm PO arrival,126,1
+10137,Canvas panel pack / Saffron / 45 cm,TX-05-12,47,64,168,Simulated textile,256,1,60,1,121,5.14,Critical,Under 7 days,61,Confirm ETA; review residual,121,1
+10342,Cotton thread cone / Slate / 2000 m,TX-06-29,0,44,121,Simulated textile,265,0,0,1,121,0.0,Critical,Out of stock,121,Review purchase,121,1
+10129,Piping cord coil / Moss / 3 mm,TX-09-11,10,50,130,Simulated textile,237,1,120,1,120,1.18,Critical,Under 7 days,0,Confirm PO arrival,120,1
+10157,Cotton poplin roll / Ivory / 10 m,TX-01-14,30,42,150,Simulated textile,166,2,126,1,120,5.06,Critical,Under 7 days,0,Confirm PO arrival,120,1
+10012,Linen swatch pack / Indigo / 10 pcs,TX-12-01,0,49,119,Simulated textile,138,1,120,1,119,0.0,Critical,Out of stock,0,Confirm PO arrival,119,1
+10103,Bias binding reel / Indigo / 18 mm,TX-07-09,35,56,154,Simulated textile,235,2,136,1,119,4.17,Critical,Under 7 days,0,Confirm PO arrival,119,1
+10291,Viscose lining roll / Indigo / 20 m,TX-03-25,26,36,144,Simulated textile,166,1,120,1,118,4.39,Critical,Under 7 days,0,Confirm PO arrival,118,1
+10344,Interlock jersey roll / Slate / 20 m,TX-08-29,2,24,120,Simulated textile,139,1,60,1,118,0.4,Critical,Under 7 days,58,Confirm ETA; review residual,118,1
+10220,Satin ribbon spool / Moss / 18 mm,TX-04-19,23,42,140,Simulated textile,293,2,120,1,117,2.2,Critical,Under 7 days,0,Confirm PO arrival,117,1
+10334,Organza ribbon spool / Saffron / 40 mm,TX-10-28,5,64,120,Simulated textile,149,0,0,1,115,0.94,Critical,Under 7 days,115,Review purchase,115,1
+10217,Cotton poplin roll / Moss / 15 m,TX-01-19,30,54,144,Simulated textile,265,0,0,1,114,3.17,Critical,Under 7 days,114,Review purchase,114,1
+10308,Interlock jersey roll / Sand / 20 m,TX-08-26,14,56,128,Simulated textile,162,1,56,1,114,2.42,Critical,Under 7 days,58,Confirm ETA; review residual,114,1
+10075,Viscose lining roll / Plum / 5 m,TX-03-07,2,30,115,Simulated textile,100,1,118,1,113,0.56,Critical,Under 7 days,0,Confirm PO arrival,113,1
+10102,Cotton thread cone / Indigo / 1000 m,TX-06-09,83,98,196,Simulated textile,355,1,128,1,113,6.55,Critical,Under 7 days,0,Confirm PO arrival,113,1
+10311,Elastic webbing roll / Sand / 38 mm,TX-11-26,0,42,112,Simulated textile,150,0,0,1,112,0.0,Critical,Out of stock,112,Review purchase,112,1
+10109,Cotton poplin roll / Sand / 10 m,TX-01-10,9,30,114,Simulated textile,173,0,0,1,105,1.46,Critical,Under 7 days,105,Review purchase,105,1
+10218,Twill tape reel / Moss / 20 mm,TX-02-19,0,40,104,Simulated textile,183,1,48,1,104,0.0,Critical,Out of stock,56,Confirm ETA; review residual,104,1
+10292,Satin ribbon spool / Indigo / 24 mm,TX-04-25,23,24,126,Simulated textile,120,2,120,1,103,5.37,Critical,Under 7 days,0,Confirm PO arrival,103,1
+10145,Cotton poplin roll / Slate / 10 m,TX-01-13,28,50,130,Simulated textile,255,0,0,1,102,3.07,Critical,Under 7 days,102,Review purchase,102,1
+10238,Organza ribbon spool / Saffron / 25 mm,TX-10-20,6,18,108,Simulated textile,145,2,104,1,102,1.16,Critical,Under 7 days,0,Confirm PO arrival,102,1
+10164,Interlock jersey roll / Ivory / 10 m,TX-08-14,25,30,126,Simulated textile,171,1,48,1,101,4.09,Critical,Under 7 days,53,Confirm ETA; review residual,101,1
+10325,Cotton poplin roll / Saffron / 20 m,TX-01-28,29,40,130,Simulated textile,227,0,0,1,101,3.58,Critical,Under 7 days,101,Review purchase,101,1
+10245,Canvas panel pack / Slate / 60 cm,TX-05-21,26,42,126,Simulated textile,203,1,50,1,100,3.59,Critical,Under 7 days,50,Confirm ETA; review residual,100,1
+10236,Interlock jersey roll / Saffron / 15 m,TX-08-20,14,40,112,Simulated textile,199,1,48,1,98,1.97,Critical,Under 7 days,50,Confirm ETA; review residual,98,1
+10148,Satin ribbon spool / Slate / 12 mm,TX-04-13,31,36,126,Simulated textile,255,2,102,1,95,3.4,Critical,Under 7 days,0,Confirm PO arrival,95,1
+10064,Satin ribbon spool / Ivory / 6 mm,TX-04-06,5,42,98,Simulated textile,121,0,0,1,93,1.16,Critical,Under 7 days,93,Review purchase,93,1
+10076,Satin ribbon spool / Plum / 6 mm,TX-04-07,35,56,128,Simulated textile,225,2,96,1,93,4.36,Critical,Under 7 days,0,Confirm PO arrival,93,1
+10185,Canvas panel pack / Teal / 45 cm,TX-05-16,60,60,150,Simulated textile,277,0,0,1,90,6.06,Critical,Under 7 days,90,Review purchase,90,1
+10049,Cotton poplin roll / Slate / 5 m,TX-01-05,0,32,88,Simulated textile,229,2,120,1,88,0.0,Critical,Out of stock,0,Confirm PO arrival,88,1
+10092,Interlock jersey roll / Teal / 5 m,TX-08-08,20,36,108,Simulated textile,215,1,40,1,88,2.6,Critical,Under 7 days,48,Confirm ETA; review residual,88,1
+10055,Bias binding reel / Slate / 12 mm,TX-07-05,30,36,117,Simulated textile,212,0,0,1,87,3.96,Critical,Under 7 days,87,Review purchase,87,1
+10192,Linen swatch pack / Teal / 20 pcs,TX-12-16,14,36,99,Simulated textile,257,1,88,1,85,1.53,Critical,Under 7 days,0,Confirm PO arrival,85,1
+10110,Twill tape reel / Sand / 15 mm,TX-02-10,12,15,95,Simulated textile,111,1,42,1,83,3.03,Critical,Under 7 days,41,Confirm ETA; review residual,83,1
+10056,Interlock jersey roll / Slate / 5 m,TX-08-05,22,24,104,Simulated textile,183,1,40,1,82,3.37,Critical,Under 7 days,42,Confirm ETA; review residual,82,1
+10256,Satin ribbon spool / Ivory / 18 mm,TX-04-22,2,36,84,Simulated textile,108,2,92,1,82,0.52,Critical,Under 7 days,0,Confirm PO arrival,82,1
+10271,Bias binding reel / Plum / 25 mm,TX-07-23,37,42,119,Simulated textile,171,0,0,1,82,6.06,Critical,Under 7 days,82,Review purchase,82,1
+10290,Twill tape reel / Indigo / 25 mm,TX-02-25,0,20,80,Simulated textile,107,1,40,1,80,0.0,Critical,Out of stock,40,Confirm ETA; review residual,80,1
+10125,Canvas panel pack / Moss / 45 cm,TX-05-11,0,18,78,Simulated textile,160,1,80,1,78,0.0,Critical,Out of stock,0,Confirm PO arrival,78,1
+10335,Elastic webbing roll / Saffron / 38 mm,TX-11-28,1,18,78,Simulated textile,138,1,40,1,77,0.2,Critical,Under 7 days,37,Confirm ETA; review residual,77,1
+10146,Twill tape reel / Slate / 15 mm,TX-02-13,41,54,117,Simulated textile,186,1,40,1,76,6.17,Critical,Under 7 days,36,Confirm ETA; review residual,76,1
+10199,Bias binding reel / Indigo / 25 mm,TX-07-17,19,20,95,Simulated textile,124,0,0,1,76,4.29,Critical,Under 7 days,76,Review purchase,76,1
+10352,Satin ribbon spool / Ivory / 24 mm,TX-04-30,3,36,78,Simulated textile,136,0,0,1,75,0.62,Critical,Under 7 days,75,Review purchase,75,1
+10364,Satin ribbon spool / Plum / 24 mm,TX-04-31,2,28,77,Simulated textile,185,2,76,1,75,0.3,Critical,Under 7 days,0,Confirm PO arrival,75,1
+10019,Bias binding reel / Sand / 12 mm,TX-07-02,4,32,76,Simulated textile,81,0,0,1,72,1.38,Critical,Under 7 days,72,Review purchase,72,1
+10038,Twill tape reel / Saffron / 10 mm,TX-02-04,27,36,96,Simulated textile,130,1,36,1,69,5.82,Critical,Under 7 days,33,Confirm ETA; review residual,69,1
+10040,Satin ribbon spool / Saffron / 6 mm,TX-04-04,21,30,90,Simulated textile,102,2,72,1,69,5.76,Critical,Under 7 days,0,Confirm PO arrival,69,1
+10371,Elastic webbing roll / Plum / 38 mm,TX-11-31,11,12,80,Simulated textile,67,1,34,1,69,4.6,Critical,Under 7 days,35,Confirm ETA; review residual,69,1
+10187,Bias binding reel / Teal / 18 mm,TX-07-16,0,12,68,Simulated textile,85,2,32,1,68,0.0,Critical,Out of stock,36,Confirm ETA; review residual,68,1
+10299,Elastic webbing roll / Indigo / 38 mm,TX-11-25,10,25,75,Simulated textile,99,1,36,1,65,2.83,Critical,Under 7 days,29,Confirm ETA; review residual,65,1
+10254,Twill tape reel / Ivory / 20 mm,TX-02-22,12,12,76,Simulated textile,81,1,30,1,64,4.15,Critical,Under 7 days,34,Confirm ETA; review residual,64,1
+10255,Viscose lining roll / Ivory / 15 m,TX-03-22,16,25,80,Simulated textile,110,1,80,1,64,4.07,Critical,Under 7 days,0,Confirm PO arrival,64,1
+10085,Cotton poplin roll / Teal / 5 m,TX-01-08,2,20,65,Simulated textile,134,2,68,1,63,0.42,Critical,Under 7 days,0,Confirm PO arrival,63,1
+10191,Elastic webbing roll / Teal / 20 mm,TX-11-16,7,20,70,Simulated textile,128,1,32,1,63,1.53,Critical,Under 7 days,31,Confirm ETA; review residual,63,1
+10264,Linen swatch pack / Ivory / 30 pcs,TX-12-22,3,15,66,Simulated textile,60,1,96,1,63,1.4,Critical,Under 7 days,0,Confirm PO arrival,63,1
+184,Shipping carton (Brown) 305x305x305mm,D-3,38,50,100,Microsoft WWI,1975,1,41850,1,62,0.54,Critical,Under 7 days,0,Confirm PO arrival,62,1
+10165,Piping cord coil / Ivory / 3 mm,TX-09-14,7,12,66,Simulated textile,98,1,60,1,59,2.0,Critical,Under 7 days,0,Confirm PO arrival,59,1
+10182,Twill tape reel / Teal / 15 mm,TX-02-16,1,18,60,Simulated textile,117,1,30,1,59,0.24,Critical,Under 7 days,29,Confirm ETA; review residual,59,1
+10318,Cotton thread cone / Moss / 2000 m,TX-06-27,11,35,70,Simulated textile,102,1,68,1,59,3.02,Critical,Under 7 days,0,Confirm PO arrival,59,1
+10208,Satin ribbon spool / Sand / 18 mm,TX-04-18,21,21,77,Simulated textile,155,0,0,1,56,3.79,Critical,Under 7 days,56,Review purchase,56,1
+10282,Cotton thread cone / Teal / 1500 m,TX-06-24,2,9,54,Simulated textile,52,1,72,1,52,1.08,Critical,Under 7 days,0,Confirm PO arrival,52,1
+10343,Bias binding reel / Slate / 30 mm,TX-07-29,12,32,64,Simulated textile,97,0,0,1,52,3.46,Critical,Under 7 days,52,Review purchase,52,1
+10163,Bias binding reel / Ivory / 18 mm,TX-07-14,14,28,64,Simulated textile,113,0,0,1,50,3.47,Critical,Under 7 days,50,Review purchase,50,1
+10004,Satin ribbon spool / Indigo / 6 mm,TX-04-01,5,24,54,Simulated textile,73,2,54,1,49,1.92,Critical,Under 7 days,0,Confirm PO arrival,49,1
+10184,Satin ribbon spool / Teal / 12 mm,TX-04-16,12,24,60,Simulated textile,105,2,50,1,48,3.2,Critical,Under 7 days,0,Confirm PO arrival,48,1
+10372,Linen swatch pack / Plum / 40 pcs,TX-12-31,0,12,48,Simulated textile,0,1,48,1,48,,Critical,Out of stock,0,Confirm PO arrival,48,1
+10120,Linen swatch pack / Sand / 20 pcs,TX-12-10,9,12,54,Simulated textile,80,1,48,1,45,3.15,Critical,Under 7 days,0,Confirm PO arrival,45,1
+10235,Bias binding reel / Saffron / 25 mm,TX-07-20,2,9,45,Simulated textile,60,0,0,1,43,0.93,Critical,Under 7 days,43,Review purchase,43,1
+10345,Piping cord coil / Slate / 5 mm,TX-09-29,7,16,50,Simulated textile,70,1,60,1,43,2.8,Critical,Under 7 days,0,Confirm PO arrival,43,1
+10046,Organza ribbon spool / Saffron / 10 mm,TX-10-04,3,21,45,Simulated textile,71,0,0,1,42,1.18,Critical,Under 7 days,42,Review purchase,42,1
+10047,Elastic webbing roll / Saffron / 12 mm,TX-11-04,9,9,51,Simulated textile,72,1,24,1,42,3.5,Critical,Under 7 days,18,Confirm ETA; review residual,42,1
+10231,Viscose lining roll / Saffron / 15 m,TX-03-20,18,18,60,Simulated textile,80,0,0,1,42,6.3,Critical,Under 7 days,42,Review purchase,42,1
+10193,Cotton poplin roll / Indigo / 15 m,TX-01-17,10,14,50,Simulated textile,68,2,72,1,40,4.12,Critical,Under 7 days,0,Confirm PO arrival,40,1
+10057,Piping cord coil / Slate / 2 mm,TX-09-05,0,16,36,Simulated textile,72,1,56,1,36,0.0,Critical,Out of stock,0,Confirm PO arrival,36,1
+10173,Canvas panel pack / Plum / 45 cm,TX-05-15,3,6,38,Simulated textile,74,1,16,1,35,1.14,Critical,Under 7 days,19,Confirm ETA; review residual,35,1
+10175,Bias binding reel / Plum / 18 mm,TX-07-15,0,12,34,Simulated textile,48,2,36,1,34,0.0,Critical,Out of stock,0,Confirm PO arrival,34,1
+10247,Bias binding reel / Slate / 25 mm,TX-07-21,0,8,32,Simulated textile,43,2,32,1,32,0.0,Critical,Out of stock,0,Confirm PO arrival,32,1
+10283,Bias binding reel / Teal / 25 mm,TX-07-24,1,6,30,Simulated textile,39,2,32,1,29,0.72,Critical,Under 7 days,0,Confirm PO arrival,29,1
+10065,Canvas panel pack / Ivory / 30 cm,TX-05-06,1,8,28,Simulated textile,86,1,12,1,27,0.33,Critical,Under 7 days,15,Confirm ETA; review residual,27,1
+10139,Bias binding reel / Saffron / 18 mm,TX-07-12,6,6,32,Simulated textile,45,2,36,1,26,3.73,Critical,Under 7 days,0,Confirm PO arrival,26,1
+10209,Canvas panel pack / Sand / 60 cm,TX-05-18,6,16,32,Simulated textile,86,1,12,1,26,1.95,Critical,Under 7 days,14,Confirm ETA; review residual,26,1
+10370,Organza ribbon spool / Plum / 40 mm,TX-10-31,10,15,36,Simulated textile,76,0,0,1,26,3.68,Critical,Under 7 days,26,Review purchase,26,1
+10363,Viscose lining roll / Plum / 20 m,TX-03-31,6,8,30,Simulated textile,41,1,36,1,24,4.1,Critical,Under 7 days,0,Confirm PO arrival,24,1
+10317,Canvas panel pack / Moss / 90 cm,TX-05-27,1,6,24,Simulated textile,71,1,12,1,23,0.39,Critical,Under 7 days,11,Confirm ETA; review residual,23,1
+10210,Cotton thread cone / Sand / 1500 m,TX-06-18,8,10,28,Simulated textile,57,1,32,1,20,3.93,Critical,Under 7 days,0,Confirm PO arrival,20,1
+86,"""The Gu"" red shirt XML tag t-shirt (White) 5XL",K-1,3,5,20,Microsoft WWI,540,1,45216,1,17,0.16,Critical,Under 7 days,0,Confirm PO arrival,17,1
+10326,Twill tape reel / Saffron / 25 mm,TX-02-28,5,6,20,Simulated textile,46,1,8,1,15,3.04,Critical,Under 7 days,7,Confirm ETA; review residual,15,1
+10309,Piping cord coil / Sand / 5 mm,TX-09-26,123,128,384,Simulated textile,468,1,276,1,261,7.36,Attention,7–14 days,0,Confirm PO arrival,261,2
+10048,Linen swatch pack / Saffron / 10 pcs,TX-12-04,106,112,294,Simulated textile,312,1,198,1,188,9.51,Attention,7–14 days,0,Confirm PO arrival,188,2
+10172,Satin ribbon spool / Plum / 12 mm,TX-04-15,86,88,253,Simulated textile,261,0,0,1,167,9.23,Attention,7–14 days,167,Review purchase,167,2
+10116,Interlock jersey roll / Sand / 10 m,TX-08-10,128,128,288,Simulated textile,382,1,160,1,160,9.38,Attention,7–14 days,0,Confirm PO arrival,160,2
+10028,Satin ribbon spool / Moss / 6 mm,TX-04-03,47,56,182,Simulated textile,142,0,0,1,135,9.27,Attention,7–14 days,135,Review purchase,135,2
+10201,Piping cord coil / Indigo / 4 mm,TX-09-17,102,104,221,Simulated textile,325,1,124,1,119,8.79,Attention,7–14 days,0,Confirm PO arrival,119,2
+10030,Cotton thread cone / Moss / 500 m,TX-06-03,40,48,156,Simulated textile,106,1,132,1,116,10.57,Attention,7–14 days,0,Confirm PO arrival,116,2
+10070,Organza ribbon spool / Ivory / 10 mm,TX-10-06,35,35,133,Simulated textile,129,2,48,1,98,7.6,Attention,7–14 days,50,Confirm ETA; review residual,98,2
+10138,Cotton thread cone / Saffron / 1000 m,TX-06-12,71,72,162,Simulated textile,227,1,92,1,91,8.76,Attention,7–14 days,0,Confirm PO arrival,91,2
+10031,Bias binding reel / Moss / 12 mm,TX-07-03,47,49,133,Simulated textile,164,2,92,1,86,8.02,Attention,7–14 days,0,Confirm PO arrival,86,2
+10323,Elastic webbing roll / Moss / 38 mm,TX-11-27,96,96,180,Simulated textile,223,1,96,1,84,12.05,Attention,7–14 days,0,Confirm PO arrival,84,2
+10272,Interlock jersey roll / Plum / 15 m,TX-08-23,74,80,150,Simulated textile,241,1,40,1,76,8.6,Attention,7–14 days,36,Confirm ETA; review residual,76,2
+10319,Bias binding reel / Moss / 30 mm,TX-07-27,16,35,90,Simulated textile,0,2,84,1,74,,Attention,No recent sales,0,Confirm PO arrival,74,2
+10300,Linen swatch pack / Indigo / 40 pcs,TX-12-25,20,20,92,Simulated textile,67,1,76,1,72,8.36,Attention,7–14 days,0,Confirm PO arrival,72,2
+10346,Organza ribbon spool / Slate / 40 mm,TX-10-29,28,28,96,Simulated textile,91,2,68,1,68,8.62,Attention,7–14 days,0,Confirm PO arrival,68,2
+10024,Linen swatch pack / Sand / 10 pcs,TX-12-02,28,28,88,Simulated textile,71,0,0,1,60,11.04,Attention,7–14 days,60,Review purchase,60,2
+10181,Cotton poplin roll / Teal / 10 m,TX-01-16,47,49,105,Simulated textile,158,0,0,1,58,8.33,Attention,7–14 days,58,Review purchase,58,2
+10162,Cotton thread cone / Ivory / 1000 m,TX-06-14,21,21,42,Simulated textile,69,0,0,1,21,8.52,Attention,7–14 days,21,Review purchase,21,2
+1,USB missile launcher (Green),L-1,175609,20,100,Microsoft WWI,215,0,0,0,0,22870.01,Healthy,14+ days,0,,0,3
+2,USB rocket launcher (Gray),L-1,165538,20,100,Microsoft WWI,130,0,0,0,0,35654.34,Healthy,14+ days,0,,0,3
+3,Office cube periscope (Black),L-2,253190,10,120,Microsoft WWI,1250,0,0,0,0,5671.46,Healthy,14+ days,0,,0,3
+4,USB food flash drive - sushi roll,L-3,208109,5,100,Microsoft WWI,154,0,0,0,0,37838.0,Healthy,14+ days,0,,0,3
+5,USB food flash drive - hamburger,L-3,199064,5,100,Microsoft WWI,135,0,0,0,0,41287.35,Healthy,14+ days,0,,0,3
+6,USB food flash drive - hot dog,L-3,196995,5,100,Microsoft WWI,118,0,0,0,0,46744.58,Healthy,14+ days,0,,0,3
+7,USB food flash drive - pizza slice,L-3,205295,5,100,Microsoft WWI,90,0,0,0,0,63869.56,Healthy,14+ days,0,,0,3
+8,USB food flash drive - dim sum 10 drive variety pack,L-3,412277,10,200,Microsoft WWI,97,0,0,0,0,119007.79,Healthy,14+ days,0,,0,3
+9,USB food flash drive - banana,L-3,192749,5,100,Microsoft WWI,105,0,0,0,0,51399.73,Healthy,14+ days,0,,0,3
+10,USB food flash drive - chocolate bar,L-3,222572,5,100,Microsoft WWI,137,0,0,0,0,45489.17,Healthy,14+ days,0,,0,3
+11,USB food flash drive - cookie,L-3,203148,5,100,Microsoft WWI,138,0,0,0,0,41218.43,Healthy,14+ days,0,,0,3
+12,USB food flash drive - donut,L-3,200406,5,100,Microsoft WWI,133,0,0,0,0,42190.74,Healthy,14+ days,0,,0,3
+13,USB food flash drive - shrimp cocktail,L-3,197453,5,100,Microsoft WWI,149,0,0,0,0,37105.26,Healthy,14+ days,0,,0,3
+14,USB food flash drive - fortune cookie,L-3,192358,5,100,Microsoft WWI,142,0,0,0,0,37929.75,Healthy,14+ days,0,,0,3
+15,USB food flash drive - dessert 10 drive variety pack,L-3,398290,10,200,Microsoft WWI,148,0,0,0,0,75352.16,Healthy,14+ days,0,,0,3
+16,DBA joke mug - mind if I join you? (White),K-9,51836,15,40,Microsoft WWI,125,0,0,0,0,11611.26,Healthy,14+ days,0,,0,3
+17,DBA joke mug - mind if I join you? (Black),K-9,62428,15,40,Microsoft WWI,156,0,0,0,0,11205.03,Healthy,14+ days,0,,0,3
+18,DBA joke mug - daaaaaa-ta (White),K-9,89207,15,40,Microsoft WWI,124,0,0,0,0,20143.52,Healthy,14+ days,0,,0,3
+19,DBA joke mug - daaaaaa-ta (Black),K-9,68800,15,40,Microsoft WWI,185,0,0,0,0,10412.97,Healthy,14+ days,0,,0,3
+20,DBA joke mug - you might be a DBA if (White),K-9,66722,15,40,Microsoft WWI,126,0,0,0,0,14827.11,Healthy,14+ days,0,,0,3
+21,DBA joke mug - you might be a DBA if (Black),K-9,68683,15,40,Microsoft WWI,166,0,0,0,0,11585.08,Healthy,14+ days,0,,0,3
+22,DBA joke mug - it depends (White),K-9,72747,15,40,Microsoft WWI,104,0,0,0,0,19585.73,Healthy,14+ days,0,,0,3
+23,DBA joke mug - it depends (Black),K-9,56283,15,40,Microsoft WWI,145,0,0,0,0,10868.44,Healthy,14+ days,0,,0,3
+24,DBA joke mug - I will get you in order (White),K-9,57083,15,40,Microsoft WWI,136,0,0,0,0,11752.38,Healthy,14+ days,0,,0,3
+25,DBA joke mug - I will get you in order (Black),K-9,47106,15,40,Microsoft WWI,143,0,0,0,0,9223.55,Healthy,14+ days,0,,0,3
+26,DBA joke mug - SELECT caffeine FROM mug (White),K-9,61071,15,40,Microsoft WWI,159,0,0,0,0,10754.64,Healthy,14+ days,0,,0,3
+27,DBA joke mug - SELECT caffeine FROM mug (Black),K-9,47747,15,40,Microsoft WWI,140,0,0,0,0,9549.4,Healthy,14+ days,0,,0,3
+28,DBA joke mug - two types of DBAs (White),K-9,53851,15,40,Microsoft WWI,69,0,0,0,0,21852.58,Healthy,14+ days,0,,0,3
+29,DBA joke mug - two types of DBAs (Black),K-9,80978,15,40,Microsoft WWI,100,0,0,0,0,22673.84,Healthy,14+ days,0,,0,3
+30,Developer joke mug - Oct 31 = Dec 25 (White),K-9,49248,15,40,Microsoft WWI,129,0,0,0,0,10689.49,Healthy,14+ days,0,,0,3
+31,Developer joke mug - Oct 31 = Dec 25 (Black),K-9,79604,15,40,Microsoft WWI,202,0,0,0,0,11034.22,Healthy,14+ days,0,,0,3
+32,Developer joke mug - that's a hardware problem (White),K-9,47512,15,40,Microsoft WWI,85,0,0,0,0,15651.01,Healthy,14+ days,0,,0,3
+33,Developer joke mug - that's a hardware problem (Black),K-9,60005,15,40,Microsoft WWI,142,0,0,0,0,11831.97,Healthy,14+ days,0,,0,3
+34,Developer joke mug - fun was unexpected at this time (White),K-9,65583,15,40,Microsoft WWI,136,0,0,0,0,13502.38,Healthy,14+ days,0,,0,3
+35,Developer joke mug - fun was unexpected at this time (Black),K-9,75803,15,40,Microsoft WWI,242,0,0,0,0,8770.6,Healthy,14+ days,0,,0,3
+36,Developer joke mug - when your hammer is C++ (White),K-9,49459,15,40,Microsoft WWI,119,0,0,0,0,11637.41,Healthy,14+ days,0,,0,3
+37,Developer joke mug - when your hammer is C++ (Black),K-9,61318,15,40,Microsoft WWI,108,0,0,0,0,15897.26,Healthy,14+ days,0,,0,3
+38,Developer joke mug - inheritance is the OO way to become wealthy (White),K-9,58431,15,40,Microsoft WWI,152,0,0,0,0,10763.61,Healthy,14+ days,0,,0,3
+39,Developer joke mug - inheritance is the OO way to become wealthy (Black),K-9,66353,15,40,Microsoft WWI,128,0,0,0,0,14514.72,Healthy,14+ days,0,,0,3
+40,"Developer joke mug - (hip, hip, array) (White)",K-9,82969,15,40,Microsoft WWI,147,0,0,0,0,15803.62,Healthy,14+ days,0,,0,3
+41,"Developer joke mug - (hip, hip, array) (Black)",K-9,79138,15,40,Microsoft WWI,169,0,0,0,0,13111.62,Healthy,14+ days,0,,0,3
+42,Developer joke mug - understanding recursion requires understanding recursion (White),K-9,61075,15,40,Microsoft WWI,111,0,0,0,0,15406.31,Healthy,14+ days,0,,0,3
+43,Developer joke mug - understanding recursion requires understanding recursion (Black),K-9,59174,15,40,Microsoft WWI,179,0,0,0,0,9256.27,Healthy,14+ days,0,,0,3
+44,Developer joke mug - there are 10 types of people in the world (White),K-9,76861,15,40,Microsoft WWI,117,0,0,0,0,18394.09,Healthy,14+ days,0,,0,3
+45,Developer joke mug - there are 10 types of people in the world (Black),K-9,54430,15,40,Microsoft WWI,183,0,0,0,0,8328.09,Healthy,14+ days,0,,0,3
+46,Developer joke mug - a foo walks into a bar (White),K-9,85243,15,40,Microsoft WWI,209,0,0,0,0,11420.11,Healthy,14+ days,0,,0,3
+47,Developer joke mug - a foo walks into a bar (Black),K-9,57652,15,40,Microsoft WWI,184,0,0,0,0,8773.13,Healthy,14+ days,0,,0,3
+48,Developer joke mug - this code was generated by a tool (White),K-9,65779,15,40,Microsoft WWI,176,0,0,0,0,10464.84,Healthy,14+ days,0,,0,3
+49,Developer joke mug - this code was generated by a tool (Black),K-9,51545,15,40,Microsoft WWI,128,0,0,0,0,11275.47,Healthy,14+ days,0,,0,3
+50,Developer joke mug - old C developers never die (White),K-9,81085,15,40,Microsoft WWI,127,0,0,0,0,17877.01,Healthy,14+ days,0,,0,3
+51,Developer joke mug - old C developers never die (Black),K-9,47656,15,40,Microsoft WWI,104,0,0,0,0,12830.46,Healthy,14+ days,0,,0,3
+52,IT joke mug - keyboard not found … press F1 to continue (White),K-9,51289,15,40,Microsoft WWI,116,0,0,0,0,12380.1,Healthy,14+ days,0,,0,3
+53,IT joke mug - keyboard not found … press F1 to continue (Black),K-9,58061,15,40,Microsoft WWI,121,0,0,0,0,13435.6,Healthy,14+ days,0,,0,3
+54,IT joke mug - that behavior is by design (White),K-9,95786,15,40,Microsoft WWI,204,0,0,0,0,13147.1,Healthy,14+ days,0,,0,3
+55,IT joke mug - that behavior is by design (Black),K-9,83130,15,40,Microsoft WWI,175,0,0,0,0,13300.8,Healthy,14+ days,0,,0,3
+56,IT joke mug - hardware: part of the computer that can be kicked (White),K-9,59403,15,40,Microsoft WWI,189,0,0,0,0,8800.44,Healthy,14+ days,0,,0,3
+57,IT joke mug - hardware: part of the computer that can be kicked (Black),K-9,72743,15,40,Microsoft WWI,171,0,0,0,0,11911.13,Healthy,14+ days,0,,0,3
+58,RC toy sedan car with remote control (Black) 1/50 scale,J-12,174043,20,100,Microsoft WWI,171,0,0,0,0,28498.27,Healthy,14+ days,0,,0,3
+59,RC toy sedan car with remote control (Red) 1/50 scale,J-12,190946,20,100,Microsoft WWI,165,0,0,0,0,32402.96,Healthy,14+ days,0,,0,3
+60,RC toy sedan car with remote control (Blue) 1/50 scale,J-12,165484,20,100,Microsoft WWI,127,0,0,0,0,36484.66,Healthy,14+ days,0,,0,3
+61,RC toy sedan car with remote control (Green) 1/50 scale,J-12,163823,20,100,Microsoft WWI,116,0,0,0,0,39543.48,Healthy,14+ days,0,,0,3
+62,RC toy sedan car with remote control (Yellow) 1/50 scale,J-12,180856,20,100,Microsoft WWI,159,0,0,0,0,31848.86,Healthy,14+ days,0,,0,3
+63,RC toy sedan car with remote control (Pink) 1/50 scale,J-12,190886,20,100,Microsoft WWI,117,0,0,0,0,45682.12,Healthy,14+ days,0,,0,3
+64,RC vintage American toy coupe with remote control (Red) 1/50 scale,J-12,213248,20,100,Microsoft WWI,170,0,0,0,0,35123.2,Healthy,14+ days,0,,0,3
+65,RC vintage American toy coupe with remote control (Black) 1/50 scale,J-12,164183,20,100,Microsoft WWI,158,0,0,0,0,29095.72,Healthy,14+ days,0,,0,3
+66,RC big wheel monster truck with remote control (Black) 1/50 scale,J-12,172525,20,100,Microsoft WWI,96,0,0,0,0,50319.79,Healthy,14+ days,0,,0,3
+67,Ride on toy sedan car (Black) 1/12 scale,J-13,93588,10,50,Microsoft WWI,127,0,0,0,0,20633.57,Healthy,14+ days,0,,0,3
+68,Ride on toy sedan car (Red) 1/12 scale,J-13,90953,10,50,Microsoft WWI,173,0,0,0,0,14720.72,Healthy,14+ days,0,,0,3
+69,Ride on toy sedan car (Blue) 1/12 scale,J-13,96791,10,50,Microsoft WWI,199,0,0,0,0,13618.83,Healthy,14+ days,0,,0,3
+70,Ride on toy sedan car (Green) 1/12 scale,J-13,83287,10,50,Microsoft WWI,124,0,0,0,0,18806.74,Healthy,14+ days,0,,0,3
+71,Ride on toy sedan car (Yellow) 1/12 scale,J-13,112020,10,50,Microsoft WWI,163,0,0,0,0,19242.7,Healthy,14+ days,0,,0,3
+72,Ride on toy sedan car (Pink) 1/12 scale,J-13,116147,10,50,Microsoft WWI,135,0,0,0,0,24089.75,Healthy,14+ days,0,,0,3
+73,Ride on vintage American toy coupe (Red) 1/12 scale,J-13,106477,10,50,Microsoft WWI,117,0,0,0,0,25481.68,Healthy,14+ days,0,,0,3
+74,Ride on vintage American toy coupe (Black) 1/12 scale,J-13,80341,10,50,Microsoft WWI,161,0,0,0,0,13972.35,Healthy,14+ days,0,,0,3
+75,Ride on big wheel monster truck (Black) 1/12 scale,J-14,80823,10,50,Microsoft WWI,145,0,0,0,0,15607.2,Healthy,14+ days,0,,0,3
+76,"""The Gu"" red shirt XML tag t-shirt (White) 3XS",K-1,129929,5,20,Microsoft WWI,1836,0,0,0,0,1981.49,Healthy,14+ days,0,,0,3
+77,"""The Gu"" red shirt XML tag t-shirt (White) XXS",K-1,27,5,20,Microsoft WWI,516,1,40812,0,0,1.47,Healthy,Under 7 days,0,,0,3
+78,"""The Gu"" red shirt XML tag t-shirt (White) XS",K-1,16,5,20,Microsoft WWI,540,1,44004,0,0,0.83,Healthy,Under 7 days,0,,0,3
+79,"""The Gu"" red shirt XML tag t-shirt (White) S",K-1,24895,5,20,Microsoft WWI,2148,0,0,0,0,324.52,Healthy,14+ days,0,,0,3
+80,"""The Gu"" red shirt XML tag t-shirt (White) M",K-1,20,5,20,Microsoft WWI,948,1,21972,0,0,0.59,Healthy,Under 7 days,0,,0,3
+81,"""The Gu"" red shirt XML tag t-shirt (White) L",K-1,106773,5,20,Microsoft WWI,1488,0,0,0,0,2009.17,Healthy,14+ days,0,,0,3
+82,"""The Gu"" red shirt XML tag t-shirt (White) XL",K-1,6706,5,20,Microsoft WWI,2232,0,0,0,0,84.13,Healthy,14+ days,0,,0,3
+83,"""The Gu"" red shirt XML tag t-shirt (White) XXL",K-1,224185,5,20,Microsoft WWI,1596,0,0,0,0,3933.07,Healthy,14+ days,0,,0,3
+84,"""The Gu"" red shirt XML tag t-shirt (White) 3XL",K-1,5439,5,20,Microsoft WWI,1992,0,0,0,0,76.45,Healthy,14+ days,0,,0,3
+85,"""The Gu"" red shirt XML tag t-shirt (White) 4XL",K-1,56210,5,20,Microsoft WWI,1332,0,0,0,0,1181.59,Healthy,14+ days,0,,0,3
+87,"""The Gu"" red shirt XML tag t-shirt (White) 6XL",K-1,53392,5,20,Microsoft WWI,1716,0,0,0,0,871.2,Healthy,14+ days,0,,0,3
+88,"""The Gu"" red shirt XML tag t-shirt (White) 7XL",K-1,148350,5,20,Microsoft WWI,2316,0,0,0,0,1793.52,Healthy,14+ days,0,,0,3
+89,"""The Gu"" red shirt XML tag t-shirt (Black) 3XS",K-2,81703,5,20,Microsoft WWI,1644,0,0,0,0,1391.54,Healthy,14+ days,0,,0,3
+90,"""The Gu"" red shirt XML tag t-shirt (Black) XXS",K-2,75663,5,20,Microsoft WWI,2412,0,0,0,0,878.34,Healthy,14+ days,0,,0,3
+91,"""The Gu"" red shirt XML tag t-shirt (Black) XS",K-2,76373,5,20,Microsoft WWI,2232,0,0,0,0,958.08,Healthy,14+ days,0,,0,3
+92,"""The Gu"" red shirt XML tag t-shirt (Black) S",K-2,82253,5,20,Microsoft WWI,1020,0,0,0,0,2257.93,Healthy,14+ days,0,,0,3
+93,"""The Gu"" red shirt XML tag t-shirt (Black) M",K-2,277914,5,20,Microsoft WWI,1944,0,0,0,0,4002.88,Healthy,14+ days,0,,0,3
+94,"""The Gu"" red shirt XML tag t-shirt (Black) L",K-2,157255,5,20,Microsoft WWI,1320,0,0,0,0,3335.71,Healthy,14+ days,0,,0,3
+95,"""The Gu"" red shirt XML tag t-shirt (Black) XL",K-2,48,5,20,Microsoft WWI,960,1,21924,0,0,1.4,Healthy,Under 7 days,0,,0,3
+96,"""The Gu"" red shirt XML tag t-shirt (Black) XXL",K-2,402445,5,20,Microsoft WWI,1368,0,0,0,0,8237.18,Healthy,14+ days,0,,0,3
+97,"""The Gu"" red shirt XML tag t-shirt (Black) 3XL",K-2,525771,5,20,Microsoft WWI,1428,0,0,0,0,10309.24,Healthy,14+ days,0,,0,3
+98,"""The Gu"" red shirt XML tag t-shirt (Black) 4XL",K-2,25,5,20,Microsoft WWI,552,1,44604,0,0,1.27,Healthy,Under 7 days,0,,0,3
+99,"""The Gu"" red shirt XML tag t-shirt (Black) 5XL",K-2,282132,5,20,Microsoft WWI,1668,0,0,0,0,4736.03,Healthy,14+ days,0,,0,3
+100,"""The Gu"" red shirt XML tag t-shirt (Black) 6XL",K-2,277863,5,20,Microsoft WWI,1368,0,0,0,0,5687.25,Healthy,14+ days,0,,0,3
+101,"""The Gu"" red shirt XML tag t-shirt (Black) 7XL",K-2,51036,5,20,Microsoft WWI,2040,0,0,0,0,700.49,Healthy,14+ days,0,,0,3
+102,Alien officer hoodie (Black) XL,K-3,6702,5,10,Microsoft WWI,182,0,0,0,0,1031.08,Healthy,14+ days,0,,0,3
+103,Alien officer hoodie (Black) XXL,K-3,13020,5,10,Microsoft WWI,133,0,0,0,0,2741.05,Healthy,14+ days,0,,0,3
+104,Alien officer hoodie (Black) 3XL,K-3,14596,5,10,Microsoft WWI,145,0,0,0,0,2818.54,Healthy,14+ days,0,,0,3
+105,Alien officer hoodie (Black) 4XL,K-3,23213,5,10,Microsoft WWI,96,0,0,0,0,6770.46,Healthy,14+ days,0,,0,3
+106,Alien officer hoodie (Black) 5XL,K-3,10874,5,10,Microsoft WWI,160,0,0,0,0,1902.95,Healthy,14+ days,0,,0,3
+107,Superhero action jacket (Blue) 3XS,K-4,10843,5,10,Microsoft WWI,127,0,0,0,0,2390.58,Healthy,14+ days,0,,0,3
+108,Superhero action jacket (Blue) XXS,K-4,6342,5,10,Microsoft WWI,180,0,0,0,0,986.53,Healthy,14+ days,0,,0,3
+109,Superhero action jacket (Blue) XS,K-4,27052,5,10,Microsoft WWI,154,0,0,0,0,4918.55,Healthy,14+ days,0,,0,3
+110,Superhero action jacket (Blue) S,K-4,19426,5,10,Microsoft WWI,173,0,0,0,0,3144.09,Healthy,14+ days,0,,0,3
+111,Superhero action jacket (Blue) M,K-4,8498,5,10,Microsoft WWI,155,0,0,0,0,1535.12,Healthy,14+ days,0,,0,3
+112,Superhero action jacket (Blue) L,K-4,11076,5,10,Microsoft WWI,127,0,0,0,0,2441.95,Healthy,14+ days,0,,0,3
+113,Superhero action jacket (Blue) XL,K-4,7057,5,10,Microsoft WWI,111,0,0,0,0,1780.14,Healthy,14+ days,0,,0,3
+114,Superhero action jacket (Blue) XXL,K-4,6971,5,10,Microsoft WWI,84,0,0,0,0,2323.67,Healthy,14+ days,0,,0,3
+115,Superhero action jacket (Blue) 3XL,K-4,16909,5,10,Microsoft WWI,149,0,0,0,0,3177.53,Healthy,14+ days,0,,0,3
+116,Superhero action jacket (Blue) 4XL,K-4,10988,5,10,Microsoft WWI,98,0,0,0,0,3139.43,Healthy,14+ days,0,,0,3
+117,Superhero action jacket (Blue) 5XL,K-4,14824,5,10,Microsoft WWI,120,0,0,0,0,3458.93,Healthy,14+ days,0,,0,3
+118,Dinosaur battery-powered slippers (Green) S,K-5,58218,10,30,Microsoft WWI,188,0,0,0,0,8670.77,Healthy,14+ days,0,,0,3
+119,Dinosaur battery-powered slippers (Green) M,K-5,49638,10,30,Microsoft WWI,198,0,0,0,0,7019.52,Healthy,14+ days,0,,0,3
+120,Dinosaur battery-powered slippers (Green) L,K-5,68104,10,30,Microsoft WWI,165,0,0,0,0,11557.04,Healthy,14+ days,0,,0,3
+121,Dinosaur battery-powered slippers (Green) XL,K-5,39597,10,30,Microsoft WWI,189,0,0,0,0,5866.22,Healthy,14+ days,0,,0,3
+122,Ogre battery-powered slippers (Green) S,K-5,38905,10,30,Microsoft WWI,134,0,0,0,0,8129.4,Healthy,14+ days,0,,0,3
+123,Ogre battery-powered slippers (Green) M,K-5,45839,10,30,Microsoft WWI,131,0,0,0,0,9797.65,Healthy,14+ days,0,,0,3
+124,Ogre battery-powered slippers (Green) L,K-5,40953,10,30,Microsoft WWI,133,0,0,0,0,8621.68,Healthy,14+ days,0,,0,3
+125,Ogre battery-powered slippers (Green) XL,K-5,39732,10,30,Microsoft WWI,121,0,0,0,0,9194.18,Healthy,14+ days,0,,0,3
+126,Plush shark slippers (Gray) S,K-5,44071,10,30,Microsoft WWI,165,0,0,0,0,7478.72,Healthy,14+ days,0,,0,3
+127,Plush shark slippers (Gray) M,K-5,41393,10,30,Microsoft WWI,159,0,0,0,0,7289.33,Healthy,14+ days,0,,0,3
+128,Plush shark slippers (Gray) L,K-5,64026,10,30,Microsoft WWI,133,0,0,0,0,13479.16,Healthy,14+ days,0,,0,3
+129,Plush shark slippers (Gray) XL,K-5,49855,10,30,Microsoft WWI,155,0,0,0,0,9006.06,Healthy,14+ days,0,,0,3
+130,Furry gorilla with big eyes slippers (Black) S,K-5,60311,10,30,Microsoft WWI,121,0,0,0,0,13956.26,Healthy,14+ days,0,,0,3
+131,Furry gorilla with big eyes slippers (Black) M,K-5,37392,10,30,Microsoft WWI,196,0,0,0,0,5341.71,Healthy,14+ days,0,,0,3
+132,Furry gorilla with big eyes slippers (Black) L,K-5,43436,10,30,Microsoft WWI,154,0,0,0,0,7897.45,Healthy,14+ days,0,,0,3
+133,Furry gorilla with big eyes slippers (Black) XL,K-5,56220,10,30,Microsoft WWI,186,0,0,0,0,8463.23,Healthy,14+ days,0,,0,3
+134,Animal with big feet slippers (Brown) S,K-5,41994,10,30,Microsoft WWI,102,0,0,0,0,11527.76,Healthy,14+ days,0,,0,3
+135,Animal with big feet slippers (Brown) M,K-5,37481,10,30,Microsoft WWI,135,0,0,0,0,7773.84,Healthy,14+ days,0,,0,3
+136,Animal with big feet slippers (Brown) L,K-5,39284,10,30,Microsoft WWI,171,0,0,0,0,6432.47,Healthy,14+ days,0,,0,3
+137,Animal with big feet slippers (Brown) XL,K-5,45624,10,30,Microsoft WWI,170,0,0,0,0,7514.54,Healthy,14+ days,0,,0,3
+138,Furry animal socks (Pink) S,K-6,501745,20,100,Microsoft WWI,1740,0,0,0,0,8074.06,Healthy,14+ days,0,,0,3
+139,Furry animal socks (Pink) M,K-6,126418,20,100,Microsoft WWI,1476,0,0,0,0,2398.17,Healthy,14+ days,0,,0,3
+140,Furry animal socks (Pink) L,K-6,570360,20,100,Microsoft WWI,2376,0,0,0,0,6721.41,Healthy,14+ days,0,,0,3
+141,Furry animal socks (Pink) XL,K-6,328315,20,100,Microsoft WWI,1704,0,0,0,0,5394.85,Healthy,14+ days,0,,0,3
+142,Halloween zombie mask (Light Brown) S,K-7,323812,12,150,Microsoft WWI,2112,0,0,0,0,4292.96,Healthy,14+ days,0,,0,3
+143,Halloween zombie mask (Light Brown) M,K-7,378187,12,150,Microsoft WWI,1176,0,0,0,0,9004.45,Healthy,14+ days,0,,0,3
+144,Halloween zombie mask (Light Brown) L,K-7,379166,12,150,Microsoft WWI,1404,0,0,0,0,7561.72,Healthy,14+ days,0,,0,3
+145,Halloween zombie mask (Light Brown) XL,K-7,248519,12,150,Microsoft WWI,1452,0,0,0,0,4792.38,Healthy,14+ days,0,,0,3
+146,Halloween skull mask (Gray) S,K-7,327221,12,150,Microsoft WWI,1968,0,0,0,0,4655.58,Healthy,14+ days,0,,0,3
+147,Halloween skull mask (Gray) M,K-7,354456,12,150,Microsoft WWI,1464,0,0,0,0,6779.21,Healthy,14+ days,0,,0,3
+148,Halloween skull mask (Gray) L,K-7,274041,12,150,Microsoft WWI,1464,0,0,0,0,5241.22,Healthy,14+ days,0,,0,3
+149,Halloween skull mask (Gray) XL,K-7,229551,12,150,Microsoft WWI,1332,0,0,0,0,4825.4,Healthy,14+ days,0,,0,3
+150,Pack of 12 action figures (variety),K-8,31743,5,20,Microsoft WWI,119,0,0,0,0,7468.94,Healthy,14+ days,0,,0,3
+151,Pack of 12 action figures (male),K-8,37881,5,20,Microsoft WWI,143,0,0,0,0,7417.26,Healthy,14+ days,0,,0,3
+152,Pack of 12 action figures (female),K-8,31300,5,20,Microsoft WWI,104,0,0,0,0,8426.92,Healthy,14+ days,0,,0,3
+153,Small sized bubblewrap roll 10m,D-1,168635,20,50,Microsoft WWI,1780,0,0,0,0,2652.69,Healthy,14+ days,0,,0,3
+154,Medium sized bubblewrap roll 20m,D-1,105320,20,50,Microsoft WWI,1930,0,0,0,0,1527.96,Healthy,14+ days,0,,0,3
+155,Large sized bubblewrap roll 50m,D-1,440171,20,50,Microsoft WWI,660,0,0,0,0,18673.92,Healthy,14+ days,0,,0,3
+156,10 mm Double sided bubble wrap 10m,D-1,172675,20,50,Microsoft WWI,1130,0,0,0,0,4278.67,Healthy,14+ days,0,,0,3
+157,10 mm Double sided bubble wrap 20m,D-1,46925,20,50,Microsoft WWI,1750,0,0,0,0,750.8,Healthy,14+ days,0,,0,3
+158,10 mm Double sided bubble wrap 50m,D-1,26193,20,50,Microsoft WWI,1490,0,0,0,0,492.22,Healthy,14+ days,0,,0,3
+159,20 mm Double sided bubble wrap 10m,D-1,48746,20,50,Microsoft WWI,1540,0,0,0,0,886.29,Healthy,14+ days,0,,0,3
+160,20 mm Double sided bubble wrap 20m,D-1,250461,20,50,Microsoft WWI,1140,0,0,0,0,6151.67,Healthy,14+ days,0,,0,3
+161,20 mm Double sided bubble wrap 50m,D-1,188962,20,50,Microsoft WWI,1380,0,0,0,0,3834.01,Healthy,14+ days,0,,0,3
+162,32 mm Double sided bubble wrap 10m,D-1,269785,20,50,Microsoft WWI,1670,0,0,0,0,4523.34,Healthy,14+ days,0,,0,3
+163,32 mm Double sided bubble wrap 20m,D-1,108019,20,50,Microsoft WWI,1290,0,0,0,0,2344.6,Healthy,14+ days,0,,0,3
+164,32 mm Double sided bubble wrap 50m,D-1,68906,20,50,Microsoft WWI,1330,0,0,0,0,1450.65,Healthy,14+ days,0,,0,3
+165,10 mm Anti static bubble wrap (Blue) 10m,D-1,187313,20,50,Microsoft WWI,1430,0,0,0,0,3667.67,Healthy,14+ days,0,,0,3
+166,10 mm Anti static bubble wrap (Blue) 20m,D-1,149668,20,50,Microsoft WWI,1660,0,0,0,0,2524.52,Healthy,14+ days,0,,0,3
+167,10 mm Anti static bubble wrap (Blue) 50m,D-1,308519,20,50,Microsoft WWI,1800,0,0,0,0,4799.18,Healthy,14+ days,0,,0,3
+168,20 mm Anti static bubble wrap (Blue) 10m,D-1,112946,20,50,Microsoft WWI,770,0,0,0,0,4107.13,Healthy,14+ days,0,,0,3
+169,20 mm Anti static bubble wrap (Blue) 20m,D-1,68707,20,50,Microsoft WWI,1500,0,0,0,0,1282.53,Healthy,14+ days,0,,0,3
+170,20 mm Anti static bubble wrap (Blue) 50m,D-1,274265,20,50,Microsoft WWI,1710,0,0,0,0,4490.89,Healthy,14+ days,0,,0,3
+171,32 mm Anti static bubble wrap (Blue) 10m,D-1,128136,20,50,Microsoft WWI,1380,0,0,0,0,2599.86,Healthy,14+ days,0,,0,3
+172,32 mm Anti static bubble wrap (Blue) 20m,D-1,291347,20,50,Microsoft WWI,1290,0,0,0,0,6323.81,Healthy,14+ days,0,,0,3
+173,32 mm Anti static bubble wrap (Blue) 50m,D-1,103958,20,50,Microsoft WWI,1230,0,0,0,0,2366.52,Healthy,14+ days,0,,0,3
+174,Bubblewrap dispenser (Black) 1.5m,D-2,8879,2,3,Microsoft WWI,166,0,0,0,0,1497.66,Healthy,14+ days,0,,0,3
+175,Bubblewrap dispenser (Blue) 1.5m,D-2,15106,2,3,Microsoft WWI,98,0,0,0,0,4316.0,Healthy,14+ days,0,,0,3
+176,Bubblewrap dispenser (Red) 1.5m,D-2,41251,2,3,Microsoft WWI,145,0,0,0,0,7965.71,Healthy,14+ days,0,,0,3
+177,Shipping carton (Brown) 413x285x187mm,D-3,58292,50,100,Microsoft WWI,3950,0,0,0,0,413.21,Healthy,14+ days,0,,0,3
+178,Shipping carton (Brown) 500x310x310mm,D-3,117043,50,100,Microsoft WWI,3150,0,0,0,0,1040.38,Healthy,14+ days,0,,0,3
+179,Shipping carton (Brown) 229x229x229mm,D-3,214030,50,100,Microsoft WWI,3550,0,0,0,0,1688.12,Healthy,14+ days,0,,0,3
+180,Shipping carton (Brown) 279x254x217mm,D-3,318572,50,100,Microsoft WWI,4650,0,0,0,0,1918.28,Healthy,14+ days,0,,0,3
+181,Shipping carton (Brown) 356x229x229mm,D-3,64432,50,100,Microsoft WWI,5725,0,0,0,0,315.13,Healthy,14+ days,0,,0,3
+182,Shipping carton (Brown) 457x279x279mm,D-3,326007,50,100,Microsoft WWI,2825,0,0,0,0,3231.22,Healthy,14+ days,0,,0,3
+183,Shipping carton (Brown) 480x270x320mm,D-3,62224,50,100,Microsoft WWI,4725,0,0,0,0,368.73,Healthy,14+ days,0,,0,3
+185,Shipping carton (Brown) 356x356x279mm,D-3,723037,50,100,Microsoft WWI,5025,0,0,0,0,4028.86,Healthy,14+ days,0,,0,3
+186,Shipping carton (Brown) 457x457x457mm,D-3,422709,50,100,Microsoft WWI,3750,0,0,0,0,3156.23,Healthy,14+ days,0,,0,3
+187,Express post box 5kg (White) 350x280x130mm,D-3,1034169,50,100,Microsoft WWI,4600,0,0,0,0,6294.94,Healthy,14+ days,0,,0,3
+188,3 kg Courier post bag (White) 300x190x95mm,D-3,208903,50,100,Microsoft WWI,3625,0,0,0,0,1613.6,Healthy,14+ days,0,,0,3
+189,Clear packaging tape 48mmx75m,D-4,324375,20,50,Microsoft WWI,4004,0,0,0,0,2268.36,Healthy,14+ days,0,,0,3
+190,Clear packaging tape 48mmx100m,D-4,50246,20,50,Microsoft WWI,2580,0,0,0,0,545.31,Healthy,14+ days,0,,0,3
+191,Black and orange fragile despatch tape 48mmx75m,D-4,686530,20,50,Microsoft WWI,4140,0,0,0,0,4643.2,Healthy,14+ days,0,,0,3
+192,Black and orange fragile despatch tape 48mmx100m,D-4,618169,20,50,Microsoft WWI,6192,0,0,0,0,2795.34,Healthy,14+ days,0,,0,3
+193,Black and orange glass with care despatch tape 48mmx75m,D-4,50,20,50,Microsoft WWI,1152,1,67296,0,0,1.22,Healthy,Under 7 days,0,,0,3
+194,Black and orange glass with care despatch tape  48mmx100m,D-4,204993,20,50,Microsoft WWI,3648,0,0,0,0,1573.41,Healthy,14+ days,0,,0,3
+195,Black and orange handle with care despatch tape  48mmx75m,D-4,59592,20,50,Microsoft WWI,2832,0,0,0,0,589.19,Healthy,14+ days,0,,0,3
+196,Black and orange handle with care despatch tape  48mmx100m,D-4,654741,20,50,Microsoft WWI,3720,0,0,0,0,4928.16,Healthy,14+ days,0,,0,3
+197,Black and orange this way up despatch tape 48mmx75m,D-4,263108,20,50,Microsoft WWI,2184,0,0,0,0,3373.18,Healthy,14+ days,0,,0,3
+198,Black and orange this way up despatch tape  48mmx100m,D-4,54862,20,50,Microsoft WWI,4032,0,0,0,0,380.99,Healthy,14+ days,0,,0,3
+199,Black and yellow heavy despatch tape  48mmx75m,D-4,5447,20,50,Microsoft WWI,2808,0,0,0,0,54.31,Healthy,14+ days,0,,0,3
+200,Black and yellow heavy despatch tape 48mmx100m,D-4,56445,20,50,Microsoft WWI,5328,0,0,0,0,296.63,Healthy,14+ days,0,,0,3
+201,Red and white urgent despatch tape 48mmx75m,D-4,153241,20,50,Microsoft WWI,2472,0,0,0,0,1735.74,Healthy,14+ days,0,,0,3
+202,Red and white urgent  heavy despatch tape  48mmx100m,D-4,68654,20,50,Microsoft WWI,4656,0,0,0,0,412.87,Healthy,14+ days,0,,0,3
+203,Tape dispenser (Black),D-4,4253,20,30,Microsoft WWI,1840,0,0,0,0,64.72,Healthy,14+ days,0,,0,3
+204,Tape dispenser (Red),D-4,24,20,30,Microsoft WWI,460,1,32600,0,0,1.46,Healthy,Under 7 days,0,,0,3
+205,Tape dispenser (Blue),D-4,169152,20,30,Microsoft WWI,1790,0,0,0,0,2645.95,Healthy,14+ days,0,,0,3
+206,Permanent marker black 5mm nib (Black) 5mm,D-5,306414,50,200,Microsoft WWI,2412,0,0,0,0,3557.04,Healthy,14+ days,0,,0,3
+207,Permanent marker blue 5mm nib (Blue) 5mm,D-5,250156,50,200,Microsoft WWI,2148,0,0,0,0,3260.88,Healthy,14+ days,0,,0,3
+208,Permanent marker red 5mm nib (Red) 5mm,D-5,251435,50,200,Microsoft WWI,1908,0,0,0,0,3689.82,Healthy,14+ days,0,,0,3
+209,Packing knife with metal insert blade (Yellow) 9mm,D-7,104161,20,50,Microsoft WWI,845,0,0,0,0,3451.49,Healthy,14+ days,0,,0,3
+210,Packing knife with metal insert blade (Yellow) 18mm,D-7,128179,20,50,Microsoft WWI,805,0,0,0,0,4458.4,Healthy,14+ days,0,,0,3
+211,Small 9mm replacement blades 9mm,D-7,273217,20,50,Microsoft WWI,1580,0,0,0,0,4841.82,Healthy,14+ days,0,,0,3
+212,Large  replacement blades 18mm,D-7,248979,20,50,Microsoft WWI,1630,0,0,0,0,4276.94,Healthy,14+ days,0,,0,3
+213,Air cushion film 200mmx100mm 325m,D-8,20946,20,30,Microsoft WWI,143,0,0,0,0,4101.31,Healthy,14+ days,0,,0,3
+214,Air cushion film 200mmx200mm 325m,D-8,16642,20,30,Microsoft WWI,131,0,0,0,0,3557.07,Healthy,14+ days,0,,0,3
+215,Air cushion machine (Blue),D-8,12530,1,2,Microsoft WWI,203,0,0,0,0,1728.28,Healthy,14+ days,0,,0,3
+216,Void fill 100 L bag (White) 100L,D-9,47902,10,40,Microsoft WWI,2030,0,0,0,0,660.72,Healthy,14+ days,0,,0,3
+217,Void fill 200 L bag (White) 200L,D-9,128916,10,40,Microsoft WWI,2160,0,0,0,0,1671.13,Healthy,14+ days,0,,0,3
+218,Void fill 300 L bag (White) 300L,D-9,107072,10,40,Microsoft WWI,1270,0,0,0,0,2360.64,Healthy,14+ days,0,,0,3
+219,Void fill 400 L bag (White) 400L,D-9,108124,10,40,Microsoft WWI,1800,0,0,0,0,1681.93,Healthy,14+ days,0,,0,3
+220,Novelty chilli chocolates 250g,CH-1,90360,240,500,Microsoft WWI,2784,0,0,0,0,908.79,Healthy,14+ days,0,,0,3
+221,Novelty chilli chocolates 500g,CH-2,48228,120,250,Microsoft WWI,1800,0,0,0,0,750.21,Healthy,14+ days,0,,0,3
+222,Chocolate beetles 250g,CH-3,69336,240,500,Microsoft WWI,5256,0,0,0,0,369.37,Healthy,14+ days,0,,0,3
+223,Chocolate echidnas 250g,CH-4,74256,240,500,Microsoft WWI,2568,0,0,0,0,809.64,Healthy,14+ days,0,,0,3
+224,Chocolate frogs 250g,CH-5,67488,240,500,Microsoft WWI,2784,0,0,0,0,678.76,Healthy,14+ days,0,,0,3
+225,Chocolate sharks 250g,CH-6,119560,240,500,Microsoft WWI,4272,0,0,0,0,783.63,Healthy,14+ days,0,,0,3
+226,White chocolate snow balls 250g,CH-7,155856,240,500,Microsoft WWI,3048,0,0,0,0,1431.75,Healthy,14+ days,0,,0,3
+227,White chocolate moon rocks 250g,CH-8,245352,240,500,Microsoft WWI,3432,0,0,0,0,2001.71,Healthy,14+ days,0,,0,3
+10005,Canvas panel pack / Indigo / 30 cm,TX-05-01,195,72,171,Simulated textile,298,0,0,0,0,18.32,Healthy,14+ days,0,,0,3
+10006,Cotton thread cone / Indigo / 500 m,TX-06-01,53,18,66,Simulated textile,114,0,0,0,0,13.02,Healthy,7–14 days,0,,0,3
+10007,Bias binding reel / Indigo / 12 mm,TX-07-01,48,40,125,Simulated textile,119,2,36,0,0,11.29,Healthy,7–14 days,0,,0,3
+10008,Interlock jersey roll / Indigo / 5 m,TX-08-01,37,21,63,Simulated textile,53,1,40,0,0,19.55,Healthy,14+ days,0,,0,3
+10009,Piping cord coil / Indigo / 2 mm,TX-09-01,327,128,416,Simulated textile,374,0,0,0,0,24.48,Healthy,14+ days,0,,0,3
+10014,Twill tape reel / Sand / 10 mm,TX-02-02,66,20,65,Simulated textile,112,0,0,0,0,16.5,Healthy,14+ days,0,,0,3
+10015,Viscose lining roll / Sand / 5 m,TX-03-02,115,30,130,Simulated textile,252,0,0,0,0,12.78,Healthy,7–14 days,0,,0,3
+10016,Satin ribbon spool / Sand / 6 mm,TX-04-02,9,6,42,Simulated textile,50,1,16,0,0,5.04,Healthy,Under 7 days,0,,0,3
+10017,Canvas panel pack / Sand / 30 cm,TX-05-02,258,98,308,Simulated textile,290,1,66,0,0,24.91,Healthy,14+ days,0,,0,3
+10018,Cotton thread cone / Sand / 500 m,TX-06-02,276,80,260,Simulated textile,240,0,0,0,0,32.2,Healthy,14+ days,0,,0,3
+10023,Elastic webbing roll / Sand / 12 mm,TX-11-02,106,48,96,Simulated textile,152,0,0,0,0,19.53,Healthy,14+ days,0,,0,3
+10025,Cotton poplin roll / Moss / 5 m,TX-01-03,50,24,45,Simulated textile,84,1,4,0,0,16.67,Healthy,14+ days,0,,0,3
+10026,Twill tape reel / Moss / 10 mm,TX-02-03,47,12,45,Simulated textile,69,1,4,0,0,19.07,Healthy,14+ days,0,,0,3
+10027,Viscose lining roll / Moss / 5 m,TX-03-03,83,49,133,Simulated textile,160,0,0,0,0,14.53,Healthy,14+ days,0,,0,3
+10033,Piping cord coil / Moss / 2 mm,TX-09-03,235,112,336,Simulated textile,337,0,0,0,0,19.53,Healthy,14+ days,0,,0,3
+10034,Organza ribbon spool / Moss / 10 mm,TX-10-03,56,28,105,Simulated textile,139,2,24,0,0,11.28,Healthy,7–14 days,0,,0,3
+10035,Elastic webbing roll / Moss / 12 mm,TX-11-03,142,60,216,Simulated textile,219,1,88,0,0,18.16,Healthy,14+ days,0,,0,3
+10036,Linen swatch pack / Moss / 10 pcs,TX-12-03,154,24,144,Simulated textile,183,0,0,0,0,23.56,Healthy,14+ days,0,,0,3
+10041,Canvas panel pack / Saffron / 30 cm,TX-05-04,32,25,115,Simulated textile,142,0,0,0,0,6.31,Healthy,Under 7 days,0,,0,3
+10042,Cotton thread cone / Saffron / 500 m,TX-06-04,120,64,200,Simulated textile,185,0,0,0,0,18.16,Healthy,14+ days,0,,0,3
+10043,Bias binding reel / Saffron / 12 mm,TX-07-04,69,18,120,Simulated textile,137,2,26,0,0,14.1,Healthy,14+ days,0,,0,3
+10044,Interlock jersey roll / Saffron / 5 m,TX-08-04,201,48,240,Simulated textile,308,1,48,0,0,18.27,Healthy,14+ days,0,,0,3
+10045,Piping cord coil / Saffron / 2 mm,TX-09-04,109,56,168,Simulated textile,227,0,0,0,0,13.44,Healthy,7–14 days,0,,0,3
+10050,Twill tape reel / Slate / 10 mm,TX-02-05,50,12,51,Simulated textile,74,0,0,0,0,18.92,Healthy,14+ days,0,,0,3
+10051,Viscose lining roll / Slate / 5 m,TX-03-05,22,6,22,Simulated textile,47,0,0,0,0,13.11,Healthy,7–14 days,0,,0,3
+10052,Satin ribbon spool / Slate / 6 mm,TX-04-05,256,55,231,Simulated textile,220,1,12,0,0,32.58,Healthy,14+ days,0,,0,3
+10053,Canvas panel pack / Slate / 30 cm,TX-05-05,265,66,264,Simulated textile,279,1,12,0,0,26.59,Healthy,14+ days,0,,0,3
+10054,Cotton thread cone / Slate / 500 m,TX-06-05,235,80,336,Simulated textile,0,0,0,0,0,,Healthy,No recent sales,0,,0,3
+10059,Elastic webbing roll / Slate / 12 mm,TX-11-05,100,32,136,Simulated textile,160,0,0,0,0,17.5,Healthy,14+ days,0,,0,3
+10060,Linen swatch pack / Slate / 10 pcs,TX-12-05,22,15,39,Simulated textile,68,0,0,0,0,9.06,Healthy,7–14 days,0,,0,3
+10061,Cotton poplin roll / Ivory / 5 m,TX-01-06,75,63,126,Simulated textile,200,2,24,0,0,10.5,Healthy,7–14 days,0,,0,3
+10062,Twill tape reel / Ivory / 10 mm,TX-02-06,210,80,210,Simulated textile,205,1,2,0,0,28.68,Healthy,14+ days,0,,0,3
+10068,Interlock jersey roll / Ivory / 5 m,TX-08-06,128,56,112,Simulated textile,174,0,0,0,0,20.6,Healthy,14+ days,0,,0,3
+10069,Piping cord coil / Ivory / 2 mm,TX-09-06,103,33,132,Simulated textile,291,0,0,0,0,9.91,Healthy,7–14 days,0,,0,3
+10071,Elastic webbing roll / Ivory / 12 mm,TX-11-06,29,9,30,Simulated textile,56,1,12,0,0,14.5,Healthy,14+ days,0,,0,3
+10072,Linen swatch pack / Ivory / 10 pcs,TX-12-06,80,77,187,Simulated textile,224,0,0,0,0,10.0,Healthy,7–14 days,0,,0,3
+10077,Canvas panel pack / Plum / 30 cm,TX-05-07,277,65,273,Simulated textile,282,0,0,0,0,27.5,Healthy,14+ days,0,,0,3
+10078,Cotton thread cone / Plum / 500 m,TX-06-07,225,88,275,Simulated textile,213,0,0,0,0,29.58,Healthy,14+ days,0,,0,3
+10079,Bias binding reel / Plum / 12 mm,TX-07-07,62,30,65,Simulated textile,97,1,4,0,0,17.9,Healthy,14+ days,0,,0,3
+10080,Interlock jersey roll / Plum / 5 m,TX-08-07,231,98,210,Simulated textile,281,1,16,0,0,23.02,Healthy,14+ days,0,,0,3
+10081,Piping cord coil / Plum / 2 mm,TX-09-07,203,33,231,Simulated textile,240,0,0,0,0,23.68,Healthy,14+ days,0,,0,3
+10086,Twill tape reel / Teal / 10 mm,TX-02-08,98,77,275,Simulated textile,189,0,0,0,0,14.52,Healthy,14+ days,0,,0,3
+10087,Viscose lining roll / Teal / 5 m,TX-03-08,172,96,216,Simulated textile,298,0,0,0,0,16.16,Healthy,14+ days,0,,0,3
+10088,Satin ribbon spool / Teal / 6 mm,TX-04-08,63,49,105,Simulated textile,156,2,20,0,0,11.31,Healthy,7–14 days,0,,0,3
+10089,Canvas panel pack / Teal / 30 cm,TX-05-08,176,88,253,Simulated textile,263,1,88,0,0,18.74,Healthy,14+ days,0,,0,3
+10090,Cotton thread cone / Teal / 500 m,TX-06-08,74,20,90,Simulated textile,100,0,0,0,0,20.72,Healthy,14+ days,0,,0,3
+10095,Elastic webbing roll / Teal / 12 mm,TX-11-08,85,24,108,Simulated textile,141,0,0,0,0,16.88,Healthy,14+ days,0,,0,3
+10096,Linen swatch pack / Teal / 10 pcs,TX-12-08,120,96,272,Simulated textile,363,0,0,0,0,9.26,Healthy,7–14 days,0,,0,3
+10097,Cotton poplin roll / Indigo / 10 m,TX-01-09,95,27,117,Simulated textile,208,1,8,0,0,12.79,Healthy,7–14 days,0,,0,3
+10098,Twill tape reel / Indigo / 15 mm,TX-02-09,103,20,105,Simulated textile,82,1,12,0,0,35.17,Healthy,14+ days,0,,0,3
+10099,Viscose lining roll / Indigo / 10 m,TX-03-09,26,21,60,Simulated textile,58,0,0,0,0,12.55,Healthy,7–14 days,0,,0,3
+10104,Interlock jersey roll / Indigo / 10 m,TX-08-09,115,48,120,Simulated textile,181,0,0,0,0,17.79,Healthy,14+ days,0,,0,3
+10105,Piping cord coil / Indigo / 3 mm,TX-09-09,182,48,256,Simulated textile,417,0,0,0,0,12.22,Healthy,7–14 days,0,,0,3
+10106,Organza ribbon spool / Indigo / 15 mm,TX-10-09,243,77,253,Simulated textile,254,1,6,0,0,26.79,Healthy,14+ days,0,,0,3
+10107,Elastic webbing roll / Indigo / 20 mm,TX-11-09,239,104,208,Simulated textile,0,0,0,0,0,,Healthy,No recent sales,0,,0,3
+10108,Linen swatch pack / Indigo / 20 pcs,TX-12-09,140,88,242,Simulated textile,256,0,0,0,0,15.31,Healthy,14+ days,0,,0,3
+10113,Canvas panel pack / Sand / 45 cm,TX-05-10,236,112,210,Simulated textile,433,0,0,0,0,15.26,Healthy,14+ days,0,,0,3
+10114,Cotton thread cone / Sand / 1000 m,TX-06-10,21,18,96,Simulated textile,125,0,0,0,0,4.7,Healthy,Under 7 days,0,,0,3
+10115,Bias binding reel / Sand / 18 mm,TX-07-10,144,98,224,Simulated textile,279,2,36,0,0,14.45,Healthy,14+ days,0,,0,3
+10117,Piping cord coil / Sand / 3 mm,TX-09-10,64,44,121,Simulated textile,246,0,0,0,0,7.28,Healthy,7–14 days,0,,0,3
+10122,Twill tape reel / Moss / 15 mm,TX-02-11,188,32,176,Simulated textile,163,0,0,0,0,32.29,Healthy,14+ days,0,,0,3
+10123,Viscose lining roll / Moss / 10 m,TX-03-11,45,20,90,Simulated textile,107,0,0,0,0,11.78,Healthy,7–14 days,0,,0,3
+10124,Satin ribbon spool / Moss / 12 mm,TX-04-11,76,56,152,Simulated textile,198,2,36,0,0,10.75,Healthy,7–14 days,0,,0,3
+10126,Cotton thread cone / Moss / 1000 m,TX-06-11,221,78,286,Simulated textile,303,0,0,0,0,20.42,Healthy,14+ days,0,,0,3
+10131,Elastic webbing roll / Moss / 20 mm,TX-11-11,149,36,240,Simulated textile,276,0,0,0,0,15.12,Healthy,14+ days,0,,0,3
+10132,Linen swatch pack / Moss / 20 pcs,TX-12-11,27,24,72,Simulated textile,133,0,0,0,0,5.68,Healthy,Under 7 days,0,,0,3
+10133,Cotton poplin roll / Saffron / 10 m,TX-01-12,41,32,64,Simulated textile,115,1,12,0,0,9.98,Healthy,7–14 days,0,,0,3
+10134,Twill tape reel / Saffron / 15 mm,TX-02-12,34,15,42,Simulated textile,70,1,24,0,0,13.6,Healthy,7–14 days,0,,0,3
+10135,Viscose lining roll / Saffron / 10 m,TX-03-12,224,56,210,Simulated textile,249,0,0,0,0,25.19,Healthy,14+ days,0,,0,3
+10140,Interlock jersey roll / Saffron / 10 m,TX-08-12,108,66,165,Simulated textile,234,0,0,0,0,12.92,Healthy,7–14 days,0,,0,3
+10141,Piping cord coil / Saffron / 3 mm,TX-09-12,88,80,304,Simulated textile,425,0,0,0,0,5.8,Healthy,Under 7 days,0,,0,3
+10142,Organza ribbon spool / Saffron / 15 mm,TX-10-12,96,32,96,Simulated textile,104,1,6,0,0,25.85,Healthy,14+ days,0,,0,3
+10143,Elastic webbing roll / Saffron / 20 mm,TX-11-12,57,33,209,Simulated textile,292,1,168,0,0,5.47,Healthy,Under 7 days,0,,0,3
+10144,Linen swatch pack / Saffron / 20 pcs,TX-12-12,23,6,34,Simulated textile,43,0,0,0,0,14.98,Healthy,14+ days,0,,0,3
+10149,Canvas panel pack / Slate / 45 cm,TX-05-13,245,42,266,Simulated textile,378,0,0,0,0,18.15,Healthy,14+ days,0,,0,3
+10150,Cotton thread cone / Slate / 1000 m,TX-06-13,110,30,102,Simulated textile,163,0,0,0,0,18.9,Healthy,14+ days,0,,0,3
+10151,Bias binding reel / Slate / 18 mm,TX-07-13,91,35,126,Simulated textile,159,2,18,0,0,16.03,Healthy,14+ days,0,,0,3
+10152,Interlock jersey roll / Slate / 10 m,TX-08-13,32,28,64,Simulated textile,84,1,60,0,0,10.67,Healthy,7–14 days,0,,0,3
+10153,Piping cord coil / Slate / 3 mm,TX-09-13,41,14,46,Simulated textile,79,0,0,0,0,14.53,Healthy,14+ days,0,,0,3
+10158,Twill tape reel / Ivory / 15 mm,TX-02-14,27,14,42,Simulated textile,44,0,0,0,0,17.18,Healthy,14+ days,0,,0,3
+10159,Viscose lining roll / Ivory / 10 m,TX-03-14,23,10,32,Simulated textile,36,0,0,0,0,17.89,Healthy,14+ days,0,,0,3
+10160,Satin ribbon spool / Ivory / 12 mm,TX-04-14,107,40,220,Simulated textile,0,2,60,0,0,,Healthy,No recent sales,0,,0,3
+10161,Canvas panel pack / Ivory / 45 cm,TX-05-14,169,45,189,Simulated textile,231,1,24,0,0,20.48,Healthy,14+ days,0,,0,3
+10167,Elastic webbing roll / Ivory / 20 mm,TX-11-14,192,80,190,Simulated textile,173,0,0,0,0,31.08,Healthy,14+ days,0,,0,3
+10168,Linen swatch pack / Ivory / 20 pcs,TX-12-14,108,72,234,Simulated textile,156,0,0,0,0,19.38,Healthy,14+ days,0,,0,3
+10169,Cotton poplin roll / Plum / 10 m,TX-01-15,136,96,256,Simulated textile,425,2,60,0,0,8.96,Healthy,7–14 days,0,,0,3
+10170,Twill tape reel / Plum / 15 mm,TX-02-15,138,77,154,Simulated textile,292,1,18,0,0,13.23,Healthy,7–14 days,0,,0,3
+10171,Viscose lining roll / Plum / 10 m,TX-03-15,113,70,252,Simulated textile,313,0,0,0,0,10.11,Healthy,7–14 days,0,,0,3
+10176,Interlock jersey roll / Plum / 10 m,TX-08-15,56,16,60,Simulated textile,72,0,0,0,0,21.78,Healthy,14+ days,0,,0,3
+10177,Piping cord coil / Plum / 3 mm,TX-09-15,84,25,85,Simulated textile,132,0,0,0,0,17.82,Healthy,14+ days,0,,0,3
+10178,Organza ribbon spool / Plum / 15 mm,TX-10-15,57,32,100,Simulated textile,74,2,24,0,0,21.57,Healthy,14+ days,0,,0,3
+10179,Elastic webbing roll / Plum / 20 mm,TX-11-15,330,80,320,Simulated textile,303,0,0,0,0,30.5,Healthy,14+ days,0,,0,3
+10180,Linen swatch pack / Plum / 20 pcs,TX-12-15,143,104,273,Simulated textile,343,0,0,0,0,11.67,Healthy,7–14 days,0,,0,3
+10186,Cotton thread cone / Teal / 1000 m,TX-06-16,82,35,154,Simulated textile,153,0,0,0,0,15.01,Healthy,14+ days,0,,0,3
+10188,Interlock jersey roll / Teal / 10 m,TX-08-16,15,9,45,Simulated textile,50,1,42,0,0,8.4,Healthy,7–14 days,0,,0,3
+10189,Piping cord coil / Teal / 3 mm,TX-09-16,32,16,32,Simulated textile,68,0,0,0,0,13.18,Healthy,7–14 days,0,,0,3
+10194,Twill tape reel / Indigo / 20 mm,TX-02-17,221,50,200,Simulated textile,194,0,0,0,0,31.9,Healthy,14+ days,0,,0,3
+10195,Viscose lining roll / Indigo / 15 m,TX-03-17,127,44,220,Simulated textile,292,0,0,0,0,12.18,Healthy,7–14 days,0,,0,3
+10196,Satin ribbon spool / Indigo / 18 mm,TX-04-17,62,35,110,Simulated textile,100,1,24,0,0,17.36,Healthy,14+ days,0,,0,3
+10197,Canvas panel pack / Indigo / 60 cm,TX-05-17,52,12,45,Simulated textile,96,1,8,0,0,15.17,Healthy,14+ days,0,,0,3
+10198,Cotton thread cone / Indigo / 1500 m,TX-06-17,51,24,78,Simulated textile,129,0,0,0,0,11.07,Healthy,7–14 days,0,,0,3
+10203,Elastic webbing roll / Indigo / 25 mm,TX-11-17,112,35,98,Simulated textile,161,0,0,0,0,19.48,Healthy,14+ days,0,,0,3
+10204,Linen swatch pack / Indigo / 30 pcs,TX-12-17,78,54,117,Simulated textile,227,0,0,0,0,9.62,Healthy,7–14 days,0,,0,3
+10205,Cotton poplin roll / Sand / 15 m,TX-01-18,130,66,165,Simulated textile,248,1,16,0,0,14.68,Healthy,14+ days,0,,0,3
+10206,Twill tape reel / Sand / 20 mm,TX-02-18,135,84,168,Simulated textile,247,1,34,0,0,15.3,Healthy,14+ days,0,,0,3
+10207,Viscose lining roll / Sand / 15 m,TX-03-18,146,70,160,Simulated textile,251,0,0,0,0,16.29,Healthy,14+ days,0,,0,3
+10212,Interlock jersey roll / Sand / 15 m,TX-08-18,112,27,108,Simulated textile,245,0,0,0,0,12.8,Healthy,7–14 days,0,,0,3
+10213,Piping cord coil / Sand / 4 mm,TX-09-18,99,50,140,Simulated textile,0,0,0,0,0,,Healthy,No recent sales,0,,0,3
+10214,Organza ribbon spool / Sand / 25 mm,TX-10-18,77,54,144,Simulated textile,240,2,32,0,0,8.98,Healthy,7–14 days,0,,0,3
+10215,Elastic webbing roll / Sand / 25 mm,TX-11-18,26,18,45,Simulated textile,64,1,32,0,0,11.38,Healthy,7–14 days,0,,0,3
+10216,Linen swatch pack / Sand / 30 pcs,TX-12-18,66,24,126,Simulated textile,129,0,0,0,0,14.33,Healthy,14+ days,0,,0,3
+10221,Canvas panel pack / Moss / 60 cm,TX-05-19,78,60,195,Simulated textile,454,0,0,0,0,4.81,Healthy,Under 7 days,0,,0,3
+10222,Cotton thread cone / Moss / 1500 m,TX-06-19,148,70,238,Simulated textile,405,0,0,0,0,10.23,Healthy,7–14 days,0,,0,3
+10223,Bias binding reel / Moss / 25 mm,TX-07-19,28,20,76,Simulated textile,91,2,24,0,0,8.62,Healthy,7–14 days,0,,0,3
+10224,Interlock jersey roll / Moss / 15 m,TX-08-19,331,112,368,Simulated textile,333,1,48,0,0,27.83,Healthy,14+ days,0,,0,3
+10225,Piping cord coil / Moss / 4 mm,TX-09-19,43,21,126,Simulated textile,191,0,0,0,0,6.3,Healthy,Under 7 days,0,,0,3
+10230,Twill tape reel / Saffron / 20 mm,TX-02-20,143,60,180,Simulated textile,386,0,0,0,0,10.37,Healthy,7–14 days,0,,0,3
+10232,Satin ribbon spool / Saffron / 18 mm,TX-04-20,62,20,60,Simulated textile,109,1,6,0,0,15.93,Healthy,14+ days,0,,0,3
+10233,Canvas panel pack / Saffron / 60 cm,TX-05-20,116,21,112,Simulated textile,218,0,0,0,0,14.9,Healthy,14+ days,0,,0,3
+10234,Cotton thread cone / Saffron / 1500 m,TX-06-20,69,45,162,Simulated textile,140,0,0,0,0,13.8,Healthy,7–14 days,0,,0,3
+10239,Elastic webbing roll / Saffron / 25 mm,TX-11-20,122,33,121,Simulated textile,205,0,0,0,0,16.66,Healthy,14+ days,0,,0,3
+10240,Linen swatch pack / Saffron / 30 pcs,TX-12-20,41,25,80,Simulated textile,119,0,0,0,0,9.65,Healthy,7–14 days,0,,0,3
+10241,Cotton poplin roll / Slate / 15 m,TX-01-21,232,96,240,Simulated textile,305,1,8,0,0,21.3,Healthy,14+ days,0,,0,3
+10242,Twill tape reel / Slate / 20 mm,TX-02-21,74,42,182,Simulated textile,322,1,108,0,0,6.43,Healthy,Under 7 days,0,,0,3
+10243,Viscose lining roll / Slate / 15 m,TX-03-21,338,104,299,Simulated textile,264,0,0,0,0,35.85,Healthy,14+ days,0,,0,3
+10248,Interlock jersey roll / Slate / 15 m,TX-08-21,55,28,56,Simulated textile,95,0,0,0,0,16.21,Healthy,14+ days,0,,0,3
+10250,Organza ribbon spool / Slate / 25 mm,TX-10-21,117,45,165,Simulated textile,396,2,24,0,0,8.27,Healthy,7–14 days,0,,0,3
+10251,Elastic webbing roll / Slate / 25 mm,TX-11-21,111,24,96,Simulated textile,97,0,0,0,0,32.04,Healthy,14+ days,0,,0,3
+10252,Linen swatch pack / Slate / 30 pcs,TX-12-21,110,48,96,Simulated textile,125,0,0,0,0,24.64,Healthy,14+ days,0,,0,3
+10257,Canvas panel pack / Ivory / 60 cm,TX-05-22,35,30,78,Simulated textile,163,0,0,0,0,6.01,Healthy,Under 7 days,0,,0,3
+10258,Cotton thread cone / Ivory / 1500 m,TX-06-22,161,91,247,Simulated textile,292,0,0,0,0,15.44,Healthy,14+ days,0,,0,3
+10259,Bias binding reel / Ivory / 25 mm,TX-07-22,122,56,182,Simulated textile,303,2,28,0,0,11.27,Healthy,7–14 days,0,,0,3
+10260,Interlock jersey roll / Ivory / 15 m,TX-08-22,81,60,240,Simulated textile,227,1,164,0,0,9.99,Healthy,7–14 days,0,,0,3
+10261,Piping cord coil / Ivory / 4 mm,TX-09-22,59,48,112,Simulated textile,204,0,0,0,0,8.1,Healthy,7–14 days,0,,0,3
+10266,Twill tape reel / Plum / 20 mm,TX-02-23,67,16,80,Simulated textile,0,0,0,0,0,,Healthy,No recent sales,0,,0,3
+10267,Viscose lining roll / Plum / 15 m,TX-03-23,222,56,252,Simulated textile,308,0,0,0,0,20.18,Healthy,14+ days,0,,0,3
+10268,Satin ribbon spool / Plum / 18 mm,TX-04-23,213,64,176,Simulated textile,325,1,8,0,0,18.35,Healthy,14+ days,0,,0,3
+10269,Canvas panel pack / Plum / 60 cm,TX-05-23,254,104,312,Simulated textile,320,1,60,0,0,22.23,Healthy,14+ days,0,,0,3
+10270,Cotton thread cone / Plum / 1500 m,TX-06-23,236,70,280,Simulated textile,335,0,0,0,0,19.73,Healthy,14+ days,0,,0,3
+10275,Elastic webbing roll / Plum / 25 mm,TX-11-23,19,8,28,Simulated textile,53,0,0,0,0,10.04,Healthy,7–14 days,0,,0,3
+10276,Linen swatch pack / Plum / 30 pcs,TX-12-23,40,18,66,Simulated textile,169,0,0,0,0,6.63,Healthy,Under 7 days,0,,0,3
+10278,Twill tape reel / Teal / 20 mm,TX-02-24,102,60,210,Simulated textile,349,1,112,0,0,8.18,Healthy,7–14 days,0,,0,3
+10279,Viscose lining roll / Teal / 15 m,TX-03-24,159,80,180,Simulated textile,275,0,0,0,0,16.19,Healthy,14+ days,0,,0,3
+10284,Interlock jersey roll / Teal / 15 m,TX-08-24,250,112,224,Simulated textile,372,0,0,0,0,18.82,Healthy,14+ days,0,,0,3
+10285,Piping cord coil / Teal / 4 mm,TX-09-24,207,128,240,Simulated textile,387,0,0,0,0,14.98,Healthy,14+ days,0,,0,3
+10286,Organza ribbon spool / Teal / 25 mm,TX-10-24,27,24,57,Simulated textile,50,1,12,0,0,15.12,Healthy,14+ days,0,,0,3
+10287,Elastic webbing roll / Teal / 25 mm,TX-11-24,98,27,144,Simulated textile,199,1,60,0,0,13.79,Healthy,7–14 days,0,,0,3
+10288,Linen swatch pack / Teal / 30 pcs,TX-12-24,170,54,153,Simulated textile,254,0,0,0,0,18.74,Healthy,14+ days,0,,0,3
+10293,Canvas panel pack / Indigo / 90 cm,TX-05-25,14,6,32,Simulated textile,83,0,0,0,0,4.72,Healthy,Under 7 days,0,,0,3
+10294,Cotton thread cone / Indigo / 2000 m,TX-06-25,204,70,308,Simulated textile,307,0,0,0,0,18.61,Healthy,14+ days,0,,0,3
+10295,Bias binding reel / Indigo / 30 mm,TX-07-25,60,12,57,Simulated textile,78,1,8,0,0,21.54,Healthy,14+ days,0,,0,3
+10296,Interlock jersey roll / Indigo / 20 m,TX-08-25,165,90,330,Simulated textile,337,1,168,0,0,13.71,Healthy,7–14 days,0,,0,3
+10297,Piping cord coil / Indigo / 5 mm,TX-09-25,230,56,308,Simulated textile,373,0,0,0,0,17.27,Healthy,14+ days,0,,0,3
+10302,Twill tape reel / Sand / 25 mm,TX-02-26,46,21,140,Simulated textile,138,0,0,0,0,9.33,Healthy,7–14 days,0,,0,3
+10303,Viscose lining roll / Sand / 20 m,TX-03-26,94,30,90,Simulated textile,144,0,0,0,0,18.28,Healthy,14+ days,0,,0,3
+10304,Satin ribbon spool / Sand / 24 mm,TX-04-26,187,64,208,Simulated textile,171,2,12,0,0,30.62,Healthy,14+ days,0,,0,3
+10305,Canvas panel pack / Sand / 90 cm,TX-05-26,230,96,204,Simulated textile,321,1,4,0,0,20.06,Healthy,14+ days,0,,0,3
+10306,Cotton thread cone / Sand / 2000 m,TX-06-26,190,45,315,Simulated textile,353,0,0,0,0,15.07,Healthy,14+ days,0,,0,3
+10312,Linen swatch pack / Sand / 40 pcs,TX-12-26,304,96,384,Simulated textile,348,0,0,0,0,24.46,Healthy,14+ days,0,,0,3
+10313,Cotton poplin roll / Moss / 20 m,TX-01-27,286,90,285,Simulated textile,400,1,4,0,0,20.02,Healthy,14+ days,0,,0,3
+10314,Twill tape reel / Moss / 25 mm,TX-02-27,65,35,119,Simulated textile,145,1,66,0,0,12.55,Healthy,7–14 days,0,,0,3
+10315,Viscose lining roll / Moss / 20 m,TX-03-27,264,91,234,Simulated textile,305,0,0,0,0,24.24,Healthy,14+ days,0,,0,3
+10320,Interlock jersey roll / Moss / 20 m,TX-08-27,295,60,330,Simulated textile,342,0,0,0,0,24.15,Healthy,14+ days,0,,0,3
+10321,Piping cord coil / Moss / 5 mm,TX-09-27,114,28,133,Simulated textile,184,0,0,0,0,17.35,Healthy,14+ days,0,,0,3
+10322,Organza ribbon spool / Moss / 40 mm,TX-10-27,142,40,120,Simulated textile,202,1,4,0,0,19.68,Healthy,14+ days,0,,0,3
+10324,Linen swatch pack / Moss / 40 pcs,TX-12-27,107,30,110,Simulated textile,101,0,0,0,0,29.66,Healthy,14+ days,0,,0,3
+10329,Canvas panel pack / Saffron / 90 cm,TX-05-28,159,48,156,Simulated textile,149,0,0,0,0,29.88,Healthy,14+ days,0,,0,3
+10330,Cotton thread cone / Saffron / 2000 m,TX-06-28,72,30,110,Simulated textile,100,0,0,0,0,20.16,Healthy,14+ days,0,,0,3
+10331,Bias binding reel / Saffron / 30 mm,TX-07-28,34,10,36,Simulated textile,45,1,12,0,0,21.16,Healthy,14+ days,0,,0,3
+10332,Interlock jersey roll / Saffron / 20 m,TX-08-28,157,33,176,Simulated textile,304,1,24,0,0,14.46,Healthy,14+ days,0,,0,3
+10333,Piping cord coil / Saffron / 5 mm,TX-09-28,38,25,90,Simulated textile,158,0,0,0,0,6.73,Healthy,Under 7 days,0,,0,3
+10338,Twill tape reel / Slate / 25 mm,TX-02-29,321,90,345,Simulated textile,253,0,0,0,0,35.53,Healthy,14+ days,0,,0,3
+10339,Viscose lining roll / Slate / 20 m,TX-03-29,112,33,143,Simulated textile,247,0,0,0,0,12.7,Healthy,7–14 days,0,,0,3
+10340,Satin ribbon spool / Slate / 24 mm,TX-04-29,122,42,138,Simulated textile,125,1,8,0,0,27.33,Healthy,14+ days,0,,0,3
+10341,Canvas panel pack / Slate / 90 cm,TX-05-29,76,40,152,Simulated textile,255,1,108,0,0,8.35,Healthy,7–14 days,0,,0,3
+10347,Elastic webbing roll / Slate / 38 mm,TX-11-29,56,24,63,Simulated textile,63,0,0,0,0,24.89,Healthy,14+ days,0,,0,3
+10348,Linen swatch pack / Slate / 40 pcs,TX-12-29,103,48,144,Simulated textile,149,0,0,0,0,19.36,Healthy,14+ days,0,,0,3
+10349,Cotton poplin roll / Ivory / 20 m,TX-01-30,186,33,198,Simulated textile,268,1,12,0,0,19.43,Healthy,14+ days,0,,0,3
+10350,Twill tape reel / Ivory / 25 mm,TX-02-30,129,60,200,Simulated textile,194,1,76,0,0,18.62,Healthy,14+ days,0,,0,3
+10351,Viscose lining roll / Ivory / 20 m,TX-03-30,125,91,221,Simulated textile,273,0,0,0,0,12.82,Healthy,7–14 days,0,,0,3
+10356,Interlock jersey roll / Ivory / 20 m,TX-08-30,132,75,225,Simulated textile,350,0,0,0,0,10.56,Healthy,7–14 days,0,,0,3
+10357,Piping cord coil / Ivory / 5 mm,TX-09-30,185,112,294,Simulated textile,301,0,0,0,0,17.21,Healthy,14+ days,0,,0,3
+10358,Organza ribbon spool / Ivory / 40 mm,TX-10-30,209,64,192,Simulated textile,174,1,2,0,0,33.63,Healthy,14+ days,0,,0,3
+10359,Elastic webbing roll / Ivory / 38 mm,TX-11-30,85,30,90,Simulated textile,112,1,36,0,0,21.25,Healthy,14+ days,0,,0,3
+10360,Linen swatch pack / Ivory / 40 pcs,TX-12-30,316,45,300,Simulated textile,336,0,0,0,0,26.33,Healthy,14+ days,0,,0,3
+10365,Canvas panel pack / Plum / 90 cm,TX-05-31,99,88,264,Simulated textile,323,0,0,0,0,8.58,Healthy,7–14 days,0,,0,3
+10366,Cotton thread cone / Plum / 2000 m,TX-06-31,44,18,120,Simulated textile,139,0,0,0,0,8.86,Healthy,7–14 days,0,,0,3
+10367,Bias binding reel / Plum / 30 mm,TX-07-31,25,18,54,Simulated textile,73,1,12,0,0,9.59,Healthy,7–14 days,0,,0,3
+10368,Interlock jersey roll / Plum / 20 m,TX-08-31,214,98,252,Simulated textile,262,1,48,0,0,22.87,Healthy,14+ days,0,,0,3

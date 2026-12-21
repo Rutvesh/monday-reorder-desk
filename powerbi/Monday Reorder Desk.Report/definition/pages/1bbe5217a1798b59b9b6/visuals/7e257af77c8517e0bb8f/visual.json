@@ -3,11 +3,11 @@
   "name": "7e257af77c8517e0bb8f",
   "position": {
     "x": 260,
-    "y": 612,
-    "z": 26,
+    "y": 552,
+    "z": 21,
     "width": 1155,
-    "height": 160,
-    "tabOrder": 26
+    "height": 190,
+    "tabOrder": 21
   },
   "visual": {
     "visualType": "tableEx",
@@ -51,11 +51,39 @@
                       "Entity": "Inventory"
                     }
                   },
-                  "Property": "Buyer action"
+                  "Property": "Urgency"
                 }
               },
-              "queryRef": "Inventory.Buyer action",
-              "nativeQueryRef": "Buyer action"
+              "queryRef": "Inventory.Urgency",
+              "nativeQueryRef": "Urgency"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Stock coverage (days)"
+                }
+              },
+              "queryRef": "Inventory.Stock coverage (days)",
+              "nativeQueryRef": "Stock coverage (days)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Reorder level"
+                }
+              },
+              "queryRef": "Inventory.Reorder level",
+              "nativeQueryRef": "Reorder level"
             },
             {
               "field": {
@@ -98,12 +126,39 @@
               },
               "queryRef": "Inventory.Scenario gap",
               "nativeQueryRef": "Scenario gap"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Buyer action"
+                }
+              },
+              "queryRef": "Inventory.Buyer action",
+              "nativeQueryRef": "Buyer action"
             }
           ]
         }
       },
       "sortDefinition": {
         "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Inventory"
+                  }
+                },
+                "Property": "Urgency"
+              }
+            },
+            "direction": "Ascending"
+          },
           {
             "field": {
               "Column": {
@@ -131,7 +186,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "60D"
+                  "Value": "54D"
                 }
               }
             }
@@ -145,7 +200,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "400D"
+                  "Value": "318D"
                 }
               }
             }
@@ -153,13 +208,41 @@
         },
         {
           "selector": {
-            "metadata": "Inventory.Buyer action"
+            "metadata": "Inventory.Urgency"
           },
           "properties": {
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "230D"
+                  "Value": "88D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Inventory.Stock coverage (days)"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "96D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Inventory.Reorder level"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "82D"
                 }
               }
             }
@@ -173,7 +256,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "120D"
+                  "Value": "72D"
                 }
               }
             }
@@ -187,7 +270,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "140D"
+                  "Value": "88D"
                 }
               }
             }
@@ -201,7 +284,21 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "140D"
+                  "Value": "98D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Inventory.Buyer action"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "259D"
                 }
               }
             }
@@ -220,7 +317,7 @@
                   "color": {
                     "expr": {
                       "Literal": {
-                        "Value": "'#d95926'"
+                        "Value": "'#E0A63F'"
                       }
                     }
                   }
@@ -231,7 +328,7 @@
                   "color": {
                     "expr": {
                       "Literal": {
-                        "Value": "'#d95926'"
+                        "Value": "'#E0A63F'"
                       }
                     }
                   }
@@ -242,7 +339,7 @@
                   "color": {
                     "expr": {
                       "Literal": {
-                        "Value": "'#2A3A50'"
+                        "Value": "'#26323F'"
                       }
                     }
                   }
@@ -260,6 +357,75 @@
                   "Literal": {
                     "Value": "false"
                   }
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Inventory.Scenario gap"
+          },
+          "properties": {
+            "dataBars": {
+              "positiveColor": {
+                "solid": {
+                  "color": {
+                    "expr": {
+                      "Literal": {
+                        "Value": "'#E0A63F'"
+                      }
+                    }
+                  }
+                }
+              },
+              "negativeColor": {
+                "solid": {
+                  "color": {
+                    "expr": {
+                      "Literal": {
+                        "Value": "'#E0A63F'"
+                      }
+                    }
+                  }
+                }
+              },
+              "axisColor": {
+                "solid": {
+                  "color": {
+                    "expr": {
+                      "Literal": {
+                        "Value": "'#26323F'"
+                      }
+                    }
+                  }
+                }
+              },
+              "reverseDirection": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              },
+              "hideText": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -283,7 +449,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#18222F'"
+                      "Value": "'#151C26'"
                     }
                   }
                 }
@@ -314,7 +480,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#d95926'"
+                      "Value": "'#E0A63F'"
                     }
                   }
                 }
@@ -323,7 +489,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "6D"
+                  "Value": "8D"
                 }
               }
             },
@@ -350,7 +516,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Priority products  /  largest gross gap first'"
+                  "Value": "'Priority products  /  Critical first, then largest gap'"
                 }
               }
             },
@@ -373,18 +539,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F6FA'"
-                    }
-                  }
-                }
-              }
-            },
-            "background": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F2B3B'"
+                      "Value": "'#E9EEF3'"
                     }
                   }
                 }

@@ -4,10 +4,10 @@
   "position": {
     "x": 942,
     "y": 282,
-    "z": 22,
+    "z": 17,
     "width": 473,
     "height": 226,
-    "tabOrder": 22
+    "tabOrder": 17
   },
   "visual": {
     "visualType": "tableEx",
@@ -51,6 +51,34 @@
                       "Entity": "Inventory"
                     }
                   },
+                  "Property": "Urgency"
+                }
+              },
+              "queryRef": "Inventory.Urgency",
+              "nativeQueryRef": "Urgency"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
+                  "Property": "Stock coverage (days)"
+                }
+              },
+              "queryRef": "Inventory.Stock coverage (days)",
+              "nativeQueryRef": "Stock coverage (days)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inventory"
+                    }
+                  },
                   "Property": "Reorder level"
                 }
               },
@@ -73,6 +101,23 @@
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Inventory"
+                  }
+                },
+                "Property": "Urgency"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
       }
     },
     "drillFilterOtherVisuals": true,
@@ -86,7 +131,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "88D"
+                  "Value": "54D"
                 }
               }
             }
@@ -100,7 +145,35 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "92D"
+                  "Value": "64D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Inventory.Urgency"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "86D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Inventory.Stock coverage (days)"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "96D"
                 }
               }
             }
@@ -114,7 +187,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "138D"
+                  "Value": "86D"
                 }
               }
             }
@@ -128,7 +201,20 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "132D"
+                  "Value": "80D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -152,7 +238,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#18222F'"
+                      "Value": "'#151C26'"
                     }
                   }
                 }
@@ -183,7 +269,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#c98500'"
+                      "Value": "'#58A39B'"
                     }
                   }
                 }
@@ -192,7 +278,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "6D"
+                  "Value": "8D"
                 }
               }
             },
@@ -242,18 +328,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F6FA'"
-                    }
-                  }
-                }
-              }
-            },
-            "background": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F2B3B'"
+                      "Value": "'#E9EEF3'"
                     }
                   }
                 }

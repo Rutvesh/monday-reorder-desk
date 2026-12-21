@@ -3,48 +3,8 @@
   "name": "9b3f01e206a2f16f7111",
   "displayName": "Item inspection",
   "displayOption": "FitToPage",
-  "height": 810,
   "width": 1440,
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "c5296c0e51c2f66d186f",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Inventory"
-              }
-            },
-            "Property": "SKU"
-          }
-        },
-        "type": "Categorical",
-        "howCreated": "Drillthrough"
-      }
-    ]
-  },
-  "pageBinding": {
-    "name": "40b04038e1d058a1196b",
-    "type": "Drillthrough",
-    "parameters": [
-      {
-        "name": "261d5bebbf60a2e56743",
-        "boundFilter": "c5296c0e51c2f66d186f",
-        "asAggregation": false,
-        "fieldExpr": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Inventory"
-              }
-            },
-            "Property": "SKU"
-          }
-        }
-      }
-    ]
-  },
+  "height": 810,
   "objects": {
     "background": [
       {
@@ -77,13 +37,55 @@
               "scaling": {
                 "expr": {
                   "Literal": {
-                    "Value": "'Fit'"
+                    "Value": "'Fill'"
                   }
                 }
               }
             }
           }
         }
+      }
+    ]
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c5296c0e51c2f66d186f",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Inventory"
+              }
+            },
+            "Property": "SKU"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "40b04038e1d058a1196b",
+    "type": "Drillthrough",
+    "referenceScope": "Default",
+    "acceptsFilterContext": "Default",
+    "parameters": [
+      {
+        "name": "261d5bebbf60a2e56743",
+        "boundFilter": "c5296c0e51c2f66d186f",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Inventory"
+              }
+            },
+            "Property": "SKU"
+          }
+        },
+        "asAggregation": false
       }
     ]
   }

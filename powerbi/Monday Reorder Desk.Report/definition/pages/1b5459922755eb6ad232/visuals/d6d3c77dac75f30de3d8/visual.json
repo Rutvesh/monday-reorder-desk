@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "d6d3c77dac75f30de3d8",
   "position": {
-    "x": 254,
+    "x": 260,
     "y": 10,
-    "z": 13,
+    "z": 8,
     "width": 880,
     "height": 88,
-    "tabOrder": 13
+    "tabOrder": 8
   },
   "visual": {
     "visualType": "textbox",
@@ -32,12 +32,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Check supply exposure before placing another purchase order.",
+                    "value": "Check committed supply before ordering again. No supplier or promised date is in the extract.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "11pt",
                       "fontWeight": "normal",
-                      "color": "#FFFFFF"
+                      "color": "#96A4B3"
                     }
                   }
                 ]

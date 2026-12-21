@@ -52,7 +52,7 @@ $('trend').onkeydown=e=>{const keys={ArrowLeft:state.point-1,ArrowRight:state.po
 function inspect(r, jump=false) {
   state.sku=r?.sku??null;text('origin',r?r.source:'');text('itemtitle',r?r.item:'No matching product');text('itemid',r?`SKU ${r.sku} / bin ${r.bin}`:'Clear the search or reset the queue.');$('itembody').hidden=!r;
   if(r) {
-    text('reason',r.decision);const f=$('facts');f.replaceChildren();
+    text('reason',r.decision||'Healthy · above reorder level');const f=$('facts');f.replaceChildren();
     for(const [label,v] of [['On hand',r.on_hand],['Reorder level',r.reorder_level],['Target stock',r.target_units],['Open PO units',r.open_po_units],['Gross gap',r.gross_gap],[`Gap at ${state.pct}%`,rest(r)]]) {const pair=el('div');pair.append(el('dt',label),el('dd',fmt(v)));f.append(pair);}
     const lines=bySKU.get(r.sku)||[];text('polabel',`Purchase evidence · ${lines.length} open ${lines.length===1?'line':'lines'}`);
     $('polines').replaceChildren(...(lines.length?lines.map(o=>el('li',`PO ${o.po_id} · ordered ${o.order_day} · ${fmt(o.ordered_outers-o.received_outers)} open packs × ${o.units_per_outer} units. No ETA supplied.`)):[el('li','No outstanding units in this extract.')]));drawChart(r);
@@ -71,9 +71,9 @@ function render() {
   text('netlabel',`Units if ${state.pct}% arrives on time`);text('scenariohead',`Gap at ${state.pct}%`);pressed('onlyalerts',state.alerts);pressed('allitems',!state.alerts);
   text('covtext',`${fmt(covered)} of ${fmt(gross)} units`);text('needtext',`${fmt(net)} units`);
   $('covbar').style.flexGrow=String(covered);$('needbar').style.flexGrow=String(net);
-  const action=$('action'),prevAction=action.value;const actions=[...new Set(base.map(r=>r.decision))].sort();
+  const action=$('action'),prevAction=action.value;const actions=[...new Set(base.map(r=>r.decision).filter(Boolean))].sort();
   if(action.dataset.options!==JSON.stringify(actions)){action.replaceChildren(new Option('All actions',''),...actions.map(a=>new Option(a,a)));action.value=actions.includes(prevAction)?prevAction:'';action.dataset.options=JSON.stringify(actions);}
-  const chipHost=$('chips');chipHost.replaceChildren();const counts=new Map();for(const r of base)counts.set(r.decision,(counts.get(r.decision)||0)+1);
+  const chipHost=$('chips');chipHost.replaceChildren();const counts=new Map();for(const r of base)if(r.decision)counts.set(r.decision,(counts.get(r.decision)||0)+1);
   for(const a of actions.sort((x,y)=>counts.get(y)-counts.get(x))){const chip=el('button'),label=el('span',a),n=el('b',fmt(counts.get(a)));chip.type='button';chip.className='chip';chip.append(label,n);chip.setAttribute('aria-pressed',String(action.value===a));chip.onclick=()=>{action.value=action.value===a?'':a;first();};chipHost.append(chip);}
   const q=$('query').value.trim().toLowerCase(), order=$('sort').value;
   const exact=q.match(/^(sku|po|#)\s*#?([0-9]+)$/);

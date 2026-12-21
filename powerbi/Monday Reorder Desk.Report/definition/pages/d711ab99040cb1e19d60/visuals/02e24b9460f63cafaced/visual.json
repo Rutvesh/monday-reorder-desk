@@ -3,11 +3,11 @@
   "name": "02e24b9460f63cafaced",
   "position": {
     "x": 1032,
-    "y": 536,
-    "z": 22,
+    "y": 524,
+    "z": 18,
     "width": 383,
-    "height": 112,
-    "tabOrder": 22
+    "height": 168,
+    "tabOrder": 18
   },
   "visual": {
     "visualType": "textbox",
@@ -24,7 +24,7 @@
                       "fontFamily": "Segoe UI",
                       "fontSize": "9pt",
                       "fontWeight": "bold",
-                      "color": "#F26B4B"
+                      "color": "#E0A63F"
                     }
                   }
                 ]
@@ -37,7 +37,7 @@
                       "fontFamily": "Segoe UI",
                       "fontSize": "18pt",
                       "fontWeight": "bold",
-                      "color": "#F2F6FA"
+                      "color": "#FFFFFF"
                     }
                   }
                 ]
@@ -45,12 +45,25 @@
               {
                 "textRuns": [
                   {
-                    "value": "Select a product row, then open its stock, sales and supplier evidence.",
+                    "value": "Select a product row, then right-click its SKU and choose Drill through → Item inspection.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "11pt",
                       "fontWeight": "normal",
-                      "color": "#A8B9C9"
+                      "color": "#96A4B3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "No supplier name, promised date or lead time exists in the source extract.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "10pt",
+                      "fontWeight": "normal",
+                      "color": "#96A4B3"
                     }
                   }
                 ]

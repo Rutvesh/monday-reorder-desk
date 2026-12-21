@@ -19,12 +19,27 @@ WITH sales AS (
     FROM stock AS s
     LEFT JOIN sales AS d ON d.sku = s.sku
     LEFT JOIN inbound AS p ON p.sku = s.sku
+), cover AS (
+    SELECT *, CASE WHEN sales_28d > 0 THEN ROUND(on_hand * 28.0 / sales_28d, 2) END AS stock_coverage_days
+    FROM positions
+), risk AS (
+    SELECT *, CASE WHEN flagged = 1 AND (on_hand = 0 OR stock_coverage_days < 7) THEN 'Critical'
+                   WHEN flagged = 1 THEN 'Attention'
+                   ELSE 'Healthy' END AS priority_level,
+              CASE WHEN on_hand = 0 THEN 'Out of stock'
+                   WHEN sales_28d = 0 THEN 'No recent sales'
+                   WHEN stock_coverage_days < 7 THEN 'Under 7 days'
+                   WHEN stock_coverage_days < 14 THEN '7–14 days'
+                   ELSE '14+ days' END AS stockout_risk
+    FROM cover
 )
 SELECT *, MAX(0, gross_gap - open_po_units) AS gap_if_all_arrive,
-       CASE WHEN flagged = 0 THEN 'Above reorder level'
+       CASE WHEN flagged = 0 THEN NULL
             WHEN gross_gap = 0 THEN 'At target; no top-up'
             WHEN open_po_units = 0 THEN 'Review purchase'
             WHEN open_po_units < gross_gap THEN 'Confirm ETA; review residual'
-            ELSE 'Confirm PO arrival' END AS decision
-FROM positions
-ORDER BY flagged DESC, gross_gap DESC, sku;
+            ELSE 'Confirm PO arrival' END AS decision,
+       CASE WHEN flagged = 1 THEN gross_gap ELSE 0 END AS reorder_qty,
+       CASE priority_level WHEN 'Critical' THEN 1 WHEN 'Attention' THEN 2 ELSE 3 END AS priority_order
+FROM risk
+ORDER BY flagged DESC, priority_order, gross_gap DESC, sku;

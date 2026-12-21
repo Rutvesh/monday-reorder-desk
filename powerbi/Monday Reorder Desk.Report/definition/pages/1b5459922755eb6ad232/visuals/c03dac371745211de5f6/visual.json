@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "c03dac371745211de5f6",
   "position": {
-    "x": 256,
-    "y": 776,
-    "z": 25,
+    "x": 260,
+    "y": 770,
+    "z": 23,
     "width": 1152,
-    "height": 28,
-    "tabOrder": 25
+    "height": 32,
+    "tabOrder": 23
   },
   "visual": {
     "visualType": "textbox",
@@ -19,12 +19,25 @@
               {
                 "textRuns": [
                   {
-                    "value": "Figures cover every SKU in the current filter scope. Open PO lines are sorted by their largest open unit balance.",
+                    "value": "Open PO lines sorted by largest open unit balance. PO STATUS: Not received = zero packs received · Partly received = some packs received. Unit: units unless labelled lines.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10pt",
+                      "fontSize": "8pt",
                       "fontWeight": "normal",
-                      "color": "#7E93A6"
+                      "color": "#67747F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "KPI UNITS: STOCK ON HAND and OPEN SUPPLY UNITS are units · OPEN PO LINES, NOT RECEIVED and PARTLY RECEIVED are lines · UNITS SOLD 28D = invoiced units 4–31 May 2016.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "8pt",
+                      "fontWeight": "normal",
+                      "color": "#67747F"
                     }
                   }
                 ]

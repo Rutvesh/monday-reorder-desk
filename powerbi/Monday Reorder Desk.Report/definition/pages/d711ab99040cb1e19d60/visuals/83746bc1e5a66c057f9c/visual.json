@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "83746bc1e5a66c057f9c",
   "position": {
     "x": 16,
-    "y": 386,
-    "z": 8,
+    "y": 276,
+    "z": 4,
+    "width": 208,
     "height": 72,
-    "width": 203,
-    "tabOrder": 8
+    "tabOrder": 4
   },
   "visual": {
     "visualType": "slicer",
@@ -27,13 +27,13 @@
                 }
               },
               "queryRef": "Inventory.Buyer action",
-              "nativeQueryRef": "Buyer action",
-              "active": true
+              "nativeQueryRef": "Buyer action"
             }
           ]
         }
       }
     },
+    "drillFilterOtherVisuals": true,
     "objects": {
       "data": [
         {
@@ -102,7 +102,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F6FA'"
+                      "Value": "'#E9EEF3'"
                     }
                   }
                 }
@@ -113,7 +113,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#223045'"
+                      "Value": "'#1E2833'"
                     }
                   }
                 }
@@ -137,6 +137,11 @@
         }
       ]
     },
+    "syncGroup": {
+      "groupName": "Ember Buyer action",
+      "fieldChanges": true,
+      "filterChanges": true
+    },
     "visualContainerObjects": {
       "background": [
         {
@@ -153,7 +158,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#18222F'"
+                      "Value": "'#151C26'"
                     }
                   }
                 }
@@ -184,7 +189,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#199e70'"
+                      "Value": "'#26323F'"
                     }
                   }
                 }
@@ -193,7 +198,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "6D"
+                  "Value": "8D"
                 }
               }
             },
@@ -243,18 +248,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#0E141C'"
-                    }
-                  }
-                }
-              }
-            },
-            "background": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#199e70'"
+                      "Value": "'#96A4B3'"
                     }
                   }
                 }
@@ -270,12 +264,6 @@
           }
         }
       ]
-    },
-    "syncGroup": {
-      "groupName": "Ember Buyer action",
-      "fieldChanges": true,
-      "filterChanges": true
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "af4bc6d80d8b924e8928",
   "position": {
-    "x": 256,
-    "y": 776,
-    "z": 24,
+    "x": 260,
+    "y": 774,
+    "z": 20,
     "width": 1152,
-    "height": 28,
-    "tabOrder": 24
+    "height": 32,
+    "tabOrder": 20
   },
   "visual": {
     "visualType": "textbox",
@@ -19,12 +19,25 @@
               {
                 "textRuns": [
                   {
-                    "value": "Report buttons: Ctrl+click in Power BI Desktop edit mode. You can also right-click a SKU row and choose Drill through.",
+                    "value": "KPI UNITS: CRITICAL = out of stock or under 7 days cover · ATTENTION = flagged, not critical · PURCHASE NOW = gross gap on flagged SKUs with no open PO (units to order) · SCENARIO GAP = gap at the chosen arrival share · FLAGGED OPEN UNITS = ordered, not received (units) · COVERAGE = on-hand units × 28 / 28-day sales (days).",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10pt",
+                      "fontSize": "8pt",
                       "fontWeight": "normal",
-                      "color": "#7E93A6"
+                      "color": "#67747F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Urgency order: 1 · Critical (out of stock or under 7 days cover) then 2 · Attention. Click a column header to sort. Use the page tabs at the bottom to move between views.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "8pt",
+                      "fontWeight": "normal",
+                      "color": "#67747F"
                     }
                   }
                 ]

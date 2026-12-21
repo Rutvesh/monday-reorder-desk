@@ -3,11 +3,11 @@
   "name": "c05af05e662f057a4ac6",
   "position": {
     "x": 1036,
-    "y": 170,
-    "z": 19,
+    "y": 154,
+    "z": 14,
     "width": 182,
-    "height": 82,
-    "tabOrder": 19
+    "height": 76,
+    "tabOrder": 14
   },
   "visual": {
     "visualType": "card",
@@ -57,7 +57,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F6FA'"
+                      "Value": "'#E9EEF3'"
                     }
                   }
                 }
@@ -88,7 +88,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#A8B9C9'"
+                      "Value": "'#96A4B3'"
                     }
                   }
                 }
@@ -121,7 +121,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1B2738'"
+                      "Value": "'#19212C'"
                     }
                   }
                 }
@@ -152,7 +152,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#9085e9'"
+                      "Value": "'#58A39B'"
                     }
                   }
                 }
@@ -161,7 +161,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "6D"
+                  "Value": "8D"
                 }
               }
             },

@@ -3,11 +3,11 @@
   "name": "493ea1d0d92eb7a02750",
   "position": {
     "x": 260,
-    "y": 262,
-    "z": 21,
+    "y": 236,
+    "z": 16,
     "width": 560,
-    "height": 164,
-    "tabOrder": 21
+    "height": 150,
+    "tabOrder": 16
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -91,7 +91,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#d95926'"
+                      "Value": "'#E0A63F'"
                     }
                   }
                 }
@@ -115,7 +115,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#A8B9C9'"
+                      "Value": "'#96A4B3'"
                     }
                   }
                 }
@@ -153,7 +153,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#7E93A6'"
+                      "Value": "'#67747F'"
                     }
                   }
                 }
@@ -199,7 +199,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#18222F'"
+                      "Value": "'#151C26'"
                     }
                   }
                 }
@@ -230,7 +230,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#d95926'"
+                      "Value": "'#E0A63F'"
                     }
                   }
                 }
@@ -239,7 +239,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "6D"
+                  "Value": "8D"
                 }
               }
             },
@@ -289,18 +289,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F6FA'"
-                    }
-                  }
-                }
-              }
-            },
-            "background": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F2B3B'"
+                      "Value": "'#E9EEF3'"
                     }
                   }
                 }

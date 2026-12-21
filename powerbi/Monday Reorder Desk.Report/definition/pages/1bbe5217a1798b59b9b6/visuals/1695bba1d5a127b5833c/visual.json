@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "1695bba1d5a127b5833c",
   "position": {
     "x": 16,
-    "y": 308,
-    "z": 7,
+    "y": 196,
+    "z": 3,
+    "width": 208,
     "height": 72,
-    "width": 203,
-    "tabOrder": 7
+    "tabOrder": 3
   },
   "visual": {
     "visualType": "slicer",
@@ -27,13 +27,13 @@
                 }
               },
               "queryRef": "Inventory.Data source",
-              "nativeQueryRef": "Data source",
-              "active": true
+              "nativeQueryRef": "Data source"
             }
           ]
         }
       }
     },
+    "drillFilterOtherVisuals": true,
     "objects": {
       "data": [
         {
@@ -102,7 +102,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F6FA'"
+                      "Value": "'#E9EEF3'"
                     }
                   }
                 }
@@ -113,7 +113,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#223045'"
+                      "Value": "'#1E2833'"
                     }
                   }
                 }
@@ -137,6 +137,11 @@
         }
       ]
     },
+    "syncGroup": {
+      "groupName": "Ember Data source",
+      "fieldChanges": true,
+      "filterChanges": true
+    },
     "visualContainerObjects": {
       "background": [
         {
@@ -153,7 +158,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#18222F'"
+                      "Value": "'#151C26'"
                     }
                   }
                 }
@@ -184,7 +189,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#3987e5'"
+                      "Value": "'#26323F'"
                     }
                   }
                 }
@@ -193,7 +198,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "6D"
+                  "Value": "8D"
                 }
               }
             },
@@ -243,18 +248,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#0E141C'"
-                    }
-                  }
-                }
-              }
-            },
-            "background": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#3987e5'"
+                      "Value": "'#96A4B3'"
                     }
                   }
                 }
@@ -270,12 +264,6 @@
           }
         }
       ]
-    },
-    "syncGroup": {
-      "groupName": "Ember Data source",
-      "fieldChanges": true,
-      "filterChanges": true
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }

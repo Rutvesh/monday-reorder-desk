@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "bcdcb8a61a1802ff8134",
   "position": {
-    "x": 12,
-    "y": 88,
+    "x": 16,
+    "y": 94,
     "z": 1,
-    "width": 214,
-    "height": 30,
+    "width": 208,
+    "height": 24,
     "tabOrder": 1
   },
   "visual": {
@@ -24,7 +24,7 @@
                       "fontFamily": "Segoe UI",
                       "fontSize": "9pt",
                       "fontWeight": "bold",
-                      "color": "#FFFFFF"
+                      "color": "#67747F"
                     }
                   }
                 ]

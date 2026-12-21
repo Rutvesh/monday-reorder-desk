@@ -133,7 +133,7 @@ def load():
     frame['stock_condition'] = 'Above reorder level'
     flagged = frame['flagged'].astype(bool)
     frame.loc[flagged & (frame['on_hand'] == 0), 'stock_condition'] = 'Out of stock'
-    frame.loc[flagged & (frame['on_hand'] == frame['reorder_level']), 'stock_condition'] = 'At reorder'
+    frame.loc[flagged & (frame['on_hand'] > 0) & (frame['on_hand'] == frame['reorder_level']), 'stock_condition'] = 'At reorder'
     frame.loc[flagged & (frame['on_hand'] > 0) & (frame['on_hand'] < frame['reorder_level']), 'stock_condition'] = 'Below reorder'
     orders = pd.DataFrame(source['open_po_lines'])
     return frame, orders, days, history
@@ -219,7 +219,7 @@ def table_view(frame, pct):
         'SKU': frame['sku'].astype(str),
         'Product': frame['item'],
         'Bin': frame['bin'],
-        'Action': frame['decision'],
+        'Action': frame['decision'].fillna('Healthy · above reorder level'),
         'On hand': frame['on_hand'].astype(float),
         'Gross gap': frame['gross_gap'].astype(float),
         'Open PO units': frame['open_po_units'].astype(float),
@@ -377,7 +377,7 @@ def main():
                 f'<div class="mrd-card"><div class="mrd-eyebrow">Item inspection · {row["source"]}</div>'
                 f'<h3>{row["item"]}</h3>'
                 f'<p style="font-family:{MONO};font-size:11.5px">SKU {sku} / bin {row["bin"]}</p>'
-                f'<div class="mrd-reason">{row["decision"]}</div>'
+                f'<div class="mrd-reason">{row["decision"] or "Healthy · above reorder level"}</div>'
                 + fact_grid([('On hand', fmt(row['on_hand'])), ('Reorder level', fmt(row['reorder_level'])),
                              ('Target stock', fmt(row['target_units'])), ('Open PO units', fmt(row['open_po_units'])),
                              ('Gross gap', fmt(row['gross_gap'])), (f'Gap at {pct}%', fmt(max(0, row['gross_gap'] - row['open_po_units'] * pct // 100)))])

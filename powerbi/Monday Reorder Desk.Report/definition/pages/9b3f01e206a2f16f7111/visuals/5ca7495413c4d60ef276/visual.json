@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "5ca7495413c4d60ef276",
   "position": {
     "x": 16,
-    "y": 542,
-    "z": 10,
+    "y": 436,
+    "z": 6,
+    "width": 208,
     "height": 72,
-    "width": 203,
-    "tabOrder": 10
+    "tabOrder": 6
   },
   "visual": {
     "visualType": "slicer",
@@ -27,13 +27,13 @@
                 }
               },
               "queryRef": "Arrival assumption.On-time share (%)",
-              "nativeQueryRef": "On-time share (%)",
-              "active": true
+              "nativeQueryRef": "On-time share (%)"
             }
           ]
         }
       }
     },
+    "drillFilterOtherVisuals": true,
     "objects": {
       "data": [
         {
@@ -143,7 +143,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F6FA'"
+                      "Value": "'#E9EEF3'"
                     }
                   }
                 }
@@ -154,7 +154,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#223045'"
+                      "Value": "'#1E2833'"
                     }
                   }
                 }
@@ -178,6 +178,11 @@
         }
       ]
     },
+    "syncGroup": {
+      "groupName": "Ember On-time share (%)",
+      "fieldChanges": true,
+      "filterChanges": true
+    },
     "visualContainerObjects": {
       "background": [
         {
@@ -194,7 +199,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#18222F'"
+                      "Value": "'#151C26'"
                     }
                   }
                 }
@@ -225,7 +230,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#9085e9'"
+                      "Value": "'#26323F'"
                     }
                   }
                 }
@@ -234,7 +239,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "6D"
+                  "Value": "8D"
                 }
               }
             },
@@ -284,18 +289,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#0E141C'"
-                    }
-                  }
-                }
-              }
-            },
-            "background": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#9085e9'"
+                      "Value": "'#96A4B3'"
                     }
                   }
                 }
@@ -311,12 +305,6 @@
           }
         }
       ]
-    },
-    "syncGroup": {
-      "groupName": "Ember On-time share (%)",
-      "fieldChanges": true,
-      "filterChanges": true
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }

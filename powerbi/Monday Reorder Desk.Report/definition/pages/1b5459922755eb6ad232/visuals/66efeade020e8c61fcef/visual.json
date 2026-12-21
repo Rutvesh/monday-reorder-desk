@@ -3,11 +3,11 @@
   "name": "66efeade020e8c61fcef",
   "position": {
     "x": 1032,
-    "y": 588,
-    "z": 24,
+    "y": 566,
+    "z": 21,
     "width": 383,
-    "height": 160,
-    "tabOrder": 24
+    "height": 172,
+    "tabOrder": 21
   },
   "visual": {
     "visualType": "textbox",
@@ -19,12 +19,77 @@
               {
                 "textRuns": [
                   {
-                    "value": "EXPOSURE NOTE",
+                    "value": "DATA NOT IN SOURCE",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "9pt",
                       "fontWeight": "bold",
-                      "color": "#F26B4B"
+                      "color": "#E0A63F"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Supplier name / performance: not extracted — need supplier on each PO line.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "10pt",
+                      "fontWeight": "normal",
+                      "color": "#96A4B3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Expected arrival (ETA): not extracted — order date is not a promise.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "10pt",
+                      "fontWeight": "normal",
+                      "color": "#96A4B3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Overdue POs: need promised date to compare.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "10pt",
+                      "fontWeight": "normal",
+                      "color": "#96A4B3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Inventory value: no price or currency in source.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "10pt",
+                      "fontWeight": "normal",
+                      "color": "#96A4B3"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lead time: no promised dates in source.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "10pt",
+                      "fontWeight": "normal",
+                      "color": "#96A4B3"
                     }
                   }
                 ]
@@ -35,22 +100,9 @@
                     "value": "Open units are ordered, not received.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "16pt",
-                      "fontWeight": "bold",
-                      "color": "#F2F6FA"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Open units count only the pack balance of open purchase lines. They are not on hand and carry no promised date; the arrival share stays an assumption.",
-                    "textStyle": {
-                      "fontFamily": "Segoe UI",
-                      "fontSize": "11pt",
+                      "fontSize": "10pt",
                       "fontWeight": "normal",
-                      "color": "#A8B9C9"
+                      "color": "#96A4B3"
                     }
                   }
                 ]

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "93888389daef0ed31bf0",
   "position": {
-    "x": 254,
+    "x": 260,
     "y": 10,
-    "z": 13,
+    "z": 8,
     "width": 880,
     "height": 88,
-    "tabOrder": 13
+    "tabOrder": 8
   },
   "visual": {
     "visualType": "textbox",
@@ -32,12 +32,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Inspect stock, demand and supplier evidence for one product.",
+                    "value": "Inspect stock, demand and purchase evidence for one product.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "11pt",
                       "fontWeight": "normal",
-                      "color": "#FFFFFF"
+                      "color": "#96A4B3"
                     }
                   }
                 ]

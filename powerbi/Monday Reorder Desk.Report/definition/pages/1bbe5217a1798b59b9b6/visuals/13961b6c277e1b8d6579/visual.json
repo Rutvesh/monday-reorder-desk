@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "13961b6c277e1b8d6579",
   "position": {
-    "x": 1161,
+    "x": 1164,
     "y": 24,
-    "z": 13,
+    "z": 8,
     "width": 250,
     "height": 63,
-    "tabOrder": 13
+    "tabOrder": 8
   },
   "visual": {
     "visualType": "textbox",
@@ -19,12 +19,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "SALES WINDOW",
+                    "value": "HISTORICAL DEMO · SALES WINDOW",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "9pt",
                       "fontWeight": "bold",
-                      "color": "#FFFFFF"
+                      "color": "#E0A63F"
                     }
                   }
                 ]
